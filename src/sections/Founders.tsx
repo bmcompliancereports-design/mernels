@@ -2,15 +2,13 @@ import { useLayoutEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { MaskLines } from "../components/ui";
 import { STORY } from "../data/story";
-import archiveStorefront from "../assets/archive/archive-storefront.jpeg";
 import archiveAward from "../assets/archive/archive-award.jpeg";
 import archiveBakery from "../assets/archive/archive-bakery-cakes.jpeg";
 import { gsap, useMode } from "../lib/motion";
 
 const ARCHIVE_PHOTOS = [
-  { src: archiveStorefront, alt: "A person outside the Mer-Nel’s storefront beneath its sign", width: 1366, height: 2048 },
-  { src: archiveAward, alt: "A person holding an award at an event", width: 550, height: 367 },
   { src: archiveBakery, alt: "Three people holding chocolate cakes inside a bakery kitchen", width: 1536, height: 1152 },
+  { src: archiveAward, alt: "A person holding an award at an event", width: 550, height: 367 },
 ];
 
 function ArchiveReveal({ frames }: { frames: React.MutableRefObject<(HTMLImageElement | null)[]> }) {
@@ -28,11 +26,11 @@ function ArchiveReveal({ frames }: { frames: React.MutableRefObject<(HTMLImageEl
             loading="lazy"
             decoding="async"
             className="absolute inset-0 h-full w-full object-cover"
-            style={{ objectPosition: i === 0 ? "50% 35%" : "50% 50%", opacity: i === 0 ? 1 : 0 }}
+            style={{ objectPosition: "50% 50%", opacity: i === 0 ? 1 : 0 }}
           />
         ))}
       </div>
-      <figcaption className="mono mt-3 text-[0.66rem] leading-relaxed text-choc/75">From the archive · on larger screens the photograph changes as you scroll the timeline. Supplied archive photographs: people, dates and captions are not identified here pending confirmation.</figcaption>
+      <figcaption className="mono mt-3 text-[0.66rem] leading-relaxed text-choc/75">From the archive</figcaption>
     </figure>
   );
 }
@@ -44,7 +42,7 @@ export default function Founders({ compact = true }: { compact?: boolean }) {
   const portrait = useRef<HTMLDivElement>(null);
   const archiveFrames = useRef<(HTMLImageElement | null)[]>([]);
   const mode = useMode();
-  const items = compact ? STORY.filter((e) => ["1971", "1996", "goal", "2011", "2026"].includes(e.id)) : STORY;
+  const items = compact ? STORY.filter((e) => ["1971", "opening", "goal", "2011"].includes(e.id)) : STORY;
 
   useLayoutEffect(() => {
     if (mode === "static") return;
@@ -80,7 +78,7 @@ export default function Founders({ compact = true }: { compact?: boolean }) {
         <p className="eyebrow mb-6 text-heritage">03 · The founders</p>
         <MaskLines lines={["Two names, one", "hometown story."]} className="h-section md:max-w-[62%]" />
         <div className="mt-6 grid gap-4 border-y py-5 foil-rule md:grid-cols-12 md:gap-8">
-          <p className="editorial-copy md:col-span-5">Merle and Nelson’s work in food service came before the cake house they opened in Los Baños in 1996.</p>
+          <p className="editorial-copy md:col-span-5">Merle and Nelson’s work in food service came before the cake house they opened in Los Baños in the mid-1990s.</p>
           <p className="editorial-copy text-sm md:col-span-5 md:col-start-8">A 2011 Philstar profile also described a catering business, delivery vans and a Los Baños events venue. These are historical details from that profile—not claims about current operations.</p>
         </div>
         <div className="mt-12 grid gap-12 md:mt-16 md:grid-cols-12 md:gap-8">

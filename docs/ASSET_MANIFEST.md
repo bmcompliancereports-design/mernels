@@ -18,9 +18,10 @@ Menu-confirmed sizes and prices (6 products, 8 options): Full roll with Yema Fil
 |---|---|
 | `src/assets/cakes/*.webp` | 21 transparent concept renders, two sizes each (`-sm` and full) |
 | `src/assets/products/*.jpg` | Original Facebook reference photos and menu crops |
-| `src/assets/reel/` | `mernels-red-box-transparent.webm` (VP9 alpha, about 2.2 MB, AI-generated clip), `box-closed.webp`, `box-open.webp`, 60 frames for the canvas fallback |
-| `src/assets/unboxing/` | Supplied stop-motion frames and high-resolution box views; `hi-macro.jpg` is the real photograph the hero scrub opens onto |
-| `src/assets/places/` | `mount-makiling.webp` (IMG_6481), `makiling-forest-reserve-elevation-map.webp` (IMG_6483), `los-banos-home-of-mernels.jpg` (IMG_6487, framed plate only; its text is baked in) |
+| `src/assets/reel/` | `mernels-red-box-transparent.webm` (VP9 alpha, about 2.2 MB, AI-generated clip), `box-closed.webp`, `box-open.webp`, 59 frames at 640×852 re-cut from the clip |
+| `src/assets/clips/` | Empty slots for the four scene clips and the promotional video (`README.md` there lists the names) |
+| `src/assets/unboxing/` | Supplied stop-motion frames and high-resolution box views. The `hi-*` files are 1856×2304, a common image-generator size, and the open box in `hi-open-white.jpg` is red inside while the other box photos are white inside: confirm they are real photographs before launch |
+| `src/assets/places/` | `storefront.jpg` (IMG archive storefront with a 28 px stray strip trimmed; scene 4), `mount-makiling.webp` (IMG_6481), `makiling-forest-reserve-elevation-map.webp` (IMG_6483), `los-banos-home-of-mernels.jpg` (IMG_6487, framed plate only; warm grade and text are baked in) |
 | `src/assets/archive/` | Three archive photos (IMG_6465, 6466, 6468); captions neutral, subjects and dates unconfirmed |
 | `src/assets/images/` | Four cake and hero photos carried over from the original handoff |
 | Fonts | Self-hosted through `@fontsource` (Newsreader variable, Manrope variable, DM Mono 400 and 500), latin and latin-ext |
@@ -33,4 +34,4 @@ Removed in this run: the 8 MB animated WebP from the earlier build (unused) and 
 
 ## Rights and confirmation still needed
 
-AI-assisted renders; IMG_6487 and the tagline in it; the Makiling photo; the UPLB / Makiling Center elevation map (attribution shown as printed on the map, permission unconfirmed); the archive photos and their captions; the wordmark crop; provenance of the box clip.
+AI-assisted renders; that the storefront photograph shows the Los Baños shop, and the consent of the person in it; IMG_6487 and the tagline in it; the Makiling photo; the UPLB / Makiling Center elevation map (attribution shown as printed on the map, permission unconfirmed); the archive photos and their captions; the wordmark crop; provenance of the box clip.

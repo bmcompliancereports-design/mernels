@@ -102,7 +102,7 @@ export default function Collection() {
             <MaskLines lines={["Twenty-one", "cakes."]} className="h-section" />
           </div>
           <p className="editorial-copy text-[1.02rem] md:col-span-3 md:col-start-10 md:pt-3">
-            Names and sizes follow the supplied Mer-Nel's menu references. A price appears only where that menu shows one; everything else is price upon inquiry.
+            Names and sizes follow Mer-Nel's published menu. A price appears only where that menu shows one; everything else is price upon inquiry.
           </p>
         </div>
 

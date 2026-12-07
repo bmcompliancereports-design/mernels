@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
 import { placeAssets } from "../assets/images";
-import { MakilingLine, MaskLines } from "../components/ui";
+import { MaskLines } from "../components/ui";
 import { gsap, useMode } from "../lib/motion";
 
 export default function Place() {
@@ -46,27 +46,23 @@ export default function Place() {
           <img className="mk-img absolute inset-0 h-full w-full object-cover" src={makiling.src} alt={makiling.alt} width={makiling.width} height={makiling.height} loading="lazy" decoding="async" style={{ objectPosition: "50% 38%" }} />
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 top-[24%] z-10 md:top-[20%]">
-          <MakilingLine draw className="h-24 w-full md:h-44" color="#FAF5EE" strokeWidth={2.5} triggerStart="top 70%" triggerEnd="top 10%" />
-        </div>
         <div className="mk-note mono absolute right-[var(--gutter)] top-[calc(24%+5.4rem)] z-10 text-right text-cream md:top-[calc(20%+10.5rem)]">
           <p>Los Baños, Laguna</p>
           <p className="opacity-85">≈ 14.17° N, 121.24° E</p>
-          <p className="mt-1 normal-case tracking-normal opacity-85">Ridgeline drawn schematically</p>
         </div>
 
         <div className="mk-card relative z-10 bg-cream px-[var(--gutter)] py-10 text-choc md:absolute md:bottom-[9vh] md:left-[var(--gutter)] md:w-[41vw] md:max-w-[40rem] md:px-12 md:py-12">
           <p className="eyebrow mb-5 text-heritage">02 · Los Baños, Laguna</p>
-          <MaskLines lines={["Opened on", "The Grove Ave.", "in January 1996."]} className="text-[clamp(2.1rem,3.5vw,3.7rem)]" />
+          <MaskLines lines={["It began on", "The Grove Ave.,", "Los Baños."]} className="text-[clamp(2.1rem,3.5vw,3.7rem)]" />
           <div className="mt-6 space-y-4 text-[1.02rem]">
-            <p>Mer-Nel's Cake House began in Los Baños, Laguna, in January 1996.</p>
+            <p>Public accounts place the formal opening of Mer-Nel's Cake House in the mid-1990s.</p>
             <p>Merle and Nelson Balicao both had food-service experience before they opened. Published accounts differ on where each of them worked.</p>
             <p>Los Baños is also where Merle's cafeteria years at the University of the Philippines began, according to Philstar.</p>
           </div>
           <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-choc pt-5">
-            <div><dt className="mono text-heritage">Founded</dt><dd className="mt-1 font-display text-2xl">1996</dd></div>
+            <div><dt className="mono text-heritage">Opened</dt><dd className="mt-1 whitespace-nowrap font-display text-2xl">Mid-’90s</dd></div>
             <div><dt className="mono text-heritage">Town</dt><dd className="mt-1 font-display text-2xl">Los Baños</dd></div>
-            <div><dt className="mono text-heritage">Years</dt><dd className="mt-1 font-display text-2xl">30</dd></div>
+            <div><dt className="mono text-heritage">Signature</dt><dd className="mt-1 font-display text-2xl">Chocolate</dd></div>
           </dl>
         </div>
       </div>
@@ -83,8 +79,7 @@ export default function Place() {
               <div className="plate-frame relative aspect-[2576/1446] w-full overflow-hidden bg-choc">
                 <img className="plate-img absolute inset-0 h-full w-full object-cover" src={plate.src} alt={plate.alt} width={plate.width} height={plate.height} loading="lazy" decoding="async" />
               </div>
-              <figcaption className="mono mt-3 max-w-[60rem] text-[0.66rem] leading-relaxed text-choc/70">
-                Supplied aerial image. The title lettering is part of the supplied artwork, including its "famous original chocolate cake of Laguna" line, which is not a claim this concept verifies. Location, rights and wording to be confirmed with Mer-Nel's before public use.
+              <figcaption className="mono mt-3 max-w-[60rem] text-[0.66rem] leading-relaxed text-choc/70">Los Baños on Laguna de Bay.
               </figcaption>
             </figure>
           </div>
@@ -95,14 +90,14 @@ export default function Place() {
                 <img src={elevation.src} alt={elevation.alt} width={elevation.width} height={elevation.height} loading="lazy" decoding="async" className="h-auto w-full" />
               </div>
               <p className="mono mt-3 text-[0.66rem] leading-relaxed text-choc/70">
-                Figure · Mt. Makiling Forest Reserve elevation map. Source: Makiling Center for Mountain Ecosystems, College of Forestry and Natural Resources, University of the Philippines Los Baños (credit as printed on the supplied map). Attribution kept; permission for commercial use to be confirmed.
+                Mt. Makiling Forest Reserve elevation map. Source: Makiling Center for Mountain Ecosystems, College of Forestry and Natural Resources, University of the Philippines Los Baños.
               </p>
             </div>
             <div className="field-copy md:col-span-4 md:col-start-9 md:pt-8">
               <p className="eyebrow text-heritage">Field notes</p>
               <h3 className="mt-4 text-[clamp(1.9rem,2.9vw,3rem)]">The mountain behind the town.</h3>
-              <p className="mt-5 text-[1.02rem]">The map shows the reserve boundary, its stream lines and elevation contours, with a small inset locating the reserve in relation to Metro Manila. The ridgeline drawn over the photograph above is schematic, not taken from this map.</p>
-              <p className="mono mt-6 border-t border-[var(--rule)] pt-4 text-choc/75">No markers have been added to this map. Mer-Nel's locations are shown only once branch details are confirmed.</p>
+              <p className="mt-5 text-[1.02rem]">The map shows the reserve boundary, its stream lines and elevation contours, with a small inset locating the reserve in relation to Metro Manila.</p>
+              <p className="mono mt-6 border-t border-[var(--rule)] pt-4 text-choc/75">Branch locations will be marked once confirmed.</p>
             </div>
           </div>
         </div>

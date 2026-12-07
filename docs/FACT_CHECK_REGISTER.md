@@ -4,7 +4,7 @@ Method: pages were fetched during the build. Only claims found in a retrieved so
 
 | # | Claim on the site | Where | Source | Status |
 |---|---|---|---|---|
-| 1 | Opened January 1996 in Los Baños, Laguna, by Merle and Nelson Balicao | Home, /our-story | HICAPS Marketing Corporation page (retrieved) | Verified in source |
+| 1 | Founded by Merle and Nelson Balicao in Los Baños; "public accounts place the formal cake-house opening in the mid-1990s" | Home, footer, /our-story | HICAPS; BusinessMirror 18 Nov 2021; The Manila Times 30 Dec 2018 (all give 1996). A secondary citation of a 2017 article puts an earlier bakery venture in the 1980s | Wording follows the 8 Dec directive |
 | 2 | Founding address: The Grove Ave., Los Baños | Place section, branch card, timeline | HICAPS (retrieved) | Verified in source. Current address of the Los Baños shop **not confirmed**, labeled "to be confirmed" |
 | 3 | The name combines Merle and Nelson | Timeline | Brief; consistent with both retrieved articles | Verified (brief) |
 | 4 | Merle's father died in 1971 when she was 20; she worked at the UPLB student union cafeteria (baked, decorated cakes, delivered food) | Timeline, /our-story | Philstar, 15 Aug 2011 (retrieved) | Verified in source |
@@ -15,16 +15,16 @@ Method: pages were fetched during the build. Only claims found in a retrieved so
 | 9 | 2011 profile: three delivery vans, catering business, three-story venue with ballroom for 300 guests | Timeline | Philstar 2011 (retrieved) | Verified in source |
 | 10 | Heart-shaped cakes named among bestsellers (2011) | Cake panel, product 1 | Philstar 2011 image caption "Bestsellers: Heart-shaped cakes" (retrieved) | Verified in source |
 | 11 | Known for chocolate cake; used for birthdays, graduations, family gatherings, gifts, pasalubong | Cake panel | Brief. HICAPS confirms "famous chocolate cakes". Graduation/pasalubong wording comes from the brief | Partly verified. BusinessMirror not retrievable |
-| 12 | 25th anniversary in 2021 | Timeline | Brief. BusinessMirror 18 Nov 2021 page **failed to load** during the build | **Pending check** |
-| 13 | 2026 marks thirty years since January 1996 | Home, footer, timeline, Los Baños chapter | Arithmetic from January 1996 (January 1996 + 30 years = January 2026) | Verified (calculated). Earlier wording "2026 is the 30th year" was off by one and was corrected on 7 Dec 2026 |
+| 12 | Silver anniversary in 2021 | Timeline | BusinessMirror, 18 Nov 2021 (text retrieved through search, 8 Dec 2026) | Verified in source |
+| 13 | "Home of the Famous Chocolate Cake" | Opening headline | BusinessMirror headline and HICAPS wording; the box reads "Home of the Chocolate Cakes" | Verified in source |
 | 14 | Los Baños coordinates 14.17° N, 121.24° E | Place annotation | General geographic knowledge, not from a Mer-Nel's source | Approximate. Verify before launch |
 | 15 | foodpanda lists iMall Canlubang and Lipa branches | Branch cards | Brief (URLs given). Pages not fetched | **Pending check.** Addresses, hours and whether the branches are current are unverified. Lipa is switched off in the demo |
 | 16 | Signature flavor is chocolate and the cake is carried in a red box | Home hero / visual direction | User brief supplied for this revision | Supplied in brief; confirm exact packaging and product photography with Mer-Nel's before launch |
 | 17 | Mt. Makiling photo and Makiling Forest Reserve elevation map shown in the Los Baños chapter | Place section | Supplied images (IMG_6481, IMG_6483). Map credit as printed on the map: Makiling Center for Mountain Ecosystems, UPLB College of Forestry and Natural Resources | Content as supplied. **Rights and permission unconfirmed** |
 | 18 | Aerial plate reads "Los Baños, Home of Mer-Nel's, the famous original chocolate cake of Laguna" | Place section (framed plate) | Text is baked into supplied IMG_6487 | **Not verified by this site.** The caption on the page says so. Rights unconfirmed |
-| 19 | Ridgeline over the Makiling photo | Place section | Drawn by the site, not traced from a source | Schematic, labelled "Ridgeline drawn schematically" |
-| 20 | Cake images are AI-assisted reconstructions | Collection, product, configurator, pickup, footer | 21-Cake pack and Facebook reference photos | Labelled "Concept render" everywhere. Originals kept on product pages. Rights and approval pending |
-| 21 | Red-box opening clip is AI-generated | Hero, closing, footer | User-supplied clip | Disclosed in the footer. Provenance to confirm |
+| 19 | The storefront in scene 4 is in Los Baños | Opening | Directive names a Los Baños storefront; the photograph itself carries no place | **Pending confirmation** |
+| 20 | Cake images are AI-assisted reconstructions | Collection, product, configurator, pickup, footer | 21-Cake pack and Facebook reference photos | Public wording: "Illustrative image, not a photograph". Rights and approval pending |
+| 21 | Red-box opening clip is AI-generated | Opening, closing | User-supplied clip | Not stated in public copy (directive: no process references). Recorded here. Provenance to confirm |
 | 22 | Menu sizes and prices (6 of 21 products) | Shop, product, collection | Facebook menu card, confirmed by the user | Confirmed by the user, not independently. Confirm current prices. The other 15 are inquiry-only |
 | 23 | Archive photos in the founders timeline | Founders section | Supplied IMG_6465, 6466, 6468 | Captions neutral. Subjects and dates unconfirmed |
 

@@ -1,10 +1,11 @@
 import { useEffect } from "react";
-import CakeStage from "../sections/CakeStage";
+import Opening from "../sections/Opening";
 import Closing from "../sections/Closing";
 import Collection from "../sections/Collection";
 import Configurator from "../sections/Configurator";
 import Founders from "../sections/Founders";
 import Pickup from "../sections/Pickup";
+import PromoVideo from "../sections/PromoVideo";
 import Place from "../sections/Place";
 import { ScrollTrigger } from "../lib/motion";
 
@@ -20,7 +21,8 @@ export default function Home() {
   }, []);
   return (
     <main>
-      <CakeStage />
+      <Opening />
+      <PromoVideo />
       <Place />
       <Founders />
       <Collection />

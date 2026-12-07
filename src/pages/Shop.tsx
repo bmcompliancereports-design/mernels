@@ -34,7 +34,7 @@ export default function Shop() {
       <div className="mx-auto max-w-[1500px]">
         <p className="eyebrow text-heritage">Shop · 21 designs</p>
         <h1 className="h-section mt-3">Cakes for pickup</h1>
-        <p className="mt-5 text-[1.02rem]">Names and sizes follow the supplied Mer-Nel’s menu references. A price is shown only where that menu shows one; for the other cakes, ask to confirm current options. {CAKE_RENDER_NOTE}</p>
+        <p className="mt-5 text-[1.02rem]">Names and sizes follow Mer-Nel’s published menu. A price is shown only where that menu shows one; for the other cakes, ask to confirm current options. {CAKE_RENDER_NOTE}</p>
         <Concept className="mt-3 max-w-[65ch] border-l-4 border-heritage pl-3" />
 
         <form className="mt-10 grid gap-4 border-y-2 border-choc py-6 md:grid-cols-12" role="search" onSubmit={(e) => e.preventDefault()}>

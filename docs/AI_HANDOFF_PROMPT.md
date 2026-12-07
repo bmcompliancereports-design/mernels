@@ -75,7 +75,7 @@ The user supplied `https://savedly.net/f/jyfpt9yj`, a 10-second MOV. The origina
 
 ## Main files to inspect
 
-- `src/sections/CakeStage.tsx` — pinned/sticky/static hero choreography and video handoff.
+- `src/sections/Opening.tsx` — the four scroll-linked opening scenes (replaces the earlier hero).
 - `src/sections/Place.tsx` — Makiling scene and match cut.
 - `src/sections/Founders.tsx` — timeline and archive reveal.
 - `src/sections/Collection.tsx` — editorial collection and route entry.

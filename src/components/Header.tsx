@@ -104,7 +104,7 @@ export default function Header() {
   return (
     <div className="fixed inset-x-0 top-0 z-50">
       <div className="mono relative z-[4] flex h-7 items-center justify-center bg-choc px-3 text-[10px] tracking-[0.1em] text-cream">
-        <span className="truncate">Independent G. Studio concept<span className="hidden sm:inline"> · Not the official Mer-Nel's website · Product images are concept renders</span></span>
+        <span className="truncate">Independent concept · Not Mer-Nel's official site</span>
       </div>
       <header className="rule-b relative z-[4] bg-cream">
         <div className="flex h-[60px] items-center justify-between px-[var(--gutter)]">

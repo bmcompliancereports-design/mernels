@@ -19,3 +19,10 @@
 ## G. Studio run, 7 Dec 2026
 
 Full rebuild of the look and motion. Details, measured results, deviations and open questions: `G_STUDIO_RUN_REPORT.md`. Build verified from a clean install; nothing deployed.
+
+## 8 Dec 2026 — Editorial scroll opening
+
+- Replaced the hero and loader with four scroll-linked scenes, then a reserved promotional video module.
+- Removed tool and process wording from public copy; kept the independent-concept and demo-order notices.
+- Start year now follows the directive's "mid-1990s" wording; removed the "30 years" claims.
+- Removed the drawn ridgeline over the Makiling photograph.

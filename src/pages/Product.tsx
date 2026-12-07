@@ -44,19 +44,19 @@ export default function ProductPage() {
               <GreetingPlaque text={cleanGreeting(greeting)} occasion={occ} />
               <div className="mt-5 grid grid-cols-[88px_1fr] items-center gap-4 border-t border-[var(--rule)] pt-4">
                 <img src={ph.src} alt={ph.alt} width={ph.width} height={ph.height} loading="lazy" decoding="async" className="aspect-square w-full object-cover" />
-                <p className="mono text-[0.62rem] leading-relaxed text-choc/75">Reference photograph from Mer-Nel's Facebook page, kept for comparison. {CAKE_RENDER_NOTE}{cake?.shown ? ` Render shows the ${cake.shown} size.` : ""}</p>
+                <p className="mono text-[0.62rem] leading-relaxed text-choc/75">Small picture: Mer-Nel's menu photograph. Large picture: {CAKE_RENDER_NOTE.toLowerCase()}{cake?.shown ? ` It shows the ${cake.shown} size.` : ""}</p>
               </div>
             </div>
           </div>
           <div className="md:col-span-5">
-            <p className="mono mb-4 text-heritage">Cake · {cake?.shown ? `${cake.shown} shown` : "Concept render"}</p>
+            <p className="mono mb-4 text-heritage">Cake · {cake?.shown ? `${cake.shown} shown` : "Signature range"}</p>
             <h1 className="h-section !text-[clamp(2.4rem,4vw,4.4rem)]">{product.name}</h1>
             <p className="mt-5 text-[1.05rem]">{cake?.description ?? product.blurb}</p>
             {!product.available && <p className="mt-4 border-l-4 border-heritage bg-cream-deep p-3 font-bold">This cake is not available right now.</p>}
             {!variant ? (
               <div className="mt-8 border-l-4 border-heritage bg-cream-deep p-5">
                 <p className="font-display text-2xl">Want this cake?</p>
-                <p className="mt-2">The supplied menu reference does not list a size or price for this cake, so none is shown here. Send an inquiry and the bakery can confirm the options.</p>
+                <p className="mt-2">The menu does not list a size or price for this cake, so none is shown here. Send an inquiry and the bakery can confirm the options.</p>
                 <Link to="/inquiry" className="btn btn-red mt-5">Ask about this cake</Link>
               </div>
             ) : (

@@ -2,7 +2,6 @@ import { useLayoutEffect } from "react";
 import { HashRouter, Route, Routes, useLocation } from "react-router-dom";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
-import Loader from "./components/Loader";
 import { ScrollTrigger } from "./lib/motion";
 import Dashboard from "./pages/Dashboard";
 import Home from "./pages/Home";
@@ -29,7 +28,6 @@ function ScrollManager() {
 export default function App() {
   return (
     <HashRouter>
-      <Loader />
       <ScrollManager />
       <a href="#main" onClick={(e) => { e.preventDefault(); document.getElementById("main")?.focus(); }} className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[100] focus:bg-cream focus:p-3">Skip to content</a>
       <Header />

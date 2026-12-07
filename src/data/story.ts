@@ -25,11 +25,11 @@ export const STORY: StoryEvent[] = [
     note: "HICAPS describes it differently: Nelson as baker, cake decorator and driver at the UPLB Food Service Unit, and Merle starting with a small home oven. Both accounts are shown.",
   },
   {
-    id: "1996",
-    year: "January 1996",
+    id: "opening",
+    year: "Mid-1990s",
     title: "Mer-Nel's Cake House opens in Los Baños",
-    text: "Merle and Nelson started the business on The Grove Ave., Los Baños, Laguna. The name combines Merle and Nelson.",
-    source: "HICAPS Marketing Corporation",
+    text: "Public accounts place the formal cake-house opening in the mid-1990s, on The Grove Ave., Los Baños, Laguna. The name combines Merle and Nelson.",
+    source: "HICAPS Marketing Corporation; BusinessMirror, 18 Nov 2021",
   },
   {
     id: "goal",
@@ -49,14 +49,7 @@ export const STORY: StoryEvent[] = [
     id: "2021",
     year: "2021",
     title: "25th anniversary",
-    text: "Mer-Nel's marked 25 years. BusinessMirror covered the milestone in November 2021.",
-    source: "BusinessMirror, 18 Nov 2021 (page not retrievable during build, pending check)",
-  },
-  {
-    id: "2026",
-    year: "2026",
-    title: "Thirty years",
-    text: "Counted from January 1996, 2026 marks thirty years since the cake house opened.",
-    source: "Calculated from the documented founding date",
+    text: "Mer-Nel's marked its silver anniversary.",
+    source: "BusinessMirror, 18 Nov 2021",
   },
 ];

@@ -91,7 +91,7 @@ const seedProducts: Product[] = [
   {
     id: "yema-roll",
     name: "Yema Roll",
-    blurb: "Size and price shown in the supplied Mer-Nel's Facebook menu reference; confirm current availability before checkout.",
+    blurb: "Size and price as shown on Mer-Nel's published menu; confirm current availability before checkout.",
     photo: "yemaRoll",
     occasions: ["Pasalubong", "Gift"],
     variants: [
@@ -103,7 +103,7 @@ const seedProducts: Product[] = [
   {
     id: "heart-classic",
     name: "Heart Classic",
-    blurb: "Size and price shown in the supplied Mer-Nel's Facebook menu reference; confirm current availability before checkout.",
+    blurb: "Size and price as shown on Mer-Nel's published menu; confirm current availability before checkout.",
     photo: "heartClassic",
     occasions: ["Birthday", "Gift"],
     variants: [
@@ -115,7 +115,7 @@ const seedProducts: Product[] = [
   {
     id: "heart-choco-delight",
     name: "Heart Choco Delight",
-    blurb: "Size and price shown in the supplied Mer-Nel's Facebook menu reference; confirm current availability before checkout.",
+    blurb: "Size and price as shown on Mer-Nel's published menu; confirm current availability before checkout.",
     photo: "heartChoco",
     occasions: ["Birthday", "Gift", "Family gathering"],
     variants: [
@@ -126,7 +126,7 @@ const seedProducts: Product[] = [
   {
     id: "round-choco-yema",
     name: "Round Choco with Yema",
-    blurb: "Size and price shown in the supplied Mer-Nel's Facebook menu reference; confirm current availability before checkout.",
+    blurb: "Size and price as shown on Mer-Nel's published menu; confirm current availability before checkout.",
     photo: "roundYema",
     occasions: ["Birthday", "Family gathering"],
     variants: [
@@ -137,7 +137,7 @@ const seedProducts: Product[] = [
   {
     id: "round-choco-classic",
     name: "Round Choco Classic",
-    blurb: "Size and price shown in the supplied Mer-Nel's Facebook menu reference; confirm current availability before checkout.",
+    blurb: "Size and price as shown on Mer-Nel's published menu; confirm current availability before checkout.",
     photo: "roundClassic",
     occasions: ["Birthday", "Family gathering"],
     variants: [
@@ -148,7 +148,7 @@ const seedProducts: Product[] = [
   {
     id: "rectangle-choco-classic",
     name: "Rectangle Choco Classic",
-    blurb: "Size and price shown in the supplied Mer-Nel's Facebook menu reference; confirm current availability before checkout.",
+    blurb: "Size and price as shown on Mer-Nel's published menu; confirm current availability before checkout.",
     photo: "rectangleChoco",
     occasions: ["Birthday", "Family gathering"],
     variants: [
@@ -159,7 +159,7 @@ const seedProducts: Product[] = [
   {
     id: "blitz-torte",
     name: "Blitz Torte",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "blitzTorte",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -168,7 +168,7 @@ const seedProducts: Product[] = [
   {
     id: "choco-caramel",
     name: "Choco Caramel",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "chocoCaramel",
     occasions: ["Birthday", "Gift"],
     variants: [],
@@ -177,7 +177,7 @@ const seedProducts: Product[] = [
   {
     id: "black-forest",
     name: "Black Forest",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "blackForest",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -186,7 +186,7 @@ const seedProducts: Product[] = [
   {
     id: "choco-strawberry-cream",
     name: "Choco Strawberry Cream",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "chocoStrawberry",
     occasions: ["Birthday", "Gift"],
     variants: [],
@@ -195,7 +195,7 @@ const seedProducts: Product[] = [
   {
     id: "lavender-ube",
     name: "Lavender Ube",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "lavenderUbe",
     occasions: ["Birthday", "Gift"],
     variants: [],
@@ -204,7 +204,7 @@ const seedProducts: Product[] = [
   {
     id: "strawberry-gateau",
     name: "Strawberry Gateau",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "strawberryGateau",
     occasions: ["Birthday", "Gift"],
     variants: [],
@@ -213,7 +213,7 @@ const seedProducts: Product[] = [
   {
     id: "choco-rhum-balls",
     name: "Choco Rhum Balls",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "chocoRhumBalls",
     occasions: ["Gift", "Family gathering"],
     variants: [],
@@ -222,7 +222,7 @@ const seedProducts: Product[] = [
   {
     id: "mocha-mucho",
     name: "Mocha Mucho",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "mochaMucho",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -231,7 +231,7 @@ const seedProducts: Product[] = [
   {
     id: "yema-creme",
     name: "Yema Creme",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "yemaCreme",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -240,7 +240,7 @@ const seedProducts: Product[] = [
   {
     id: "mango-yema",
     name: "Mango Yema",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "mangoYema",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -249,7 +249,7 @@ const seedProducts: Product[] = [
   {
     id: "strawberry-yema",
     name: "Strawberry Yema",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "strawberryYema",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -258,7 +258,7 @@ const seedProducts: Product[] = [
   {
     id: "ube-yema",
     name: "Ube Yema",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "ubeYema",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -267,7 +267,7 @@ const seedProducts: Product[] = [
   {
     id: "pandan-yema",
     name: "Pandan Yema",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "pandanYema",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -276,7 +276,7 @@ const seedProducts: Product[] = [
   {
     id: "mocha-yema",
     name: "Mocha Yema",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "mochaYema",
     occasions: ["Birthday", "Family gathering"],
     variants: [],
@@ -285,7 +285,7 @@ const seedProducts: Product[] = [
   {
     id: "vanilla-yema",
     name: "Vanilla Yema",
-    blurb: "Product photo/name from the supplied Mer-Nel's Facebook menu references. Ask the bakery to confirm current size, price and availability.",
+    blurb: "Ask the bakery to confirm current size, price and availability.",
     photo: "vanillaYema",
     occasions: ["Birthday", "Family gathering"],
     variants: [],

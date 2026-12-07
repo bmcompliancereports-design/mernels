@@ -117,7 +117,7 @@ const BoxReel = forwardRef<ReelHandle, { className?: string; still?: boolean }>(
   return (
     <div className={`relative max-w-full ${className}`} style={box}>
       {fallback ? (
-        <canvas ref={canvas} width={480} height={639} role="img" aria-label={reelAsset.alt} className="reel-shadow h-full w-full object-contain" />
+        <canvas ref={canvas} width={640} height={852} role="img" aria-label={reelAsset.alt} className="reel-shadow h-full w-full object-contain" />
       ) : (
         <video
           ref={video}

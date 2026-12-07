@@ -8,13 +8,13 @@
 |---|---|
 | Site routes | Home, story, shop, product, order, tracking, inquiry and owner dashboard are implemented in the workspace. |
 | Cake catalog | 21 cake photo/name listings are wired from the user-supplied Mer-Nel’s Facebook references. Eight size/price combinations across six product groups are entered from the supplied menu reference. Other pictured products are inquiry-only until size/price details are available. See `docs/ASSET_MANIFEST.md`. |
-| Hero motion | A transparent red-box clip (AI-generated, user-supplied) is scrubbed by scroll on desktop, plays once on phones, and holds the open box under reduced motion. A canvas frame sequence is the fallback. See `docs/MOTION_IMPLEMENTATION.md`. Two MOTION_SPEC items are not built: the add-to-order toast (3.5) and the foldable branch/FAQ panel (3.7). |
+| Opening | Four scroll-linked scenes: closed red box, heart cake, open red box on white, storefront. The box opening is a 59-frame canvas sequence cut from the supplied clip (AI-generated); stills show under reduced motion. Slots for the four scene clips and a promotional video are in `src/assets/clips/` (none supplied yet). Two MOTION_SPEC items are not built: the add-to-order toast (3.5) and the foldable branch/FAQ panel (3.7). |
 | Product photos | Product photos from the supplied Facebook references are in `src/assets/products/`. User-provided stop-motion and high-resolution box/cake frames remain in `src/assets/unboxing/`. |
 | Location and founder photos | The supplied Mt. Makiling photo, the aerial title plate (framed, never a background, its baked-in tagline flagged as unverified) and the Makiling elevation map are in the Los Baños chapter, plus three archive photos with neutral captions. Rights and captions need confirmation. |
 | Ordering | Browser-only prototype using localStorage. Availability is not live; orders do not leave this browser, nothing is charged, and nothing is sent to Mer-Nel’s. Dashboard has no authentication. |
 | Technology | Vite 7 + React 19 + Tailwind v4 + GSAP/ScrollTrigger. `npm run build` makes a single static `dist/index.html` (17 MB); `npm run build:split` makes a hosting build; no PostgreSQL/Neon backend is configured. |
-| Production deployment | Not deployed to Vercel; no deployment was requested or authorized. |
-| Verification | `npm ci`, `npx tsc --noEmit` and `npm run build` pass. Lighthouse 13.7.0 (lab): accessibility 100 and SEO 100; performance 26 to 37 for the single file, 61 to 96 for the split build. Real Safari/iOS and screen readers not tested. See `docs/G_STUDIO_RUN_REPORT.md`. |
+| Deployment | Preview only (noindex, sign-in protected). No public production launch. |
+| Verification | 8 Dec 2026: `npx tsc --noEmit`, both builds, and headless Chromium checks of the opening at 390×844, 375×667, 1440×900 and reduced motion; no horizontal overflow on any route at 390 px. Lighthouse figures in `docs/G_STUDIO_RUN_REPORT.md` predate this opening. Real Safari/iOS and screen readers not tested. |
 
 ## Run it
 
@@ -40,7 +40,8 @@ The “21-Cakes-4K” Google Drive folder’s 11 split ZIP parts have not been d
 - `src/assets/reel/`: transparent red-box WebM, still frames and the canvas fallback frames.
 - `src/lib/motion.ts`: GSAP/ScrollTrigger and desktop/mobile/reduced-motion mode selection.
 - `src/lib/store.ts`: catalog and demo data layer; all order/cart records persist only in browser localStorage.
-- `src/sections/CakeStage.tsx`, `BoxReel.tsx`: pinned desktop scrub, phone play-once and the reduced-motion still.
+- `src/sections/Opening.tsx`, `FrameReel.tsx`, `PromoVideo.tsx`: the four opening scenes and the video module. `BoxReel.tsx` is used by the closing section.
+- `src/assets/clips.ts`, `src/assets/clips/`: drop-in footage (see the README there).
 - `src/sections/*.tsx`, `src/pages/*.tsx`: site sections, catalog and demo workflows.
 - `docs/`: asset manifest, fact-check notes, visual direction and experience architecture.
 
