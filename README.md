@@ -40,6 +40,7 @@ The “21-Cakes-4K” Google Drive folder’s 11 split ZIP parts have not been d
 - `src/assets/reel/`: transparent red-box WebM, still frames and the canvas fallback frames.
 - `src/lib/motion.ts`: GSAP/ScrollTrigger and desktop/mobile/reduced-motion mode selection.
 - `src/lib/store.ts`: catalog and demo data layer; all order/cart records persist only in browser localStorage.
+- `src/sections/Celebration.tsx`, `People.tsx`: the celebration and people chapters.
 - `src/sections/Opening.tsx`, `FrameReel.tsx`, `PromoVideo.tsx`: the four opening scenes and the video module. `BoxReel.tsx` is used by the closing section.
 - `src/assets/clips.ts`, `src/assets/clips/`: drop-in footage (see the README there).
 - `src/sections/*.tsx`, `src/pages/*.tsx`: site sections, catalog and demo workflows.

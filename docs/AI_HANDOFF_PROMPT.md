@@ -77,7 +77,8 @@ The user supplied `https://savedly.net/f/jyfpt9yj`, a 10-second MOV. The origina
 
 - `src/sections/Opening.tsx` — the four scroll-linked opening scenes (replaces the earlier hero).
 - `src/sections/Place.tsx` — Makiling scene and match cut.
-- `src/sections/Founders.tsx` — timeline and archive reveal.
+- `src/sections/Celebration.tsx`, `People.tsx` — the celebration and people chapters on Home.
+- `src/sections/Founders.tsx` — timeline and archive reveal (Our Story page only).
 - `src/sections/Collection.tsx` — editorial collection and route entry.
 - `src/pages/Shop.tsx`, `src/pages/Product.tsx`, `src/lib/routeMotion.ts` — shop/detail shared-image transition.
 - `src/sections/Configurator.tsx`, `src/sections/Closing.tsx` — configurator and final brand echo.

@@ -21,7 +21,7 @@ Menu-confirmed sizes and prices (6 products, 8 options): Full roll with Yema Fil
 | `src/assets/reel/` | `mernels-red-box-transparent.webm` (VP9 alpha, about 2.2 MB, AI-generated clip), `box-closed.webp`, `box-open.webp`, 59 frames at 640×852 re-cut from the clip |
 | `src/assets/clips/` | Empty slots for the four scene clips and the promotional video (`README.md` there lists the names) |
 | `src/assets/unboxing/` | Supplied stop-motion frames and high-resolution box views. The `hi-*` files are 1856×2304, a common image-generator size, and the open box in `hi-open-white.jpg` is red inside while the other box photos are white inside: confirm they are real photographs before launch |
-| `src/assets/places/` | `storefront.jpg` (IMG archive storefront with a 28 px stray strip trimmed; scene 4), `mount-makiling.webp` (IMG_6481), `makiling-forest-reserve-elevation-map.webp` (IMG_6483), `los-banos-home-of-mernels.jpg` (IMG_6487, framed plate only; warm grade and text are baked in) |
+| `src/assets/places/` | `storefront.jpg` (IMG archive storefront with a 28 px stray strip trimmed; scene 4), `three-cakes.jpg` (copy of the three-cakes menu photograph with its black bottom edge trimmed; Celebration), `mount-makiling.webp` (IMG_6481), `makiling-forest-reserve-elevation-map.webp` (IMG_6483), `los-banos-home-of-mernels.jpg` (IMG_6487, framed plate only; warm grade and text are baked in) |
 | `src/assets/archive/` | Three archive photos (IMG_6465, 6466, 6468); captions neutral, subjects and dates unconfirmed |
 | `src/assets/images/` | Four cake and hero photos carried over from the original handoff |
 | Fonts | Self-hosted through `@fontsource` (Newsreader variable, Manrope variable, DM Mono 400 and 500), latin and latin-ext |

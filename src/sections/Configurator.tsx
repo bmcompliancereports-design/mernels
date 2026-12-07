@@ -71,7 +71,7 @@ export default function Configurator() {
           </div>
         </div>
         <div className="md:col-span-5">
-          <p className="eyebrow mb-5 text-heritage">05 · Celebrate with Mer-Nel's</p>
+          <p className="eyebrow mb-5 text-heritage">Celebrate with Mer-Nel's</p>
           <MaskLines lines={["Set it up for", "the occasion."]} className="h-section !text-[clamp(2.3rem,3.8vw,4.2rem)]" />
           <form
             className="mt-8 space-y-6"

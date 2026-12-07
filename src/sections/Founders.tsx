@@ -75,7 +75,7 @@ export default function Founders({ compact = true }: { compact?: boolean }) {
   return (
     <section ref={root} id="founders" className="bg-cream px-[var(--gutter)] py-20 md:py-32" aria-label="Founders">
       <div className="mx-auto max-w-[1500px]">
-        <p className="eyebrow mb-6 text-heritage">03 · The founders</p>
+        <p className="eyebrow mb-6 text-heritage">The founders</p>
         <MaskLines lines={["Two names, one", "hometown story."]} className="h-section md:max-w-[62%]" />
         <div className="mt-6 grid gap-4 border-y py-5 foil-rule md:grid-cols-12 md:gap-8">
           <p className="editorial-copy md:col-span-5">Merle and Nelson’s work in food service came before the cake house they opened in Los Baños in the mid-1990s.</p>

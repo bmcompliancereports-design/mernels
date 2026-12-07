@@ -26,3 +26,12 @@ Full rebuild of the look and motion. Details, measured results, deviations and o
 - Removed tool and process wording from public copy; kept the independent-concept and demo-order notices.
 - Start year now follows the directive's "mid-1990s" wording; removed the "30 years" claims.
 - Removed the drawn ridgeline over the Makiling photograph.
+
+## 8 Dec 2026 — Part 1 art direction
+
+- Cream frame around the opening that opens with the box and returns for Los Baños and the people.
+- Information card with a link to the cakes; two detail cards in the cake scene.
+- New Celebration and People chapters from photographs already in the project; the year-by-year founders block now appears on Our Story only.
+- Number prefixes removed from section labels.
+
+Still to confirm: that the storefront photograph may be used (it is not the storefront described for the fourth clip); the "Happy Valentine's Day!" greeting on the opening box; that the white-background box and close-up pictures are real photographs; permission for the cakes, bakery and award photographs; a clean original of the aerial image.

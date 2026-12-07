@@ -6,13 +6,15 @@ Awwwards references were benchmarks only; no source was copied. Tokens come from
 
 | Scene | Implementation | Desktop / phone / reduced motion |
 |---|---|---|
-| 1 Closed box (`Opening`) | Deep red stage, "Home of the Famous Chocolate Cake" set behind the box and masked by its edge; restrained push while scrolling | Sticky 280svh stage on desktop and phone; still under reduced motion |
-| 2 Heart cake (`Opening`, `FrameReel`) | Box opens from scroll progress (cake in view within about 0.6 of a screen), title recedes, close-up card lifts, one caption line | Same; desktop moves the box to centre |
-| 3 Red box on white | A red fold flattens as a white sheet rises over the cake; wordmark and one line | Shorter than scene 2 |
-| 4 Storefront | Uncovered from a red field; slow vertical pan on desktop, slight parallax on phone; location line only | Still under reduced motion |
-| Video module (`PromoVideo`) | Fixed 4:5 (phone) or 16:9 frame; muted, visible play button once `promo.mp4` exists; heart-cake still marked "Coming" until then | Same in all modes |
-| Los Baños chapter (`Place`) | Makiling circular aperture, framed aerial plate, elevation-map field notes | Scrub on desktop only; static on phone and reduced motion |
-| Founders timeline | Spine draw, row reveals, archive photo cross-fade | Cross-fade only on desktop |
+| 1 Closed box (`Opening`) | Deep red stage inside a thin cream frame; oversized title masked by the box; information card with a "See the cakes" link | Sticky 280svh stage; framed still under reduced motion |
+| 2 Heart cake (`Opening`, `FrameReel`) | Box opens from scroll (p 0.12–0.50) and the frame opens with it (p 0.12–0.40); two detail cards assemble (p 0.54–0.74) and part (p 0.88–0.99) | Desktop moves the box to centre; reduced motion shows the cards as a static pair |
+| 3 Red box on white | A red fold flattens as a white sheet rises over the cake; wordmark and one line | Unframed, shorter than scene 2 |
+| 4 Storefront | Framed again; uncovered, then "Los Baños" rises on a solid red panel; slow pan on desktop, slight parallax on phone | Still under reduced motion |
+| Video module (`PromoVideo`) | Fixed 4:5 (phone) or 16:9 frame; muted, visible play button once `promo.mp4` exists; close-up still marked "Coming" until then | Same in all modes |
+| Los Baños detail (`Place`) | Makiling circular aperture, framed aerial plate, elevation-map field notes | Scrub on desktop only; static under reduced motion |
+| Celebration (`Celebration`) | "For the celebration." interlocking with one photograph; crops from the same picture slide in and part. No pinning | One crop on phone, two on desktop; static under reduced motion |
+| People (`People`) | Framed archive photograph settles from 1.06 to 1.00; one line on a red panel; smaller second photograph | Static under reduced motion |
+| Founders timeline (`/our-story` only) | Spine draw, row reveals, archive photo cross-fade | Cross-fade only on desktop |
 | Collection (`Collection`) | Index list with sticky stage; clip-path image swap; hover and focus sync | Single column below 768 px |
 | Collection to product | Shared-element view transition (`cake-{id}`) | Plain navigation if unsupported or reduced |
 | Menu | Off-canvas dialog: focus trap, Esc, focus return, scroll lock | Fades in reduced motion |
@@ -22,7 +24,12 @@ Awwwards references were benchmarks only; no source was copied. Tokens come from
 
 ## Checked (headless Chromium, 8 Dec 2026)
 
-The four scenes at 390×844, 375×667 and 1440×900; reduced-motion stills; clip slots with dummy footage (scrubbed by scroll, still kept if a clip is absent); video module play button, muted start, unchanged height; no horizontal overflow on any route at 390 px; no console errors. Older checks of the later sections are in `G_STUDIO_RUN_REPORT.md`.
+At 390×844, 390×664, 375×667 and 1440×900: cake fully visible within one screen of scroll; no card or caption over the cake; information card clear of the box; no horizontal overflow on the main routes; no console errors. Reduced-motion stills at phone and desktop. Clip slots with stand-in footage, including the wipe; video play button, muted start, unchanged height. "See the cakes", "Read the full story" and add-to-demo-order work.
+
+## Departures from the Part 1 directive
+
+- Detail cards run at p 0.54–0.74 and part at p 0.88 (directive: 0.56–0.80 and 0.84), so both stay on screen long enough to read.
+- The second card shows on phones 620 px tall and up (directive: 740 px, which would hide it on most iPhones in Safari). It was checked not to cover the cake.
 
 ## Not built
 

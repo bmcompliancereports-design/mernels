@@ -1,9 +1,10 @@
 import { useEffect } from "react";
 import Opening from "../sections/Opening";
 import Closing from "../sections/Closing";
+import Celebration from "../sections/Celebration";
 import Collection from "../sections/Collection";
 import Configurator from "../sections/Configurator";
-import Founders from "../sections/Founders";
+import People from "../sections/People";
 import Pickup from "../sections/Pickup";
 import PromoVideo from "../sections/PromoVideo";
 import Place from "../sections/Place";
@@ -24,7 +25,8 @@ export default function Home() {
       <Opening />
       <PromoVideo />
       <Place />
-      <Founders />
+      <Celebration />
+      <People />
       <Collection />
       <Configurator />
       <Pickup />

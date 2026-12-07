@@ -52,7 +52,7 @@ export default function Place() {
         </div>
 
         <div className="mk-card relative z-10 bg-cream px-[var(--gutter)] py-10 text-choc md:absolute md:bottom-[9vh] md:left-[var(--gutter)] md:w-[41vw] md:max-w-[40rem] md:px-12 md:py-12">
-          <p className="eyebrow mb-5 text-heritage">02 · Los Baños, Laguna</p>
+          <p className="eyebrow mb-5 text-heritage">Los Baños, Laguna</p>
           <MaskLines lines={["It began on", "The Grove Ave.,", "Los Baños."]} className="text-[clamp(2.1rem,3.5vw,3.7rem)]" />
           <div className="mt-6 space-y-4 text-[1.02rem]">
             <p>Public accounts place the formal opening of Mer-Nel's Cake House in the mid-1990s.</p>

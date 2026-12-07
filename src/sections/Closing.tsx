@@ -28,7 +28,7 @@ export default function Closing() {
     <section ref={root} id="closing" aria-label="Come home to Los Baños" className="on-red bg-heritage text-cream">
       <div className="grid min-h-[100vh] md:grid-cols-12">
         <div className="flex flex-col justify-center px-[var(--gutter)] py-24 md:col-span-7 md:py-32">
-          <p className="eyebrow cl-fade mb-6">08 · Come home to Los Baños</p>
+          <p className="eyebrow cl-fade mb-6">Come home to Los Baños</p>
           <MaskLines lines={["Take a Mer-Nel's", "cake home from", "Los Baños."]} className="h-display !text-[clamp(3rem,6.6vw,7.4rem)]" />
           <p className="cl-fade mt-8 max-w-[32rem] text-[1.05rem]">
             Branch addresses and hours appear here once Mer-Nel's confirms them. The founding address is The Grove Ave., Los Baños, Laguna.
