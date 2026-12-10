@@ -15,8 +15,8 @@ interface HeaderProps {
 
 const NAV_ITEMS = [
   { href: '#opening', label: 'Opening' },
+  { href: '#founders', label: 'Our Story' },
   { href: '#collection', label: 'Collection' },
-  { href: '#founders', label: 'Founders' },
   { href: '#dedication-studio', label: 'Dedication' },
   { href: '#membership', label: 'Red Box Club' },
   { href: '#branches', label: 'Branches' },

@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react';
 
 const CHAPTERS = [
   { id: 'opening', num: '00', label: '1996 Film' },
-  { id: 'los-banos', num: '01', label: 'Makiling' },
-  { id: 'collection', num: '02', label: '21 Cakes' },
-  { id: 'founders', num: '03', label: 'Merle & Nelson' },
+  { id: 'founders', num: '01', label: 'The Story' },
+  { id: 'los-banos', num: '02', label: 'Makiling' },
+  { id: 'collection', num: '03', label: '21 Cakes' },
   { id: 'dedication-studio', num: '04', label: 'Write in Icing' },
   { id: 'membership', num: '05', label: 'Red Box Club' },
   { id: 'branches', num: '06', label: 'Pickup' },

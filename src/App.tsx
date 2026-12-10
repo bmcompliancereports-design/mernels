@@ -1,14 +1,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ArrowRight, X } from 'lucide-react';
-import { CakeCollectionSection } from './components/CakeCollectionSection';
+import { CakeGallerySection } from './components/CakeGallerySection';
+import { GoldenStorySection } from './components/GoldenStorySection';
 import { CakeQuickViewModal } from './components/CakeQuickViewModal';
 import { ChapterRail } from './components/ChapterRail';
 import { ConfiguratorSection } from './components/ConfiguratorSection';
 import { DedicationStudioSection } from './components/DedicationStudioSection';
 import { EditorialFilmPlate } from './components/EditorialFilmPlate';
 import { FoundersFullStoryPage } from './components/FoundersFullStoryPage';
-import { FoundersSection } from './components/FoundersSection';
 import type { DriveSyncState } from './components/GoogleDriveSyncBar';
 import { Header, type HeaderAppView } from './components/Header';
 import { KineticCursor } from './components/KineticCursor';
@@ -456,18 +456,14 @@ export default function App() {
               skipIntroInitially={openingSettled}
               onFilmSettled={() => setOpeningSettled(true)}
             />
+            <GoldenStorySection onOpenFoundersStory={handleOpenFoundersStory} />
             <PlaceBoardsSection />
-            <CakeCollectionSection
+            <CakeGallerySection
               cakes={cakes}
-              driveSyncState={driveSyncState}
-              onDriveSignInAndSync={handleDriveSignInAndSync}
-              onDriveResync={handleDriveResync}
-              onDriveSignOut={handleDriveSignOut}
               onInspectCake={setInspectedCake}
               onSelectForDemoOrder={handleSelectForDemoOrder}
               onOpenPriceList={handleOpenPriceList}
             />
-            <FoundersSection onOpenFoundersStory={handleOpenFoundersStory} />
             <DedicationStudioSection
               onCarryDedicationToOrder={handleCarryDedicationToOrder}
             />

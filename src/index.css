@@ -163,3 +163,9 @@ body {
 }
 
 /* Reduced-motion overrides removed: motion is always on (see src/lib/forceMotion.ts). */
+
+/* Golden Story chapter ticks */
+.gs-tick { color: var(--gs-muted); opacity: 0.55; transition: opacity 0.3s ease, color 0.3s ease; }
+.gs-tick .gs-tick-dot { background: var(--gs-rule); transition: transform 0.3s ease, background 0.3s ease; }
+.gs-tick[data-active] { opacity: 1; color: var(--gs-fg); }
+.gs-tick[data-active] .gs-tick-dot { background: var(--gs-fg); transform: scale(1.5); }
