@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+/* Always-on motion: the reduced-motion fallbacks never apply (see src/lib/forceMotion.ts). */
+@custom-variant motion-reduce (&:where(.force-reduced-motion, .force-reduced-motion *));
+@custom-variant motion-safe (&);
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-icing: "Great Vibes", Georgia, cursive;
+
+  --color-mernel-red: #C4161C;
+  --color-mernel-red-deep: #A51117;
+  --color-studio-white: #FFFFFF;
+  --color-archival-paper: #F9F9F7;
+  --color-ink-carbon: #111111;
+  --color-ink-muted: #575754;
+}
+
+:root {
+  --mernel-red: #C4161C;
+  --mernel-red-deep: #A51117;
+  --studio-white: #FFFFFF;
+  --archival-paper: #F9F9F7;
+  --ink-carbon: #111111;
+  --ink-muted: #575754;
+  --hairline: rgba(17, 17, 17, 0.12);
+  --hairline-strong: rgba(17, 17, 17, 0.24);
+  --hairline-red: rgba(196, 22, 28, 0.35);
+  --cake-name-wght: 360;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--studio-white);
+  color: var(--ink-carbon);
+  font-family: var(--font-sans);
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--studio-white);
+  color: var(--ink-carbon);
+  margin: 0;
+}
+
+#root {
+  overflow-x: clip;
+}
+
+/* Variable-font cake title with locked optical sizing & line metrics for 0.00 CLS */
+.cake-title-variable {
+  font-family: var(--font-display);
+  font-optical-sizing: none;
+  font-variation-settings: "wght" var(--cake-name-wght, 360), "opsz" 36;
+  line-height: 1.16;
+  text-wrap: balance;
+  will-change: font-variation-settings;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft vertical edge mask for full-bleed Place Boards without card frames */
+.place-board-mask {
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 5%,
+    black 95%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 5%,
+    black 95%,
+    transparent 100%
+  );
+}
+
+/* Crisp architectural focus rings */
+:focus-visible {
+  outline: 2px solid var(--mernel-red);
+  outline-offset: 3px;
+}
+
+/* Official Google Sign-In button styling for Google Drive integration */
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  background-color: #ffffff;
+  border: 1px solid #747775;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: "Roboto", var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  height: 40px;
+  letter-spacing: 0.25px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 14px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.gsi-material-button:hover:not(:disabled) {
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.28), 0 1px 3px 1px rgba(60, 64, 67, 0.14);
+  border-color: #5f6368;
+}
+
+.gsi-material-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.gsi-material-button .gsi-material-button-content-wrapper {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.gsi-material-button .gsi-material-button-icon {
+  height: 18px;
+  margin-right: 10px;
+  min-width: 18px;
+  width: 18px;
+}
+
+.gsi-material-button .gsi-material-button-contents {
+  flex-grow: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Reduced-motion overrides removed: motion is always on (see src/lib/forceMotion.ts). */

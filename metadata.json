@@ -1,0 +1,6 @@
+{
+  "name": "Mer-Nel’s Cake House — Culinary Monograph by G. Studio",
+  "description": "Independent redesign concept by G. Studio. An editorial culinary monograph celebrating Mer-Nel’s Cake House and Los Baños, Laguna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
