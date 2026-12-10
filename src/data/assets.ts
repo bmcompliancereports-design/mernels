@@ -78,6 +78,9 @@ export const PROJECT_ASSETS = {
   },
 } as const;
 
+export const OPENING_ATTRIBUTION =
+  'Original concept and art direction of Bons of G. Studio. Not (yet) the official Mer-Nel’s website app.';
+
 export const PERSISTENT_ATTRIBUTION =
   'Independent redesign concept by G. Studio. Not the official Mer-Nel’s website.';
 

@@ -3,6 +3,7 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ArrowDown, ArrowRight, Play, RotateCcw } from 'lucide-react';
 import {
+  OPENING_ATTRIBUTION,
   PERSISTENT_ATTRIBUTION,
   PROJECT_ASSETS,
   UNIFIED_THEME_STATEMENT,
@@ -446,135 +447,81 @@ export function OpeningSection({
             return;
           }
 
-          // MOBILE STAGE 2 CHOREOGRAPHY (< 1024px, non-reduced)
+          // MOBILE STAGE 2 CHOREOGRAPHY (< 1024px): pinned + scrubbed, like desktop.
+          // The screen holds while the reader scrolls: the closed red box pushes
+          // in, an aperture opens from its centre into the red Heart Cake plate,
+          // the icing flower turns and the Makiling ridgeline draws itself.
           if (isMobile) {
-            const mobileActs = gsap.utils.toArray<HTMLElement>('[data-mobile-act]');
-            mobileActs.forEach((act) => {
-              const headings = act.querySelectorAll<HTMLElement>('[data-mobile-heading]');
-              const aperture = act.querySelector<HTMLElement>('[data-mobile-aperture]');
-              const media = act.querySelector<HTMLElement>('[data-mobile-media]');
-              const copyNodes = act.querySelectorAll<HTMLElement>('[data-mobile-copy]');
-              const flowerNode = act.querySelector<HTMLElement>('[data-mobile-act3-flower]');
+            const stage = sectionRef.current?.querySelector<HTMLElement>('[data-mobile-stage]');
+            const act1 = stage?.querySelector<HTMLElement>('[data-mobile-act="closed-box"]');
+            const act2 = stage?.querySelector<HTMLElement>('[data-mobile-act="heart-cake"]');
+            if (!stage || !act1 || !act2) return;
 
-              const mobileTl = gsap.timeline({
-                scrollTrigger: {
-                  trigger: act,
-                  start: 'top 90%',
-                  toggleActions: 'play none none none',
-                  invalidateOnRefresh: true,
-                },
-              });
+            const h1 = act1.querySelectorAll<HTMLElement>('[data-mobile-heading]');
+            const ap1 = act1.querySelector<HTMLElement>('[data-mobile-aperture]');
+            const media1 = act1.querySelector<HTMLElement>('[data-mobile-media]');
+            const copy1 = act1.querySelectorAll<HTMLElement>('[data-mobile-copy]');
+            const h2 = act2.querySelectorAll<HTMLElement>('[data-mobile-heading]');
+            const ap2 = act2.querySelector<HTMLElement>('[data-mobile-aperture]');
+            const media2 = act2.querySelector<HTMLElement>('[data-mobile-media]');
+            const copy2 = act2.querySelectorAll<HTMLElement>('[data-mobile-copy]');
+            const flower = act2.querySelector<HTMLElement>('[data-mobile-act3-flower]');
+            const ridgePath = act2.querySelector<SVGPathElement>(
+              '[data-opening-mobile-ridgeline] [data-ridgeline-primary]'
+            );
 
-              if (headings.length > 0) {
-                mobileTl.fromTo(
-                  headings,
-                  { yPercent: 100, skewY: 3, opacity: 0 },
-                  {
-                    yPercent: 0,
-                    skewY: 0,
-                    opacity: 1,
-                    duration: 0.85,
-                    stagger: 0.08,
-                    ease: 'power4.out',
-                  },
-                  0
-                );
-              }
+            // Act 1 builds in as the stage arrives
+            gsap
+              .timeline({
+                scrollTrigger: { trigger: stage, start: 'top 80%', end: 'top top', scrub: 0.6 },
+              })
+              .fromTo(h1, { yPercent: 105, opacity: 0 }, { yPercent: 0, opacity: 1, stagger: 0.08, ease: 'power3.out' }, 0)
+              .fromTo(ap1, { clipPath: 'inset(22% 14% 22% 14%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'power3.out' }, 0.05)
+              .fromTo(media1, { scale: 1.25 }, { scale: 1.05, ease: 'none' }, 0.05)
+              .fromTo(copy1, { y: 24, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.08, ease: 'power2.out' }, 0.25);
 
-              if (aperture) {
-                mobileTl.fromTo(
-                  aperture,
-                  { clipPath: 'inset(16% 8% 16% 8%)', opacity: 0.25 },
-                  {
-                    clipPath: 'inset(0% 0% 0% 0%)',
-                    opacity: 1,
-                    duration: 0.9,
-                    ease: 'power4.out',
-                  },
-                  0.06
-                );
-              }
+            gsap.set(act2, { clipPath: 'inset(50% 50% 50% 50%)' });
+            gsap.set(h2, { yPercent: 105, opacity: 0 });
+            gsap.set(copy2, { y: 24, opacity: 0 });
+            gsap.set(ap2, { scale: 0.72, rotate: -7, opacity: 0 });
+            if (flower) gsap.set(flower, { scale: 0.45, rotation: -48, opacity: 0.05 });
+            let ridgeLen = 0;
+            if (ridgePath && typeof ridgePath.getTotalLength === 'function') {
+              ridgeLen = ridgePath.getTotalLength();
+              gsap.set(ridgePath, { strokeDasharray: ridgeLen, strokeDashoffset: ridgeLen });
+            }
 
-              if (media) {
-                mobileTl.fromTo(
-                  media,
-                  { scale: 1.18 },
-                  { scale: 1, duration: 1.0, ease: 'power3.out' },
-                  0.06
-                );
-              }
-
-              if (flowerNode) {
-                mobileTl
-                  .fromTo(
-                    flowerNode,
-                    { scale: 0.45, rotation: -48, opacity: 0.05 },
-                    {
-                      scale: 1.12,
-                      rotation: -6,
-                      opacity: 0.22,
-                      duration: 0.65,
-                      ease: 'power3.out',
-                    },
-                    0.1
-                  )
-                  .to(
-                    flowerNode,
-                    {
-                      scale: 1.0,
-                      rotation: 0,
-                      opacity: 0.18,
-                      duration: 0.48,
-                      ease: 'back.out(1.6)',
-                    },
-                    0.72
-                  );
-              }
-
-              if (copyNodes.length > 0) {
-                mobileTl.fromTo(
-                  copyNodes,
-                  { y: 20, opacity: 0 },
-                  {
-                    y: 0,
-                    opacity: 1,
-                    duration: 0.72,
-                    stagger: 0.08,
-                    ease: 'power3.out',
-                  },
-                  0.14
-                );
-              }
+            const tl = gsap.timeline({
+              defaults: { ease: 'none' },
+              scrollTrigger: {
+                trigger: stage,
+                start: 'top top',
+                end: '+=230%',
+                pin: true,
+                scrub: 0.8,
+                anticipatePin: 1,
+                invalidateOnRefresh: true,
+              },
             });
 
-            // Live scroll-scrubbed MakilingRidgeline draw on mobile
-            const mobileRidgeWrap = sectionRef.current?.querySelector<HTMLElement>(
-              '[data-opening-mobile-ridgeline]'
-            );
-            const mobileRidgePath =
-              mobileRidgeWrap?.querySelector<SVGPathElement>('[data-ridgeline-primary]');
-            if (
-              mobileRidgeWrap &&
-              mobileRidgePath &&
-              typeof mobileRidgePath.getTotalLength === 'function'
-            ) {
-              const ridgeLen = mobileRidgePath.getTotalLength();
-              gsap.set(mobileRidgePath, {
-                strokeDasharray: ridgeLen,
-                strokeDashoffset: ridgeLen,
-              });
-              gsap.to(mobileRidgePath, {
-                strokeDashoffset: 0,
-                ease: 'none',
-                scrollTrigger: {
-                  trigger: mobileRidgeWrap,
-                  start: 'top 92%',
-                  end: 'bottom 60%',
-                  scrub: 0.5,
-                  invalidateOnRefresh: true,
-                },
-              });
+            // 0.00-0.40: push into the closed box
+            tl.to(media1, { scale: 1.32, duration: 0.4 }, 0)
+              .to(h1, { yPercent: -40, opacity: 0, stagger: 0.03, duration: 0.18, ease: 'power2.in' }, 0.24)
+              .to(copy1, { y: -20, opacity: 0, duration: 0.14 }, 0.24)
+              // 0.36-0.60: the aperture opens from the box centre into red
+              .to(act2, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.26, ease: 'power3.inOut' }, 0.36)
+              // 0.52-1.00: Heart Cake plate settles, words rise, flower turns, ridge draws
+              .to(ap2, { scale: 1, rotate: 0, opacity: 1, duration: 0.24, ease: 'back.out(1.5)' }, 0.5)
+              .fromTo(media2, { scale: 1.2 }, { scale: 1, duration: 0.4 }, 0.5)
+              .to(h2, { yPercent: 0, opacity: 1, stagger: 0.05, duration: 0.18, ease: 'power3.out' }, 0.56)
+              .to(copy2, { y: 0, opacity: 1, stagger: 0.05, duration: 0.16, ease: 'power2.out' }, 0.66);
+            if (flower) {
+              tl.to(flower, { scale: 1.05, rotation: 12, opacity: 0.2, duration: 0.5 }, 0.5);
             }
+            if (ridgePath && ridgeLen) {
+              tl.to(ridgePath, { strokeDashoffset: 0, duration: 0.3 }, 0.7);
+            }
+            tl.to({}, { duration: 0.12 });
 
             return;
           }
@@ -868,7 +815,7 @@ export function OpeningSection({
               Touch to witness 30 years
             </p>
             <p className="mt-1.5 font-mono text-[10px] tracking-[0.1em] text-white/75">
-              {PERSISTENT_ATTRIBUTION}
+              {OPENING_ATTRIBUTION}
             </p>
           </div>
 
@@ -925,7 +872,7 @@ export function OpeningSection({
               </div>
 
               <p className="mt-2.5 font-mono text-[10px] text-white/65">
-                {PERSISTENT_ATTRIBUTION}
+                {OPENING_ATTRIBUTION}
               </p>
             </div>
           </div>
@@ -1139,10 +1086,12 @@ export function OpeningSection({
           </div>
         </div>
 
+        {/* Mobile Stage 2: pinned scrubbed stage (Closed Red Box -> Heart Cake) */}
+        <div data-mobile-stage className="relative h-[100svh] overflow-hidden bg-[#BA0F18]">
         {/* Mobile Stage 2 Plate 01: Closed Red Box */}
         <div
           data-mobile-act="closed-box"
-          className="border-b border-black/10 bg-white px-5 pt-22 pb-16 text-[#111111] sm:px-8"
+          className="absolute inset-0 flex flex-col justify-center bg-white px-5 pt-[72px] pb-6 text-[#111111] sm:px-8"
         >
           <div className="mx-auto max-w-[720px]">
             <div className="flex flex-wrap items-center justify-between gap-3">
@@ -1183,7 +1132,7 @@ export function OpeningSection({
 
             <div
               data-mobile-aperture
-              className="mt-7 overflow-hidden border border-black/10 bg-white will-change-[clip-path,opacity]"
+              className="mt-5 overflow-hidden border border-black/10 bg-white will-change-[clip-path,opacity]"
             >
               <img
                 data-mobile-media
@@ -1216,7 +1165,7 @@ export function OpeningSection({
         {/* Mobile Stage 2 Plate 02: 8" Heart Choco Delight */}
         <div
           data-mobile-act="heart-cake"
-          className="relative overflow-hidden bg-[#BA0F18] px-5 py-16 text-white sm:px-8"
+          className="absolute inset-0 flex flex-col justify-center overflow-hidden bg-[#BA0F18] px-5 pt-[72px] pb-6 text-white sm:px-8"
         >
           <CardstockGrain opacity={0.04} />
           <div
@@ -1254,7 +1203,7 @@ export function OpeningSection({
 
             <div
               data-mobile-aperture
-              className="mt-7 overflow-hidden border border-white/25 bg-[#BA0F18] shadow-xl shadow-black/20 will-change-[clip-path,opacity]"
+              className="mt-5 overflow-hidden border border-white/25 bg-[#BA0F18] shadow-xl shadow-black/20 will-change-[clip-path,opacity]"
             >
               <img
                 data-mobile-media
@@ -1274,7 +1223,7 @@ export function OpeningSection({
               three decades of Los Baños family celebrations.
             </p>
 
-            <div data-opening-mobile-ridgeline className="mt-10 opacity-85">
+            <div data-opening-mobile-ridgeline className="mt-5 opacity-85">
               <MakilingRidgeline
                 strokeColor="#FFFFFF"
                 strokeWidth={1.15}
@@ -1285,6 +1234,7 @@ export function OpeningSection({
 
             <p className="mt-4 font-mono text-[10px] text-white/80">{PERSISTENT_ATTRIBUTION}</p>
           </div>
+        </div>
         </div>
       </div>
     </section>
