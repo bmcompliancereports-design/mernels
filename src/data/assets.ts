@@ -35,8 +35,8 @@ export const PROJECT_ASSETS = {
         src: '/assets/founders/founders-era1-kitchen.jpg',
         plateCode: 'Plate IV-01',
         caption:
-          'Merle Mendoza Balicao and Nelson Balicao inspecting a finished chocolate cake inside the signature red Mer-Nel’s box.',
-        alt: 'Founders Merle Mendoza Balicao and Nelson Balicao in matching crimson Mer-Nel’s aprons inspecting a chocolate cake in a red Mer-Nel’s box',
+          'Merle Mendoza Balicao glazing chocolate cakes while Nelson Balicao ties a plain cake box with twine, under a single lamp in a modest early kitchen.',
+        alt: 'Merle Mendoza Balicao spreading chocolate glaze on round cakes while Nelson Balicao ties a cake box with twine in a rustic kitchen',
       },
       {
         id: 'three-cakes',
@@ -45,7 +45,7 @@ export const PROJECT_ASSETS = {
         plateCode: 'Plate IV-02',
         caption:
           'Hands-on cake-house preparation—honoring the discipline that began with a modest oven, a hand mixer, and three hoped-for orders a day.',
-        alt: 'Close documentary portrait of Merle and Nelson Balicao in matching crimson aprons lifting the lid of a red Mer-Nel’s cake box',
+        alt: 'Merle Balicao piping chocolate trim on a heart cake while Nelson Balicao sets another into a red box beside stacked red boxes',
       },
       {
         id: 'valentines-heart',
@@ -53,8 +53,8 @@ export const PROJECT_ASSETS = {
         src: '/assets/founders/founders-era3-valentines-heart.jpg',
         plateCode: 'Plate IV-03',
         caption:
-          'Presenting the ribboned red Valentine’s heart-shaped cake box—recalling the 1980 IRRI order that defined Mer-Nel’s signature form.',
-        alt: 'Merle and Nelson Balicao in matching crimson Mer-Nel’s aprons holding a ribboned Valentine’s Day heart-shaped cake box inside the Los Baños bakery',
+          'Piping and boxing a tray of chocolate heart cakes for an institutional order—recalling the 1980 IRRI order that defined Mer-Nel’s signature form.',
+        alt: 'Merle Balicao piping a heart cake while Nelson Balicao lifts a glazed heart cake into a red box, beside an institutional order clipboard',
       },
       {
         id: 'lopez-avenue',
@@ -62,8 +62,8 @@ export const PROJECT_ASSETS = {
         src: '/assets/founders/founders-era4-lopez-avenue.jpg',
         plateCode: 'Plate IV-04',
         caption:
-          'Beneath the Mer-Nel’s Cake House wall sign and glass display counter, handing over the rigid red box tied in ribbon.',
-        alt: 'Merle and Nelson Balicao in matching crimson aprons standing before the Mer-Nel’s Cake House sign and glass showcase holding a ribboned red box',
+          'Opening the doors on Lopez Avenue—Nelson at the shop door, Merle behind the glass counter of red boxes and chocolate cakes.',
+        alt: 'Nelson Balicao opening the shop door at night while Merle Balicao smiles behind a glass counter of chocolate cakes and red boxes',
       },
       {
         id: 'growth-bakery',
@@ -71,18 +71,18 @@ export const PROJECT_ASSETS = {
         src: '/assets/founders/founders-era5-growth-bakery.jpg',
         plateCode: 'Plate IV-05',
         caption:
-          'Daily kitchen craftsmanship in Los Baños—from three orders a day to over 500 cakes baked daily across Laguna.',
-        alt: 'Merle and Nelson Balicao in matching crimson Mer-Nel’s aprons boxing a freshly piped chocolate cake at the bakery counter',
+          'A full production floor in Los Baños—from three orders a day to over 500 cakes baked daily across Laguna.',
+        alt: 'Merle and Nelson Balicao boxing a heart cake on a busy production floor lined with cake racks, red boxes and staff',
       },
     ] as readonly FoundersTimelinePhoto[],
   },
 } as const;
 
 export const OPENING_ATTRIBUTION =
-  'Original concept and art direction of Bons of G. Studio. Not (yet) the official Mer-Nel’s website app.';
+  'Original Concept and Art Direction of G. Studio by Bons. Not (yet) the official Mer-Nel’s website app.';
 
 export const PERSISTENT_ATTRIBUTION =
-  'Independent redesign concept by G. Studio. Not the official Mer-Nel’s website.';
+  'Original Concept and Art Direction of G. Studio by Bons. Not (yet) the official Mer-Nel’s website app.';
 
 export const UNIFIED_THEME_STATEMENT =
   'Every Celebration Has a Name — The Red Box of Los Baños, Carried from One Generation to the Next.';
@@ -259,4 +259,4 @@ export const FOUNDERS_PUBLISHED_SOURCES: readonly FoundersPublishedSource[] = [
 ] as const;
 
 export const FOUNDERS_ARCHIVAL_NOTE =
-  'All historical details on this page are drawn strictly from published editorial records. Independent redesign concept by G. Studio. Not the official Mer-Nel’s website.';
+  'All historical details on this page are drawn strictly from published editorial records. Original Concept and Art Direction of G. Studio by Bons. Not (yet) the official Mer-Nel’s website app.';

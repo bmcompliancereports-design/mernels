@@ -44,7 +44,7 @@ const SCENES: Scene[] = [
     body: 'After her father’s unexpected passing, Merle Mendoza stepped up for her mother and four younger siblings. At the UPLB Student Union Cafeteria she learned to bake, decorate and deliver — and met Nelson Balicao, a baker and occasional driver.',
     bodyShort: 'After her father’s passing, Merle Mendoza stepped up for her family. At the UPLB cafeteria she learned to bake — and met Nelson Balicao.',
     image: '/assets/founders/founders-era1-kitchen.jpg',
-    imageAlt: 'Merle and Nelson Balicao in crimson aprons inspecting a chocolate cake in a red Mer-Nel’s box',
+    imageAlt: 'Merle Mendoza Balicao glazing chocolate cakes while Nelson Balicao ties a cake box with twine in a rustic kitchen',
     palette: PAPER,
     plate: 'photo',
   },
@@ -56,7 +56,7 @@ const SCENES: Scene[] = [
     body: 'While Nelson baked full-time at the IRRI cafeteria, Merle baked at home with a modest oven, a hand mixer and pans bought with her father’s mourning benefits — praying for just three orders a day so she could stay close to her children.',
     bodyShort: 'Nelson baked at IRRI. Merle baked at home with one oven and a hand mixer, praying for three orders a day.',
     image: '/assets/founders/founders-era2-three-cakes.jpg',
-    imageAlt: 'Merle and Nelson Balicao lifting the lid of a red Mer-Nel’s cake box',
+    imageAlt: 'Merle Balicao piping a heart cake while Nelson Balicao sets another into a red box',
     palette: WARM,
     plate: 'photo',
   },
@@ -80,7 +80,7 @@ const SCENES: Scene[] = [
     body: 'Merle and Nelson became Mer-Nel’s. In January 1996 the Cake House opened on Lopez Avenue, and a family kitchen became a hometown landmark — known on sight by its rigid red box.',
     bodyShort: 'Merle + Nelson = Mer-Nel’s. In January 1996 the Cake House opened on Lopez Avenue.',
     image: '/assets/founders/founders-era4-lopez-avenue.jpg',
-    imageAlt: 'Merle and Nelson Balicao before the Mer-Nel’s Cake House sign holding a ribboned red box',
+    imageAlt: 'Nelson Balicao opening the shop door at night while Merle Balicao smiles behind the glass counter',
     palette: INK,
     plate: 'photo',
   },
@@ -92,7 +92,7 @@ const SCENES: Scene[] = [
     body: 'The prayer for three orders became more than 500 cakes daily, branches across Laguna, Mer-Nel’s Place in Brgy. Maahas, and work for over 100 people — many of them locals who could not finish school.',
     bodyShort: 'Three orders became 500+ cakes daily, branches across Laguna, and work for over 100 people.',
     image: '/assets/founders/founders-era5-growth-bakery.jpg',
-    imageAlt: 'Merle and Nelson Balicao boxing a freshly piped chocolate cake at the bakery counter',
+    imageAlt: 'Merle and Nelson Balicao boxing a heart cake on a busy production floor',
     palette: PAPER,
     plate: 'photo',
   },
@@ -353,7 +353,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
                 <div className="relative h-[37svh] w-full shrink-0 sm:h-[40svh] lg:h-[54%]">
                   {scene.plate === 'photo' && (
                     <div data-plate className="absolute inset-0 overflow-hidden" style={{ clipPath: 'inset(48% 18% 48% 18%)' }}>
-                      <img data-img src={scene.image} alt={scene.imageAlt} className="h-full w-full object-cover object-[50%_35%] will-change-transform" loading="eager" decoding="async" />
+                      <img data-img src={scene.image} alt={scene.imageAlt} className="h-full w-full object-cover object-[50%_22%] will-change-transform" loading="eager" decoding="async" />
                       <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-black/10" />
                     </div>
                   )}
