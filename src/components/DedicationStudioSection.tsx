@@ -3,7 +3,6 @@ import gsap from 'gsap';
 import {
   PERSISTENT_ATTRIBUTION,
   PROJECT_ASSETS,
-  UNIFIED_THEME_STATEMENT,
 } from '../data/assets';
 import { computePortraitTilt } from '../lib/choreography';
 import {
@@ -531,8 +530,7 @@ export function DedicationStudioSection({
                   data-dedication-heading-line
                   className="text-[14px] leading-[1.7] text-[#575754] will-change-transform"
                 >
-                  {UNIFIED_THEME_STATEMENT} Compose any greeting below and watch it hand-piped
-                  onto our signature 9×13 rectangular chocolate ganache.
+                  Type any greeting below and watch it piped onto our 9×13 chocolate cake.
                 </p>
               </div>
             </div>

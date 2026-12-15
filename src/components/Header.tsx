@@ -19,7 +19,7 @@ const NAV_ITEMS = [
   { href: '#collection', label: 'Collection' },
   { href: '#dedication-studio', label: 'Dedication' },
   { href: '#membership', label: 'Red Box Club' },
-  { href: '#branches', label: 'Branches' },
+  { href: '#configurator', label: 'Branches' },
 ] as const;
 
 export function Header({

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { Check, Compass, Heart, MapPin, RotateCcw } from 'lucide-react';
-import { PERSISTENT_ATTRIBUTION, UNIFIED_THEME_STATEMENT } from '../data/assets';
+import { PERSISTENT_ATTRIBUTION } from '../data/assets';
 import {
   AREA_PRESETS,
   MER_NELS_BRANCHES,
@@ -1185,8 +1185,7 @@ export function ConfiguratorSection({
                   {/* Submit Bar */}
                   <div className="flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-6">
                     <p className="max-w-sm text-xs leading-relaxed text-[#575754]">
-                      {UNIFIED_THEME_STATEMENT} Demonstration only — no real payment or counter
-                      reservation is placed.
+                      Demonstration only. No real payment or counter reservation is placed.
                     </p>
                     <button
                       type="submit"

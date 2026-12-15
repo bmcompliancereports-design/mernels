@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import gsap from 'gsap';
 import { Check, Heart, RotateCcw } from 'lucide-react';
-import { PERSISTENT_ATTRIBUTION, UNIFIED_THEME_STATEMENT } from '../data/assets';
+import { PERSISTENT_ATTRIBUTION } from '../data/assets';
 import { MER_NELS_BRANCHES, getBranchById } from '../data/branches';
 import { computePortraitTilt } from '../lib/choreography';
 import {
@@ -506,9 +506,6 @@ export function MembershipSection({
                   Built for Los Baños families, UPLB alumni, and every celebration worth repeating.
                 </p>
               </div>
-              <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.13em] text-white/55">
-                {UNIFIED_THEME_STATEMENT}
-              </p>
             </div>
           </div>
 

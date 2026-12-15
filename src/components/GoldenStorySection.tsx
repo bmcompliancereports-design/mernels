@@ -187,6 +187,16 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
 
       gsap.set(scenes, { autoAlpha: 0 });
 
+      // Reduce Motion: keep the same chapters, but swap slides, wipes and
+      // zooms for plain fades.
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const wordsFrom = reduced ? { autoAlpha: 0 } : { yPercent: 115 };
+      const wordsIn = reduced ? { autoAlpha: 1 } : { yPercent: 0 };
+      const wordsOut = reduced ? { autoAlpha: 0 } : { yPercent: -115 };
+      const dy = reduced ? 0 : 26;
+      const dyOut = reduced ? 0 : -18;
+      const clipOpen = 'inset(0% 0% 0% 0%)';
+
       const SEG = 1; // timeline units per chapter
       const tl = gsap.timeline({
         defaults: { ease: 'none' },
@@ -248,35 +258,35 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
               defaults: { ease: 'none' },
               scrollTrigger: { trigger: stage, start: 'top 85%', end: 'top 10%', scrub: 0.6 },
             })
-            .fromTo(plate, { clipPath: 'inset(30% 14% 30% 14%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'power3.out' }, 0)
-            .fromTo(words, { yPercent: 115 }, { yPercent: 0, stagger: 0.04, ease: 'power3.out' }, 0.15)
-            .fromTo(body, { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, stagger: 0.06, ease: 'power2.out' }, 0.35);
+            .fromTo(plate, { clipPath: reduced ? clipOpen : 'inset(30% 14% 30% 14%)', autoAlpha: reduced ? 0 : 1 }, { clipPath: clipOpen, autoAlpha: 1, ease: 'power3.out' }, 0)
+            .fromTo(words, wordsFrom, { ...wordsIn, stagger: 0.04, ease: 'power3.out' }, 0.15)
+            .fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, stagger: 0.06, ease: 'power2.out' }, 0.35);
         } else {
-          tl.fromTo(words, { yPercent: 115 }, { yPercent: 0, duration: 0.26, stagger: 0.022, ease: 'power3.out' }, at + 0.06);
-          tl.fromTo(body, { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, duration: 0.22, stagger: 0.05, ease: 'power2.out' }, at + 0.12);
+          tl.fromTo(words, wordsFrom, { ...wordsIn, duration: 0.26, stagger: 0.022, ease: 'power3.out' }, at + 0.06);
+          tl.fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, duration: 0.22, stagger: 0.05, ease: 'power2.out' }, at + 0.12);
         }
 
         if (scene.plate === 'photo' && plate) {
           if (!isFirst) {
             tl.fromTo(
               plate,
-              { clipPath: 'inset(16% 9% 16% 9%)', autoAlpha: 1 },
-              { clipPath: 'inset(0% 0% 0% 0%)', autoAlpha: 1, duration: 0.24, ease: 'power3.out' },
+              { clipPath: reduced ? clipOpen : 'inset(16% 9% 16% 9%)', autoAlpha: reduced ? 0 : 1 },
+              { clipPath: clipOpen, autoAlpha: 1, duration: 0.24, ease: 'power3.out' },
               at,
             );
           }
-          tl.fromTo(img, { scale: isFirst ? 1.12 : 1.18 }, { scale: 1.04, duration: SEG, ease: 'none' }, at);
+          if (!reduced) tl.fromTo(img, { scale: isFirst ? 1.12 : 1.18 }, { scale: 1.04, duration: SEG, ease: 'none' }, at);
         } else if (scene.plate === 'heart' && plate) {
           tl.fromTo(
             plate,
-            { scale: 0.35, rotate: -22, autoAlpha: 0 },
+            reduced ? { scale: 1, rotate: 0, autoAlpha: 0 } : { scale: 0.35, rotate: -22, autoAlpha: 0 },
             { scale: 1, rotate: 0, autoAlpha: 1, duration: 0.42, ease: 'back.out(1.4)' },
             at + 0.02,
           );
-          tl.to(plate, { rotate: 6, duration: 0.55, ease: 'none' }, at + 0.44);
+          if (!reduced) tl.to(plate, { rotate: 6, duration: 0.55, ease: 'none' }, at + 0.44);
         } else if (scene.plate === 'diptych' && left && right) {
-          tl.fromTo(left, { xPercent: -24, rotate: -4, autoAlpha: 0 }, { xPercent: 0, rotate: -2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
-          tl.fromTo(right, { xPercent: 24, rotate: 4, autoAlpha: 0 }, { xPercent: 0, rotate: 2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
+          tl.fromTo(left, { xPercent: reduced ? 0 : -24, rotate: reduced ? -2 : -4, autoAlpha: 0 }, { xPercent: 0, rotate: -2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
+          tl.fromTo(right, { xPercent: reduced ? 0 : 24, rotate: reduced ? 2 : 4, autoAlpha: 0 }, { xPercent: 0, rotate: 2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
         }
 
         // ---- exit (not for the final chapter) ----
@@ -284,13 +294,13 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
           // Short exit that ends right as the next chapter arrives, so the
           // stage is never left empty between chapters.
           const out = at + 0.88;
-          tl.to(words, { yPercent: -115, duration: 0.1, stagger: 0.006, ease: 'power2.in' }, out);
-          tl.to(body, { autoAlpha: 0, y: -18, duration: 0.1 }, out);
+          tl.to(words, { ...wordsOut, duration: 0.1, stagger: 0.006, ease: 'power2.in' }, out);
+          tl.to(body, { autoAlpha: 0, y: dyOut, duration: 0.1 }, out);
           if (plate) {
             if (scene.plate === 'photo') {
               tl.to(plate, { autoAlpha: 0, duration: 0.1, ease: 'power1.in' }, out + 0.02);
             } else {
-              tl.to(plate, { scale: 0.85, autoAlpha: 0, duration: 0.1, ease: 'power2.in' }, out + 0.02);
+              tl.to(plate, { scale: reduced ? 1 : 0.85, autoAlpha: 0, duration: 0.1, ease: 'power2.in' }, out + 0.02);
             }
           }
           tl.set(el, { autoAlpha: 0 }, at + SEG);

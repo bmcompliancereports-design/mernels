@@ -96,7 +96,7 @@ export function PickupClosingSection({
               <div className="mb-6 flex items-center gap-4">
                 <IcingFlowerMotif size={52} strokeColor="#C4161C" strokeWidth={1.1} />
                 <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/70">
-                  Every Celebration Has a Name · Los Baños, Laguna · Est. 1996
+                  Los Baños, Laguna · Est. 1996
                 </p>
               </div>
 
