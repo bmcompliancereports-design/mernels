@@ -111,11 +111,12 @@ export function PriceListView({
     const vw = window.innerWidth;
     const vh = window.innerHeight;
 
-    // Position cleanly beside cursor without ever clipping past viewport edges
-    let targetX = e.clientX + pad;
-    if (targetX + previewW > vw - 16) {
-      targetX = e.clientX - previewW - pad;
-    }
+    // Keep the card clear of the cake names on the left: while the pointer is
+    // over the left part of a row, dock the card on the right side of the
+    // screen; over the right part, show it just left of the pointer.
+    const dockX = vw - previewW - 32;
+    let targetX = e.clientX < vw * 0.62 ? Math.max(e.clientX + pad, Math.min(dockX, vw * 0.62)) : e.clientX - previewW - pad;
+    targetX = clamp(targetX, 16, dockX);
     const targetY = clamp(e.clientY - previewH / 2, 72, Math.max(72, vh - previewH - 20));
 
     previewXQuick.current?.(targetX);
@@ -200,14 +201,16 @@ export function PriceListView({
       {/* Main Directory Controls + Tabular Index */}
       <section className="py-12 lg:py-16">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
-          {/* Google Drive Sync Bar */}
-          <GoogleDriveSyncBar
-            syncState={driveSyncState}
-            onSignInAndSync={onDriveSignInAndSync}
-            onResync={onDriveResync}
-            onSignOut={onDriveSignOut}
-            compact
-          />
+          {/* Google Drive Sync Bar: builder tool, local development only */}
+          {import.meta.env.DEV && (
+            <GoogleDriveSyncBar
+              syncState={driveSyncState}
+              onSignInAndSync={onDriveSignInAndSync}
+              onResync={onDriveResync}
+              onSignOut={onDriveSignOut}
+              compact
+            />
+          )}
 
           {/* Search + Category Filter Bar */}
           <div className="mt-8 flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">

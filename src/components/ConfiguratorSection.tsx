@@ -348,7 +348,7 @@ export function ConfiguratorSection({
     <section
       ref={scopeRef}
       id="configurator"
-      aria-label="Chapter 07: Order and Nearest Branch Pickup Locator"
+      aria-label="Chapter 06: Order and Nearest Branch Pickup Locator"
       className="relative overflow-x-clip bg-[#F9F9F7] py-20 text-[#111111] lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
@@ -359,7 +359,7 @@ export function ConfiguratorSection({
               data-config-heading-line
               className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C4161C] will-change-transform"
             >
-              Chapter 07 · Order &amp; Nearest Branch Pickup · Demonstration Only
+              Chapter 06 · Order &amp; Nearest Branch Pickup · Concept Demo
             </p>
           </div>
 
@@ -773,8 +773,8 @@ export function ConfiguratorSection({
                           Guest Name &amp; Contact
                         </dt>
                         <dd className="text-right text-[#111111]">
-                          <span className="font-medium">{submittedSlip.guestName}</span>
-                          <span className="ml-2 font-mono text-xs tabular-nums text-[#575754]">
+                          <span className="block font-medium">{submittedSlip.guestName}</span>
+                          <span className="mt-0.5 block font-mono text-xs tabular-nums text-[#575754]">
                             {submittedSlip.contactNumber}
                           </span>
                         </dd>

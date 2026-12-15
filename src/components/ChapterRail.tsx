@@ -49,7 +49,9 @@ export function ChapterRail() {
   return (
     <aside
       aria-label="Chapter progress"
-      className="pointer-events-none fixed right-3 top-1/2 z-40 hidden -translate-y-1/2 xl:flex flex-col items-end gap-3"
+      className={`pointer-events-none fixed right-3 top-1/2 z-40 hidden -translate-y-1/2 xl:flex flex-col items-end gap-3 transition-opacity duration-300 ${
+        activeId === 'founders' ? 'opacity-0' : 'opacity-100'
+      }`}
     >
       {/* Continuous hairline progress gauge */}
       <div className="relative h-24 w-px bg-black/20">
@@ -63,7 +65,7 @@ export function ChapterRail() {
       </div>
 
       {/* Quiet chapter anchors — labels reveal strictly on hover/focus to never overlap content */}
-      <nav aria-label="Section index" className="pointer-events-auto flex flex-col items-end gap-2">
+      <nav aria-label="Section index" className={`${activeId === 'founders' ? 'pointer-events-none' : 'pointer-events-auto'} flex flex-col items-end gap-2`}>
         {CHAPTERS.map((ch) => {
           const isActive = activeId === ch.id;
           return (

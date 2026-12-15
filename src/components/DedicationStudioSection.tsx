@@ -488,7 +488,7 @@ export function DedicationStudioSection({
     <section
       ref={scopeRef}
       id="dedication-studio"
-      aria-label="Chapter 05: The Dedication Studio — Write It in Icing"
+      aria-label="Chapter 04: The Dedication Studio — Write It in Icing"
       className="relative overflow-x-clip bg-[#F9F9F7] py-20 text-[#111111] lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
@@ -499,7 +499,7 @@ export function DedicationStudioSection({
               data-dedication-heading-line
               className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C4161C] will-change-transform"
             >
-              Chapter 05 · The Dedication Studio
+              Chapter 04 · The Dedication Studio
             </p>
           </div>
 
@@ -511,7 +511,7 @@ export function DedicationStudioSection({
                     data-dedication-heading-line
                     className="block will-change-transform"
                   >
-                    Every Celebration Has a Name
+                    Their Name, Your Words
                   </span>
                 </span>
                 <span className="block overflow-hidden pb-2 -mb-2">

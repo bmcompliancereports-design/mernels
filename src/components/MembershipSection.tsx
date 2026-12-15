@@ -465,7 +465,7 @@ export function MembershipSection({
     <section
       ref={scopeRef}
       id="membership"
-      aria-label="Chapter 06: The Red Box Club Membership"
+      aria-label="Chapter 05: The Red Box Club Membership"
       className="relative overflow-x-clip bg-[#111111] py-20 text-white lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
@@ -476,7 +476,7 @@ export function MembershipSection({
               data-membership-heading-line
               className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#FF6B6F] will-change-transform"
             >
-              Chapter 06 · Loyalty · Demonstration Only
+              Chapter 05 · Loyalty · Concept Demo
             </p>
           </div>
 

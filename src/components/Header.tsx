@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowLeft, Menu, X } from 'lucide-react';
-import { ensureMotionPlugins } from '../lib/motion';
+import { ensureMotionPlugins, scrollToSection } from '../lib/motion';
 
 export type HeaderAppView = 'story' | 'price-list' | 'founders-story';
 
@@ -56,11 +56,18 @@ export function Header({
   const isSoloPage = activeView !== 'story';
 
   const handleNavClick = (event: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    event.preventDefault();
     setMobileMenuOpen(false);
     if (isSoloPage) {
-      event.preventDefault();
       onReturnToStory(href);
+      return;
     }
+    // Wait for the menu to close (and any scroll lock to lift) before measuring,
+    // so pinned sections above the target are counted and the link lands on
+    // the right section.
+    window.setTimeout(() => {
+      scrollToSection(href, href === '#opening' ? 0 : -56);
+    }, 80);
   };
 
   return (

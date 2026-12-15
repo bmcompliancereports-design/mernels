@@ -776,15 +776,17 @@ export function CakeCollectionSection({
           <CardstockGrain opacity={0.04} />
         </div>
 
-        {/* Google Drive Sync Bar for user's "complete 21 cakes" folder */}
-        <div className="mt-6">
-          <GoogleDriveSyncBar
-            syncState={driveSyncState}
-            onSignInAndSync={onDriveSignInAndSync}
-            onResync={onDriveResync}
-            onSignOut={onDriveSignOut}
-          />
-        </div>
+        {/* Google Drive Sync Bar: builder tool, local development only */}
+        {import.meta.env.DEV && (
+          <div className="mt-6">
+            <GoogleDriveSyncBar
+              syncState={driveSyncState}
+              onSignInAndSync={onDriveSignInAndSync}
+              onResync={onDriveResync}
+              onSignOut={onDriveSignOut}
+            />
+          </div>
+        )}
 
         {/* Architectural Category Filter Bar (functional tabs with accurate counts) */}
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-b border-black/10 pb-6">

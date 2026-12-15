@@ -7,7 +7,6 @@ import { CakeQuickViewModal } from './components/CakeQuickViewModal';
 import { ChapterRail } from './components/ChapterRail';
 import { ConfiguratorSection } from './components/ConfiguratorSection';
 import { DedicationStudioSection } from './components/DedicationStudioSection';
-import { EditorialFilmPlate } from './components/EditorialFilmPlate';
 import { FoundersFullStoryPage } from './components/FoundersFullStoryPage';
 import type { DriveSyncState } from './components/GoogleDriveSyncBar';
 import { Header, type HeaderAppView } from './components/Header';
@@ -483,7 +482,7 @@ export default function App() {
               onClearCarriedDedication={() => setCarriedDedication(null)}
               memberState={memberState}
             />
-            <EditorialFilmPlate />
+            {/* Film slot hidden until the promotional film is ready (EditorialFilmPlate) */}
             <PickupClosingSection
               onOpenPriceList={handleOpenPriceList}
               onOpenFoundersStory={handleOpenFoundersStory}

@@ -122,7 +122,7 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
     <section ref={rootRef} id="collection" aria-label="The 21 cakes of Mer-Nel’s" className="relative bg-[#F9F9F7]">
       <div ref={stageRef} className="relative h-[100svh] overflow-hidden">
         <div className="pointer-events-none absolute inset-x-0 top-[56px] z-20 flex items-center justify-between border-b border-black/12 px-5 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[#4A4A47] sm:px-8 lg:px-12">
-          <span>Chapter 08 · The Collection</span>
+          <span>Chapter 03 · The Collection</span>
           <span>
             <span ref={countRef} className="tabular-nums text-[#111111]">01</span> / {String(featured.length).padStart(2, '0')} signatures
           </span>

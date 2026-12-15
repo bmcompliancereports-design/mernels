@@ -38,7 +38,7 @@ interface Scene {
 const SCENES: Scene[] = [
   {
     id: 'gs-1971',
-    kicker: 'Chapter 01 · UPLB Student Union Cafeteria',
+    kicker: 'Part 01 · UPLB Student Union Cafeteria',
     counter: { to: 1971, caption: 'The year it began' },
     headline: 'She was twenty, and her family needed her.',
     body: 'After her father’s unexpected passing, Merle Mendoza stepped up for her mother and four younger siblings. At the UPLB Student Union Cafeteria she learned to bake, decorate and deliver — and met Nelson Balicao, a baker and occasional driver.',
@@ -50,7 +50,7 @@ const SCENES: Scene[] = [
   },
   {
     id: 'gs-1977',
-    kicker: 'Chapter 02 · A home oven in Los Baños',
+    kicker: 'Part 02 · A home oven in Los Baños',
     counter: { to: 1977, caption: 'Married, three children' },
     headline: 'Three cakes a day. That was the whole prayer.',
     body: 'While Nelson baked full-time at the IRRI cafeteria, Merle baked at home with a modest oven, a hand mixer and pans bought with her father’s mourning benefits — praying for just three orders a day so she could stay close to her children.',
@@ -62,19 +62,19 @@ const SCENES: Scene[] = [
   },
   {
     id: 'gs-1980',
-    kicker: 'Chapter 03 · Valentine’s Day',
+    kicker: 'Part 03 · Valentine’s Day',
     counter: { to: 1980, caption: 'The heart is born' },
     headline: 'Then IRRI asked for hearts.',
     body: 'On Valentine’s Day 1980, the Association of Secretaries at IRRI ordered heart-shaped cakes. Word spread across UPLB and Los Baños, and the heart became the Mer-Nel’s signature.',
     bodyShort: 'Valentine’s 1980: IRRI’s secretaries ordered heart-shaped cakes. Word spread — and the heart became the signature.',
-    image: '/assets/aistudio/Heart_Cake_35b59f7c.JPG',
-    imageAlt: 'Mer-Nel’s heart-shaped chocolate cake with piped roses in an open red box',
+    image: '/assets/founders/founders-era3-valentines-heart.jpg',
+    imageAlt: 'Merle Balicao piping a heart cake while Nelson Balicao lifts a glazed heart cake into a red box',
     palette: RED,
-    plate: 'heart',
+    plate: 'photo',
   },
   {
     id: 'gs-1996',
-    kicker: 'Chapter 04 · Lopez Avenue',
+    kicker: 'Part 04 · Lopez Avenue',
     counter: { to: 1996, caption: 'The doors open' },
     headline: 'A name made of two names.',
     body: 'Merle and Nelson became Mer-Nel’s. In January 1996 the Cake House opened on Lopez Avenue, and a family kitchen became a hometown landmark — known on sight by its rigid red box.',
@@ -86,7 +86,7 @@ const SCENES: Scene[] = [
   },
   {
     id: 'gs-500',
-    kicker: 'Chapter 05 · Across Laguna',
+    kicker: 'Part 05 · Across Laguna',
     counter: { from: 3, to: 500, suffix: '+', caption: 'Cakes baked every day' },
     headline: 'From three a day to five hundred.',
     body: 'The prayer for three orders became more than 500 cakes daily, branches across Laguna, Mer-Nel’s Place in Brgy. Maahas, and work for over 100 people — many of them locals who could not finish school.',
@@ -98,9 +98,9 @@ const SCENES: Scene[] = [
   },
   {
     id: 'gs-legacy',
-    kicker: 'Chapter 06 · The living legacy',
+    kicker: 'Part 06 · The living legacy',
     counter: { to: 2026, caption: 'Thirty years on Lopez Avenue' },
-    headline: 'Every celebration has a name.',
+    headline: 'Their names are on every box.',
     body: 'Three decades later, every glossy chocolate cake carried home beneath Mount Makiling still carries theirs.',
     bodyShort: 'Three decades later, every cake carried home beneath Makiling still carries their names.',
     image: '/assets/aistudio/IMG_6613_3b1ddfd9.JPG',
@@ -220,6 +220,9 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         const right = el.querySelector('[data-right]');
 
         // ---- enter ----
+        // Chapter 01 builds in while the stage scrolls into view (below), so the
+        // reader never meets an empty stage before the pin starts.
+        const isFirst = i === 0;
         tl.set(el, { autoAlpha: 1 }, at);
 
         // stage colour morph
@@ -238,17 +241,31 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
           at,
         );
 
-        tl.fromTo(words, { yPercent: 115 }, { yPercent: 0, duration: 0.26, stagger: 0.022, ease: 'power3.out' }, at + 0.06);
-        tl.fromTo(body, { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, duration: 0.22, stagger: 0.05, ease: 'power2.out' }, at + 0.2);
+        if (isFirst) {
+          gsap.set(el, { autoAlpha: 1 });
+          gsap
+            .timeline({
+              defaults: { ease: 'none' },
+              scrollTrigger: { trigger: stage, start: 'top 85%', end: 'top 10%', scrub: 0.6 },
+            })
+            .fromTo(plate, { clipPath: 'inset(30% 14% 30% 14%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'power3.out' }, 0)
+            .fromTo(words, { yPercent: 115 }, { yPercent: 0, stagger: 0.04, ease: 'power3.out' }, 0.15)
+            .fromTo(body, { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, stagger: 0.06, ease: 'power2.out' }, 0.35);
+        } else {
+          tl.fromTo(words, { yPercent: 115 }, { yPercent: 0, duration: 0.26, stagger: 0.022, ease: 'power3.out' }, at + 0.06);
+          tl.fromTo(body, { autoAlpha: 0, y: 26 }, { autoAlpha: 1, y: 0, duration: 0.22, stagger: 0.05, ease: 'power2.out' }, at + 0.12);
+        }
 
         if (scene.plate === 'photo' && plate) {
-          tl.fromTo(
-            plate,
-            { clipPath: 'inset(48% 18% 48% 18%)' },
-            { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.36, ease: 'power3.inOut' },
-            at,
-          );
-          tl.fromTo(img, { scale: 1.32 }, { scale: 1.04, duration: SEG, ease: 'none' }, at);
+          if (!isFirst) {
+            tl.fromTo(
+              plate,
+              { clipPath: 'inset(16% 9% 16% 9%)', autoAlpha: 1 },
+              { clipPath: 'inset(0% 0% 0% 0%)', autoAlpha: 1, duration: 0.24, ease: 'power3.out' },
+              at,
+            );
+          }
+          tl.fromTo(img, { scale: isFirst ? 1.12 : 1.18 }, { scale: 1.04, duration: SEG, ease: 'none' }, at);
         } else if (scene.plate === 'heart' && plate) {
           tl.fromTo(
             plate,
@@ -258,20 +275,22 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
           );
           tl.to(plate, { rotate: 6, duration: 0.55, ease: 'none' }, at + 0.44);
         } else if (scene.plate === 'diptych' && left && right) {
-          tl.fromTo(left, { xPercent: -70, rotate: -6, autoAlpha: 0 }, { xPercent: 0, rotate: -2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
-          tl.fromTo(right, { xPercent: 70, rotate: 6, autoAlpha: 0 }, { xPercent: 0, rotate: 2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
+          tl.fromTo(left, { xPercent: -24, rotate: -4, autoAlpha: 0 }, { xPercent: 0, rotate: -2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
+          tl.fromTo(right, { xPercent: 24, rotate: 4, autoAlpha: 0 }, { xPercent: 0, rotate: 2, autoAlpha: 1, duration: 0.4, ease: 'power3.out' }, at + 0.02);
         }
 
         // ---- exit (not for the final chapter) ----
         if (i < SCENES.length - 1) {
-          const out = at + 0.82;
-          tl.to(words, { yPercent: -115, duration: 0.14, stagger: 0.008, ease: 'power2.in' }, out);
-          tl.to(body, { autoAlpha: 0, y: -18, duration: 0.12 }, out);
+          // Short exit that ends right as the next chapter arrives, so the
+          // stage is never left empty between chapters.
+          const out = at + 0.88;
+          tl.to(words, { yPercent: -115, duration: 0.1, stagger: 0.006, ease: 'power2.in' }, out);
+          tl.to(body, { autoAlpha: 0, y: -18, duration: 0.1 }, out);
           if (plate) {
             if (scene.plate === 'photo') {
-              tl.to(plate, { clipPath: 'inset(0% 0% 100% 0%)', duration: 0.16, ease: 'power3.in' }, out + 0.02);
+              tl.to(plate, { autoAlpha: 0, duration: 0.1, ease: 'power1.in' }, out + 0.02);
             } else {
-              tl.to(plate, { scale: 0.6, autoAlpha: 0, duration: 0.16, ease: 'power2.in' }, out + 0.02);
+              tl.to(plate, { scale: 0.85, autoAlpha: 0, duration: 0.1, ease: 'power2.in' }, out + 0.02);
             }
           }
           tl.set(el, { autoAlpha: 0 }, at + SEG);
@@ -324,7 +343,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
           </div>
         </div>
 
-        <div className="relative z-10 mx-auto grid h-full max-w-[1440px] grid-rows-[auto_1fr] px-5 pt-[96px] pb-6 sm:px-8 lg:grid-cols-12 lg:grid-rows-1 lg:gap-10 lg:px-12 lg:pt-[110px] lg:pb-12">
+        <div className="relative z-10 mx-auto grid h-full max-w-[1440px] grid-rows-[auto_1fr] px-5 pt-[96px] pb-6 sm:px-8 sm:pr-20 lg:grid-cols-12 lg:grid-rows-1 lg:gap-10 lg:pl-12 lg:pr-28 lg:pt-[110px] lg:pb-12">
           {/* persistent giant counter */}
           <div className="pointer-events-none flex flex-col justify-start pb-4 lg:col-span-5 lg:row-start-1 lg:justify-center lg:pb-0">
             <span

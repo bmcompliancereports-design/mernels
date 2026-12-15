@@ -990,7 +990,7 @@ export function OpeningSection({
               <div className="mt-7 flex items-center gap-4 border-t border-white/25 pt-4 font-mono text-[11px] text-white/85">
                 <span>8” Heart Choco Delight</span>
                 <span aria-hidden="true">·</span>
-                <span className="tabular-nums">₱700 Counter Verified</span>
+                <span>Ask at any branch</span>
               </div>
             </div>
 
