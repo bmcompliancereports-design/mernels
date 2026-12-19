@@ -1,6 +1,6 @@
 // Local stand-in for Vercel Functions: maps /api/* to the files in api/. Run: npm run dev:api
 import { createServer } from "node:http";
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -11,8 +11,9 @@ function resolveRoute(pathname: string) {
   const parts = pathname.replace(/^\/api\//, "").replace(/\/$/, "").split("/");
   const direct = resolve(root, "api", ...parts) + ".ts";
   if (existsSync(direct)) return direct;
-  const dynamic = resolve(root, "api", ...parts.slice(0, -1), "[ref].ts");
-  return existsSync(dynamic) ? dynamic : null;
+  const dir = resolve(root, "api", ...parts.slice(0, -1));
+  const dynamic = existsSync(dir) ? readdirSync(dir).find((f) => /^\[\w+\]\.ts$/.test(f)) : undefined;
+  return dynamic ? resolve(dir, dynamic) : null;
 }
 
 createServer(async (req, res) => {

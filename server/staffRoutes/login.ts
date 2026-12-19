@@ -1,5 +1,5 @@
-import { login, sessionCookie } from "../../server/auth.js";
-import { fail, json, readJson, serverError } from "../../server/http.js";
+import { login, sessionCookie } from "../auth.js";
+import { fail, json, readJson, serverError } from "../http.js";
 
 export async function POST(req: Request) {
   try {

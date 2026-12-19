@@ -1,7 +1,7 @@
-import { fail, json, readJson } from "../../server/http.js";
-import type { OrderStatus } from "../../server/orders.js";
-import { staffRoute } from "../../server/staffHttp.js";
-import { setStatus } from "../../server/staffOrders.js";
+import { fail, json, readJson } from "../http.js";
+import type { OrderStatus } from "../orders.js";
+import { staffRoute } from "../staffHttp.js";
+import { setStatus } from "../staffOrders.js";
 
 export const POST = staffRoute(async (req, s) => {
   const b = ((await readJson(req)) ?? {}) as { ref?: string; status?: string };

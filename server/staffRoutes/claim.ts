@@ -1,6 +1,6 @@
-import { fail, json, readJson } from "../../server/http.js";
-import { staffRoute } from "../../server/staffHttp.js";
-import { claim } from "../../server/staffOrders.js";
+import { fail, json, readJson } from "../http.js";
+import { staffRoute } from "../staffHttp.js";
+import { claim } from "../staffOrders.js";
 
 export const POST = staffRoute(async (req, s) => {
   const b = ((await readJson(req)) ?? {}) as { code?: string };

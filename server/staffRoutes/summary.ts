@@ -1,7 +1,7 @@
-import { fail, json } from "../../server/http.js";
-import { staffRoute } from "../../server/staffHttp.js";
-import { summary } from "../../server/staffOrders.js";
-import { manilaDate } from "../../server/validate.js";
+import { fail, json } from "../http.js";
+import { staffRoute } from "../staffHttp.js";
+import { summary } from "../staffOrders.js";
+import { manilaDate } from "../validate.js";
 
 export const GET = staffRoute(
   async (req) => {
