@@ -97,6 +97,7 @@ The opening timelapse and a "wow" pass across every scene.
 Saved for this epic:
 - The first, automatic scene is the most impressive: an HD timelapse with long-exposure light trails, cars and people passing.
 - "Make everything wow"; whatever will impress the owner.
+- Hero timelapse for the pitch: photoreal AI-generated, no money for a videographer yet. Disclosed by one small footer line ("Opening visual: AI-generated concept, to be replaced with original footage.") and one sentence in the pitch. Replace with real footage of the shop once the project is won.
 
 ### E05: Performance and launch readiness
 Speed, real-device testing, and the switch from demo to live mode.
