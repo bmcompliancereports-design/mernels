@@ -42,8 +42,46 @@ This is a change to an existing product: a working redesign concept (Vite + Reac
 ## OKRs
 <!-- open -->
 
+Draft by the PM from the conversation; the user confirms.
+
+**O1: Win Mer-Nel's.** Judge: the owner or manager.
+- KR1.1: A follow-up meeting with the manager is booked (date to set; see OQ-3).
+- KR1.2: In that meeting the whole UJ-1 runs live on a phone, start to finish, in test mode, with no crash and no "imagine this part".
+- KR1.3: Mer-Nel's agrees to a next step: a paid build, a pilot at one branch, or a written go-ahead.
+
+**O2: Prove ordering without messaging.** Judge: a stopwatch and the dashboard.
+- KR2.1: A first-time user orders a standard cake in 3 minutes or less on a mid-range Android phone over 4G.
+- KR2.2: The order needs zero chat messages.
+- KR2.3: The order shows in the dashboard and the owner's email within 1 minute of payment.
+
+**O3: Flagship quality.** Judge: G. Studio and the numbers.
+- KR3.1: The hero's first frame (poster) shows within 2.5 s on a throttled mobile 4G profile; the timelapse plays without stutter.
+- KR3.2: Lighthouse mobile performance 85 or higher on the home page.
+- KR3.3: A case-study page for G. Studio's portfolio is published after the pitch, with permission or with Mer-Nel's details removed.
+
 ## Scope and non-goals
 <!-- open -->
+
+**Now (pitch release):**
+- E01 catalog from the database: products, variants (size, flavor), prices, real photos, servings.
+- E02 order flow: no account, dedication preview, branch, pickup slot with capacity, PayMongo **test mode** checkout (GCash, Maya, card), order ticket with reference and QR claim code.
+- Branch inventory, simple form: staff set a daily available count per variant per branch; a paid order reduces it.
+- E03 dashboard: staff login, today's orders by status, upcoming pickups, QR claim scan, email per new order.
+- E04 hero timelapse and the wow pass on every scene.
+- E05 speed, real-phone testing, a demo-to-live switch that stays off.
+
+**Later (after Mer-Nel's agrees):**
+- PayMongo live mode and the real business account.
+- Custom cake quotation (still human-assisted, but tracked).
+- Unified orders from walk-in and Facebook into the same inventory.
+- Opt-in celebration reminders; demand forecasting; production planning.
+- Real footage in place of the AI hero.
+
+**Non-goals:**
+- Replacing Facebook as marketing.
+- Delivery and riders; pickup only.
+- Customer accounts and loyalty points.
+- A POS for walk-in sales.
 
 Candidates from the user's feature list, not yet sorted into now and later:
 - Branch-specific inventory; live pickup scheduling; dedication preview; automated payment verification; QR cake claim; production dashboard.
@@ -53,8 +91,35 @@ Candidates from the user's feature list, not yet sorted into now and later:
 ## Invariants
 <!-- open -->
 
+- An order is **confirmed** only after the PayMongo webhook says paid; a redirect or screenshot never confirms.
+- Test mode until Mer-Nel's agrees in writing; live keys never in the repo, only in Vercel environment variables.
+- Prices, stock and slots come from the database only; the browser never sets a price.
+- A paid order never oversells: stock and slot capacity are reserved in one database transaction.
+- No customer account required; collect only name, mobile, email (Data Privacy Act, RA 10173); a short privacy notice at checkout.
+- A QR claim code is single-use; claiming twice is refused and logged.
+- The small AI disclosure line stays until real footage replaces the hero.
+- Custom and special cakes stay human-assisted.
+- Nothing is presented as Mer-Nel's official site until they approve it.
+
 ## Shared nouns and seams
 <!-- open -->
+
+**Nouns:**
+- **Branch:** a pickup location, with hours.
+- **Product:** a cake design (for example the signature chocolate cake).
+- **Variant:** a product in one size and flavor, with price and servings.
+- **Stock:** available count of a variant at a branch on a date.
+- **Pickup slot:** a branch, date and time window with a capacity.
+- **Order:** customer contact, branch, slot, items, dedication, status (Pending payment, Confirmed, Preparing, Ready, Claimed, Cancelled).
+- **Payment:** the PayMongo checkout session and its result.
+- **Claim code:** the single-use QR for an order.
+- **Staff user:** a login with a role (staff, owner).
+
+**Seams:**
+- Checkout to PayMongo: the server creates a checkout session; PayMongo calls our webhook; the webhook sets the order to Confirmed.
+- Order confirmed to email: one email to the owner per confirmed order.
+- Order to dashboard: the dashboard reads orders by branch and date.
+- Claim: staff scan the QR; the server marks the order Claimed once.
 
 ## Journeys
 <!-- open -->
@@ -67,6 +132,20 @@ Draft from the user's telling; epics are provisional.
 
 ## Capabilities Matrix
 <!-- open -->
+
+| Capability | Customer | Staff | Owner | Epic |
+|---|---|---|---|---|
+| Browse cakes with real price and photos | yes | | | E01 |
+| See stock per branch | yes | edit | edit | E01 |
+| Order with dedication preview, no account | yes | | | E02 |
+| Pick branch and pickup slot | yes | | set slots | E02 |
+| Pay with GCash, Maya or card (test mode) | yes | | | E02 |
+| Get order ticket and QR claim code | yes | | | E02 |
+| See today's orders and change status | | yes | yes | E03 |
+| Scan QR to claim | | yes | yes | E03 |
+| Email per new order | | | yes | E03 |
+| See sales by branch | | | yes | E03 |
+| Watch the opening timelapse and scrollytelling | yes | | | E04 |
 
 ## Epic map
 <!-- open -->
@@ -109,4 +188,6 @@ Speed, real-device testing, and the switch from demo to live mode.
 |---|---|---|---|
 | OQ-1 | **Real operating data:** actual inquiry volume, response times, order handling, inventory system and production capacity | G. Studio with the Mer-Nel's manager | Before a formal business proposal |
 | OQ-2 | **Workload figures:** the 100 inquiries/day, 5 min each, 75% automatable (8.3 → 2.1 h/day, 163 h/month) are illustrative, not Mer-Nel's data | G. Studio | Before any claim in the pitch |
-
+| OQ-3 | **Follow-up date with the manager:** sets the deadline for the pitch release | G. Studio | Now |
+| OQ-4 | **Menu, prices and branches for the demo:** use public info, marked as sample data | G. Studio | Before E01 |
+| R-1 | **Risk:** the demo is mistaken for Mer-Nel's official shop. Mitigation: "concept" label and test-mode banner at checkout | G. Studio | Before the pitch |
