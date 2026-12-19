@@ -12,10 +12,10 @@ export const PROJECT_ASSETS = {
     closedRedBox: '/assets/aistudio/Closed_Red_Box_959bae02.JPG',
     heartCake: '/assets/aistudio/Heart_Cake_35b59f7c.JPG',
     openRedBox: '/assets/aistudio/Open_Red_Box_c2f78d88.JPG',
-    storefrontVideo: '/assets/aistudio/storefront_timelapse_v2.mp4',
+    storefrontVideo: '/assets/aistudio/storefront_timelapse_v5.mp4',
     storefrontVideoMov: '/assets/aistudio/0440DB93-082D-4F5F-AFD4-2F7D914C2EC1_fcf57697.mov',
-    storefrontPoster1996: '/assets/aistudio/storefront_timelapse_v2_poster_1996.jpg',
-    storefrontPosterNight: '/assets/aistudio/storefront_timelapse_v2_poster_night.jpg',
+    storefrontPoster1996: '/assets/aistudio/storefront_timelapse_v5_poster_1996.jpg',
+    storefrontPosterNight: '/assets/aistudio/storefront_timelapse_v5_poster_night.jpg',
   },
   placeBoards: {
     mtMakiling: '/assets/aistudio/place_mt_makiling_1796845656086.jpg',

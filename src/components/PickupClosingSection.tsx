@@ -181,6 +181,9 @@ export function PickupClosingSection({
               KEEP REFRIGERATED · 14°10′N · 121°14′E · Los Baños, Laguna
             </p>
           </div>
+          <p data-testid="opening-visual-disclosure" className="mt-3 text-[10px] leading-snug text-white/45">
+            Opening visual: AI-generated concept, to be replaced with original footage.
+          </p>
         </div>
       </footer>
     </div>
