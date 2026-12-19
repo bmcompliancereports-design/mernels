@@ -90,7 +90,7 @@ Candidates from the user's feature list, not yet sorted into now and later:
 ## Invariants
 <!-- open -->
 
-- An order is **confirmed** only after the PayMongo webhook says paid; a redirect or screenshot never confirms.
+- An order is **confirmed** only when PayMongo says paid, server to server (signed webhook, or a direct lookup if the webhook is late); a redirect or screenshot never confirms.
 - Test mode until Mer-Nel's agrees in writing; live keys never in the repo, only in Vercel environment variables.
 - Prices, stock and slots come from the database only; the browser never sets a price.
 - A paid order never oversells: stock and slot capacity are reserved in one database transaction.
