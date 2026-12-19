@@ -16,6 +16,12 @@
   --color-archival-paper: #F9F9F7;
   --color-ink-carbon: #111111;
   --color-ink-muted: #575754;
+
+  /* Shop pages (order status, payment, staff dashboard) */
+  --color-heritage: #C4161C;
+  --color-choc: #111111;
+  --color-cream: #F9F9F7;
+  --color-cream-deep: #EFEDE8;
 }
 
 :root {
@@ -169,3 +175,51 @@ body {
 .gs-tick .gs-tick-dot { background: var(--gs-rule); transition: transform 0.3s ease, background 0.3s ease; }
 .gs-tick[data-active] { opacity: 1; color: var(--gs-fg); }
 .gs-tick[data-active] .gs-tick-dot { background: var(--gs-fg); transform: scale(1.5); }
+
+/* ---- Shop pages: order status, payment and staff dashboard (src/shop) ---- */
+.shop-root { min-height: 100vh; background: var(--studio-white); color: var(--ink-carbon); }
+.shop-root .mono, .shop-root .eyebrow, .shop-root .label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.45;
+}
+.shop-root .eyebrow, .shop-root .label { font-weight: 500; }
+.shop-root .label { display: block; margin-bottom: 0.4rem; color: var(--ink-muted); }
+.shop-root .field {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.6rem 0.9rem;
+  background: #fff;
+  border: 1px solid rgba(17, 17, 17, 0.28);
+  border-radius: 2px;
+  color: var(--ink-carbon);
+  font: inherit;
+  font-size: 1rem;
+}
+.shop-root .field:focus { border-color: var(--mernel-red); outline: none; }
+.shop-root .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 48px;
+  padding: 0 1.4rem;
+  border: 1px solid var(--ink-carbon);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink-carbon);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+.shop-root .btn:hover:not(:disabled) { background: var(--ink-carbon); color: #fff; }
+.shop-root .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.shop-root .btn-red { background: var(--mernel-red); border-color: var(--mernel-red); color: #fff; }
+.shop-root .btn-red:hover:not(:disabled) { background: var(--mernel-red-deep); border-color: var(--mernel-red-deep); }

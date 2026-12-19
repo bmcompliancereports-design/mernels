@@ -26,10 +26,17 @@ import {
   type RedBoxMemberState,
 } from '../lib/membershipBranchLogic';
 import { scrollToSection, useScene } from '../lib/motion';
+import { liveMode, shopApi, type PaymentMode } from '../lib/shopApi';
+import { ONLINE_PRICES, PICKUP_SLOTS, variantId } from '../lib/shopCatalogClient';
 import { CakeStudyPlate } from './CakeStudyPlate';
 import { LagunaSchematicMap } from './LagunaSchematicMap';
 import { BoxAperture, CardstockGrain } from './motifs/BoxAperture';
 import { MakilingRidgeline } from './motifs/MakilingRidgeline';
+
+/** Earliest pickup the shop accepts: tomorrow, Manila time (the server checks the same rule). */
+function manilaTomorrowIso(): string {
+  return new Date(Date.now() + 8 * 3600_000 + 86400_000).toISOString().slice(0, 10);
+}
 
 const PICKUP_WINDOWS = [
   'Morning 9–11 AM',
@@ -95,6 +102,26 @@ export function ConfiguratorSection({
   const [applyBirthdayPerk, setApplyBirthdayPerk] = useState<boolean>(false);
   const [errors, setErrors] = useState<Partial<Record<keyof DemoOrderInput, string>>>({});
   const [submittedSlip, setSubmittedSlip] = useState<DemoOrderSlip | null>(null);
+
+  // Real orders: on when the shop server and database answer (otherwise the demo pass stays).
+  const [paymentMode, setPaymentMode] = useState<PaymentMode>('off');
+  const [email, setEmail] = useState('');
+  const [privacyAccepted, setPrivacyAccepted] = useState(false);
+  const [placing, setPlacing] = useState(false);
+  const [orderErrors, setOrderErrors] = useState<string[]>([]);
+  useEffect(() => {
+    let alive = true;
+    liveMode().then((mode) => alive && setPaymentMode(mode));
+    return () => {
+      alive = false;
+    };
+  }, []);
+  const isLive = paymentMode !== 'off';
+  const isTestMoney = paymentMode !== 'paymongo-live';
+  const minPickupDate = isLive ? manilaTomorrowIso() : getDefaultPickupDateIso();
+  useEffect(() => {
+    if (isLive) setPickupDate((current) => (current < manilaTomorrowIso() ? manilaTomorrowIso() : current));
+  }, [isLive]);
 
   // Scroll-triggered chapter entrance
   useScene(scopeRef, ({ isMobile, isReduced }, gsapInstance) => {
@@ -322,7 +349,45 @@ export function ConfiguratorSection({
     }
 
     setErrors({});
+    if (isLive) {
+      void placeRealOrder();
+      return;
+    }
     setSubmittedSlip(buildDemoOrderSlip(input, cakes));
+  };
+
+  const placeRealOrder = async () => {
+    setOrderErrors([]);
+    if (!onlinePrice) {
+      setOrderErrors(['This size has a counter price only. Please order it at the branch.']);
+      return;
+    }
+    if (!privacyAccepted) {
+      setOrderErrors(['Please agree to the privacy notice.']);
+      return;
+    }
+    setPlacing(true);
+    const r = await shopApi.placeOrder({
+      lines: [
+        { productId: activeCake.id, variantId: variantId(selectedVariant), qty: 1, occasion: '', greeting: dedication.trim() },
+      ],
+      branchId: selectedBranch.id,
+      pickupDate,
+      pickupTime: PICKUP_SLOTS.find((slot) => slot.label === pickupWindow)?.code ?? '',
+      name: guestName.trim(),
+      mobile: contactNumber,
+      email: email.trim(),
+      privacyAccepted,
+    });
+    setPlacing(false);
+    if (!r.ok) {
+      setOrderErrors(r.errors);
+      return;
+    }
+    // Test checkout stays on this site; PayMongo's checkout page is on its own domain.
+    const hashAt = r.data.payUrl.indexOf('#/pay/mock/');
+    if (r.data.mode === 'mock' && hashAt >= 0) window.location.hash = r.data.payUrl.slice(hashAt + 1);
+    else window.location.href = r.data.payUrl;
   };
 
   const handleReset = () => {
@@ -338,6 +403,7 @@ export function ConfiguratorSection({
   };
 
   const verifiedPrice = formatPhpPrice(activeCake.pricePhp, activeCake.priceLabel);
+  const onlinePrice: number | undefined = ONLINE_PRICES[activeCake.id]?.[selectedVariant];
   const pricing = computeDemoOrderPricing(
     activeCake.pricePhp,
     applyBirthdayPerk,
@@ -1037,6 +1103,7 @@ export function ConfiguratorSection({
                           id="demo-pickup-date"
                           type="date"
                           value={pickupDate}
+                          min={minPickupDate}
                           onChange={(e) => setPickupDate(e.target.value)}
                           className="mt-1.5 block min-h-[44px] w-full rounded-[2px] border border-black/18 bg-white px-3 py-2 font-mono text-xs tabular-nums text-[#111111] focus:border-[#C4161C]"
                         />
@@ -1131,6 +1198,29 @@ export function ConfiguratorSection({
                     </div>
                   </div>
 
+                  {isLive && (
+                    <div data-testid="live-order-panel" className="border border-[#C4161C]/40 bg-[#F9F9F7] p-4 sm:p-5">
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#C4161C]">
+                          Pay online · GCash, Maya or card
+                        </p>
+                        <span data-testid="live-order-price" className="font-mono text-sm font-semibold tabular-nums text-[#111111]">
+                          {onlinePrice ? `₱${onlinePrice.toLocaleString('en-US')}` : 'Counter price only'}
+                        </span>
+                      </div>
+                      <p className="mt-2 text-xs leading-relaxed text-[#575754]">
+                        {onlinePrice
+                          ? 'One cake per order. Pay now to hold your pickup slot; the Red Box perk above is a demo and is not deducted.'
+                          : 'This size cannot be paid online yet. Choose another size or order at the branch counter.'}
+                      </p>
+                      {isTestMoney && (
+                        <p data-testid="test-mode-banner" className="mt-3 border border-dashed border-[#C4161C] px-3 py-2 font-mono text-[10px] uppercase tracking-[0.1em] text-[#C4161C]">
+                          Test mode · concept by G. Studio · no real money is charged and Mer-Nel’s does not receive this order
+                        </p>
+                      )}
+                    </div>
+                  )}
+
                   {/* Step 6: Guest Name & Contact */}
                   <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                     <div>
@@ -1182,18 +1272,64 @@ export function ConfiguratorSection({
                     </div>
                   </div>
 
+                  {isLive && (
+                    <div className="grid grid-cols-1 gap-4">
+                      <div>
+                        <label
+                          htmlFor="live-email"
+                          className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]"
+                        >
+                          08 · Email for the receipt (optional)
+                        </label>
+                        <input
+                          id="live-email"
+                          type="email"
+                          autoComplete="email"
+                          value={email}
+                          onChange={(e) => setEmail(e.target.value)}
+                          placeholder="you@example.com"
+                          className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#111111] placeholder:text-black/35 focus:border-[#C4161C]"
+                        />
+                      </div>
+                      <label className="flex items-start gap-3 text-xs leading-relaxed text-[#575754]">
+                        <input
+                          type="checkbox"
+                          data-testid="privacy-consent"
+                          checked={privacyAccepted}
+                          onChange={(e) => setPrivacyAccepted(e.target.checked)}
+                          className="mt-0.5 h-4 w-4 shrink-0 accent-[#C4161C]"
+                        />
+                        <span>
+                          I agree that Mer-Nel’s may use my name, mobile number and email only to prepare and hand
+                          over this order (Data Privacy Act of 2012).
+                        </span>
+                      </label>
+                    </div>
+                  )}
+
+                  {orderErrors.length > 0 && (
+                    <div role="alert" data-testid="live-order-errors" className="border-l-2 border-[#C4161C] pl-3 text-xs text-[#C4161C]">
+                      {orderErrors.map((err) => (
+                        <p key={err}>{err}</p>
+                      ))}
+                    </div>
+                  )}
+
                   {/* Submit Bar */}
                   <div className="flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-6">
                     <p className="max-w-sm text-xs leading-relaxed text-[#575754]">
-                      Demonstration only. No real payment or counter reservation is placed.
+                      {isLive
+                        ? 'You will pay on the next screen. Your pickup slot is held for 30 minutes while you pay.'
+                        : 'Demonstration only. No real payment or counter reservation is placed.'}
                     </p>
                     <button
                       type="submit"
                       data-cursor="magnetic"
                       data-testid="generate-pickup-pass-cta"
-                      className="inline-flex min-h-[48px] items-center justify-center rounded-[2px] bg-[#C4161C] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#A51117]"
+                      disabled={placing}
+                      className="inline-flex min-h-[48px] items-center justify-center rounded-[2px] bg-[#C4161C] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#A51117] disabled:opacity-50"
                     >
-                      Generate Demo Pickup Pass →
+                      {isLive ? (placing ? 'Reserving…' : 'Reserve & Pay →') : 'Generate Demo Pickup Pass →'}
                     </button>
                   </div>
                 </form>
