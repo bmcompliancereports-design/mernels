@@ -11,7 +11,8 @@
     "dev:api": "tsx --env-file-if-exists=.env.local scripts/dev-api.ts",
     "db:setup": "tsx --env-file-if-exists=.env.local db/setup.ts",
     "typecheck": "tsc --noEmit -p . && tsc --noEmit -p tsconfig.server.json",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "staff:add": "tsx --env-file-if-exists=.env.local scripts/add-staff.ts"
   },
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",

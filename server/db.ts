@@ -10,6 +10,7 @@ export function sql() {
     client = postgres(url, {
       // keep DATE columns as "YYYY-MM-DD" strings, no time zone shifts
       types: { date: { to: 1082, from: [1082], serialize: (x: string) => x, parse: (x: string) => x } },
+      onnotice: () => {},
       max: 3, idle_timeout: 20, ssl: /localhost|127\.0\.0\.1/.test(url) ? false : "require" });
   }
   return client;

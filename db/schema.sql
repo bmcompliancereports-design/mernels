@@ -64,3 +64,30 @@ create table if not exists payment_events (
   order_ref text,
   payload jsonb not null
 );
+
+create table if not exists staff_users (
+  email text primary key,
+  name text not null,
+  role text not null check (role in ('staff','owner')),
+  branch_id text references branches(id),        -- null = all branches
+  password_hash text not null,
+  active boolean not null default true,
+  created_at timestamptz not null default now()
+);
+
+create table if not exists order_events (
+  id bigserial primary key,
+  order_ref text not null references orders(ref) on delete cascade,
+  at timestamptz not null default now(),
+  actor text not null,
+  from_status text,
+  to_status text not null,
+  note text not null default ''
+);
+create index if not exists order_events_ref_idx on order_events (order_ref);
+
+create table if not exists login_failures (
+  email text not null,
+  at timestamptz not null default now()
+);
+create index if not exists login_failures_idx on login_failures (email, at);

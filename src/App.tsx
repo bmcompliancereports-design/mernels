@@ -1,10 +1,12 @@
-import { useLayoutEffect } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { HashRouter, Route, Routes, useLocation } from "react-router-dom";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Loader from "./components/Loader";
 import { ScrollTrigger } from "./lib/motion";
-import Dashboard from "./pages/Dashboard";
+import DemoDashboard from "./pages/Dashboard";
+import StaffDashboard from "./pages/StaffDashboard";
+import { liveMode } from "./lib/shopApi";
 import Home from "./pages/Home";
 import { MockPayPage, OrderStatusPage } from "./pages/LiveOrder";
 import OrderPage from "./pages/Order";
@@ -46,10 +48,21 @@ export default function App() {
           <Route path="/track" element={<Track />} />
           <Route path="/inquiry" element={<Inquiry />} />
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/dashboard/demo" element={<DemoDashboard />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </div>
       <Footer />
     </HashRouter>
   );
+}
+
+/** Real dashboard when the shop server is up; the browser demo otherwise. */
+function Dashboard() {
+  const [live, setLive] = useState<boolean | null>(null);
+  useEffect(() => {
+    liveMode().then((m) => setLive(m !== "off"));
+  }, []);
+  if (live === null) return null;
+  return live ? <StaffDashboard /> : <DemoDashboard />;
 }
