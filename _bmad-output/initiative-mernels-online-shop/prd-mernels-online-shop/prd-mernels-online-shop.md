@@ -40,12 +40,11 @@ This is a change to an existing product: a working redesign concept (Vite + Reac
 **Positioning (user's words).** "For three decades, Mer-Nel's has perfected the experience of making cakes. Now, it is time to perfect the experience of buying one."
 
 ## OKRs
-<!-- open -->
 
-Draft by the PM from the conversation; the user confirms.
+Confirmed by the user on 19 Dec 2026.
 
 **O1: Win Mer-Nel's.** Judge: the owner or manager.
-- KR1.1: A follow-up meeting with the manager is booked (date to set; see OQ-3).
+- KR1.1: The follow-up meeting with the manager happens in the week of 21 Dec 2026 (see OQ-3).
 - KR1.2: In that meeting the whole UJ-1 runs live on a phone, start to finish, in test mode, with no crash and no "imagine this part".
 - KR1.3: Mer-Nel's agrees to a next step: a paid build, a pilot at one branch, or a written go-ahead.
 
@@ -188,6 +187,8 @@ Speed, real-device testing, and the switch from demo to live mode.
 |---|---|---|---|
 | OQ-1 | **Real operating data:** actual inquiry volume, response times, order handling, inventory system and production capacity | G. Studio with the Mer-Nel's manager | Before a formal business proposal |
 | OQ-2 | **Workload figures:** the 100 inquiries/day, 5 min each, 75% automatable (8.3 → 2.1 h/day, 163 h/month) are illustrative, not Mer-Nel's data | G. Studio | Before any claim in the pitch |
-| OQ-3 | **Follow-up date with the manager:** sets the deadline for the pitch release | G. Studio | Now |
+| OQ-3 | **Follow-up date with the manager:** resolved, the week of 21 Dec 2026 (exact day to set). The pitch release must be ready before it | G. Studio | Resolved |
 | OQ-4 | **Menu, prices and branches for the demo:** use public info, marked as sample data | G. Studio | Before E01 |
 | R-1 | **Risk:** the demo is mistaken for Mer-Nel's official shop. Mitigation: "concept" label and test-mode banner at checkout | G. Studio | Before the pitch |
+| R-2 | **Risk:** Christmas week is peak season for cake shops; the manager may have little time. Mitigation: a 5-minute phone demo of UJ-1 and a one-page summary to leave behind | G. Studio | Before the pitch |
+| R-3 | **Risk:** a week is short for the full pitch scope. Cut order if late: E04 hero and E02 order flow first, then E03 dashboard, then E01 admin editing (sample data is enough for the demo) | G. Studio | Now |
