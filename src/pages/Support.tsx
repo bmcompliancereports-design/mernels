@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { liveMode, shopApi } from "../lib/shopApi";
 import { Concept } from "../components/ui";
 import { api, money, useStore, type Inquiry as InquiryT, type Order, type OrderStatus } from "../lib/store";
 
@@ -14,11 +15,20 @@ export function Track() {
   const [order, setOrder] = useState<Order | null>(null);
   const live = useStore((s) => (order ? s.orders.find((o) => o.ref === order.ref) ?? order : null));
 
+  const nav = useNavigate();
   async function go(e: React.FormEvent) {
     e.preventDefault();
     setBusy(true);
     setErr("");
     setOrder(null);
+    if ((await liveMode()) !== "off") {
+      const last4 = contact.replace(/\D/g, "").slice(-4);
+      const lr = await shopApi.getOrder(ref.trim(), { m: last4 });
+      setBusy(false);
+      if (lr.ok) nav(`/order/${lr.data.ref}?m=${last4}`);
+      else setErr(lr.errors[0]);
+      return;
+    }
     const r = await api.track(ref, contact);
     setBusy(false);
     if (r.ok) setOrder(r.data);

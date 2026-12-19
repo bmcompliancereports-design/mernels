@@ -6,6 +6,7 @@ import Loader from "./components/Loader";
 import { ScrollTrigger } from "./lib/motion";
 import Dashboard from "./pages/Dashboard";
 import Home from "./pages/Home";
+import { MockPayPage, OrderStatusPage } from "./pages/LiveOrder";
 import OrderPage from "./pages/Order";
 import OurStory from "./pages/OurStory";
 import ProductPage from "./pages/Product";
@@ -40,6 +41,8 @@ export default function App() {
           <Route path="/shop" element={<Shop />} />
           <Route path="/product/:id" element={<ProductPage />} />
           <Route path="/order" element={<OrderPage />} />
+          <Route path="/order/:ref" element={<OrderStatusPage />} />
+          <Route path="/pay/mock/:ref" element={<MockPayPage />} />
           <Route path="/track" element={<Track />} />
           <Route path="/inquiry" element={<Inquiry />} />
           <Route path="/dashboard" element={<Dashboard />} />

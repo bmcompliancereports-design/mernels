@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "lib": ["ES2022", "DOM"], "target": "ES2022", "noUnusedLocals": false },
+  "include": ["api", "server", "db", "scripts", "tests", "src/data/catalog.ts", "src/lib/types.ts", "src/vite-env.d.ts"]
+}

@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { CAKE_RENDER_NOTE } from "../assets/cakes";
 import { CakeImg } from "../components/Cake";
 import { Concept } from "../components/ui";
+import { liveMode, shopApi, type PaymentMode } from "../lib/shopApi";
 import { api, availability, cartTotal, lineTotal, money, setPickup, setQty, todayISO, useStore, type Order } from "../lib/store";
 
 export default function OrderPage() {
@@ -13,12 +14,30 @@ export default function OrderPage() {
   const [busy, setBusy] = useState(false);
   const [errors, setErrors] = useState<string[]>([]);
   const [done, setDone] = useState<Order | null>(null);
+  const [email, setEmail] = useState("");
+  const [privacy, setPrivacy] = useState(false);
+  const [mode, setMode] = useState<PaymentMode>("off");
+  const live = mode !== "off";
+  const [liveSlots, setLiveSlots] = useState<{ dayLeft: number; slots: { time: string; left: number }[] } | null>(null);
+  useEffect(() => {
+    liveMode().then(setMode);
+  }, []);
   const loc = useLocation();
   useEffect(() => {
     setDone(null);
     setErrors([]);
   }, [loc.key]);
-  const a = availability(s, s.pickup.branchId, s.pickup.date);
+  useEffect(() => {
+    if (!live) return;
+    let alive = true;
+    setLiveSlots(null);
+    shopApi.availability(s.pickup.branchId, s.pickup.date).then((r) => alive && r.ok && setLiveSlots(r.data));
+    return () => {
+      alive = false;
+    };
+  }, [live, s.pickup.branchId, s.pickup.date]);
+  const local = availability(s, s.pickup.branchId, s.pickup.date);
+  const a = live ? (liveSlots ?? { dayLeft: 0, slots: local.slots.map((x) => ({ ...x, left: 0 })) }) : local;
   const branch = s.branches.find((b) => b.id === s.pickup.branchId);
   const first = s.cart[0] ? s.products.find((p) => p.id === s.cart[0].productId) : s.products[0];
 
@@ -26,6 +45,17 @@ export default function OrderPage() {
     e.preventDefault();
     setBusy(true);
     setErrors([]);
+    const lines = s.cart.map((l) => ({ productId: l.productId, variantId: l.variantId, qty: l.qty, occasion: l.occasion, greeting: l.greeting }));
+    if (live) {
+      const r = await shopApi.placeOrder({ lines, branchId: s.pickup.branchId, pickupDate: s.pickup.date, pickupTime: s.pickup.time, name, mobile: contact, email, privacyAccepted: privacy });
+      if (r.ok) {
+        window.location.assign(r.data.payUrl);
+        return;
+      }
+      setBusy(false);
+      setErrors(r.errors);
+      return;
+    }
     const res = await api.placeOrder({
       lines: s.cart.map((l) => ({ productId: l.productId, variantId: l.variantId, qty: l.qty, occasion: l.occasion, greeting: l.greeting })),
       branchId: s.pickup.branchId,
@@ -82,6 +112,11 @@ export default function OrderPage() {
   return (
     <main className="px-5 pb-24 pt-[112px] md:px-[4vw]">
       <div className="mx-auto max-w-[1500px]">
+        {live && mode !== "paymongo-live" && (
+          <p data-testid="test-mode-banner" className="mono mb-4 border-2 border-dashed border-heritage px-3 py-2 text-[0.7rem] uppercase tracking-wider text-heritage">
+            Test mode · no real money is charged and Mer-Nel's does not receive this order
+          </p>
+        )}
         <p className="eyebrow text-heritage">Pickup order</p>
         <h1 className="mt-2 text-[clamp(2.4rem,4.4vw,4.5rem)] font-medium">Review and set pickup</h1>
         <Concept className="mt-3 max-w-[65ch] border-l-4 border-heritage bg-cream-deep p-3" />
@@ -118,7 +153,7 @@ export default function OrderPage() {
                   );
                 })}
               </ul>
-              <p className="mt-4 text-right">Total, demo price <span className="ml-3 font-display text-4xl">{money(total)}</span></p>
+              <p className="mt-4 text-right">{live ? "Total" : "Total, demo price"} <span className="ml-3 font-display text-4xl">{money(total)}</span></p>
             </section>
 
             <section aria-label="Pickup" className="space-y-4">
@@ -142,7 +177,7 @@ export default function OrderPage() {
                   </select>
                 </div>
               </div>
-              <p className="text-sm opacity-75">{a.dayLeft} demo pickups left for this day. Capacity reflects demo orders in this browser only.</p>
+              <p className="text-sm opacity-75">{live ? (liveSlots ? `${a.dayLeft} pickups left for this day.` : "Checking pickup times…") : `${a.dayLeft} demo pickups left for this day. Capacity reflects demo orders in this browser only.`}</p>
             </section>
 
             <section aria-label="Contact" className="space-y-4">
@@ -151,6 +186,15 @@ export default function OrderPage() {
                 <div><label className="label" htmlFor="o-name">Name</label><input id="o-name" className="field" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} /></div>
                 <div><label className="label" htmlFor="o-contact">Mobile number</label><input id="o-contact" className="field" inputMode="tel" autoComplete="tel" value={contact} onChange={(e) => setContact(e.target.value)} placeholder="09xx xxx xxxx" /></div>
               </div>
+              {live && (
+                <>
+                  <div><label className="label" htmlFor="o-email">Email for the receipt (optional)</label><input id="o-email" type="email" className="field" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></div>
+                  <label className="flex items-start gap-3 text-sm">
+                    <input type="checkbox" className="mt-1 h-5 w-5 accent-[#b3262d]" checked={privacy} onChange={(e) => setPrivacy(e.target.checked)} data-testid="privacy" />
+                    <span>I agree that my name, mobile number and email are used only to prepare and hand over this order, as the Data Privacy Act of 2012 (RA 10173) requires.</span>
+                  </label>
+                </>
+              )}
             </section>
 
             {errors.length > 0 && (
@@ -159,8 +203,8 @@ export default function OrderPage() {
                 <ul className="mt-1 list-disc pl-5">{errors.map((e) => <li key={e}>{e}</li>)}</ul>
               </div>
             )}
-            <button className="btn btn-red w-full md:w-auto" disabled={busy}>{busy ? "Checking availability..." : "Place demonstration order"}</button>
-            <p className="text-sm opacity-75">No payment is collected. Pay-at-pickup terms, if any, would be set by Mer-Nel's.</p>
+            <button className="btn btn-red w-full md:w-auto" disabled={busy}>{busy ? "Checking availability..." : live ? "Continue to payment" : "Place demonstration order"}</button>
+            <p className="text-sm opacity-75">{live ? "Pay with GCash, Maya or card on the next screen. Your pickup slot is held for 30 minutes." : "No payment is collected. Pay-at-pickup terms, if any, would be set by Mer-Nel's."}</p>
           </form>
         </div>
       </div>

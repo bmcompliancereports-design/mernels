@@ -97,7 +97,7 @@ export default function ProductPage() {
                   </div>
                   <div className="text-right"><p className="eyebrow opacity-70">Menu total</p><p className="font-display text-4xl">{money(variant.price * qty)}</p></div>
                 </div>
-                <button className="btn btn-red w-full" disabled={!product.available}>Add to demo order</button>
+                <button className="btn btn-red w-full" disabled={!product.available}>Add to order</button>
                 {added && <p role="status" className="border-l-4 border-makiling bg-cream-deep px-4 py-3 text-sm">Added. <Link to="/order" className="font-bold underline">Go to pickup order</Link></p>}
               </form>
             )}
