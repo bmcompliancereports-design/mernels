@@ -1,0 +1,37 @@
+Hi po, Ma'am/Sir! Good day.
+
+This is Bons from G. Studio. Here's the update on the Mer-Nel's website. It's no longer just a showcase: it now takes orders.
+
+Live link: https://mernels-monograph.vercel.app
+I also attached a 3-minute video walkthrough.
+
+WHAT'S NEW
+
+For customers
+- Online ordering: pick a cake, branch, date and pickup time. The price is shown upfront, so no more "PM for price."
+- Payment by GCash, Maya or card.
+- A Pickup Pass with a QR code right after paying.
+- A live order page: Confirmed → Preparing → Ready.
+- Data Privacy Act consent built into checkout.
+- An "Order" button on every page, plus warmer colors and bigger text that are easier for all ages to read.
+
+For the store (owner side, private)
+- One dashboard for every order, every branch and every pickup time.
+- Staff tap Start preparing → Mark ready → scan the customer's code → Handed over.
+- Time-slot limits: once a slot is full, the site says so. No overbooking, even in December.
+
+Still there from the first version
+- The storefront timelapse, the Golden Story (1971 to today), the 21-cake gallery with price list, the Dedication Studio, the Red Box Club, and the branch finder.
+
+WHY IT MATTERS
+Your customers aren't only in Los Baños. Many are working abroad or living in Manila and want to send a Mer-Nel's cake home. A Facebook page tells people you exist; a website lets them buy, from anywhere.
+
+A NOTE
+The site is in test mode for now, so no real payments go through. You can safely place a test order. I'll send the owner dashboard login separately.
+
+I'd love 20 minutes with you this week to walk you through it and hear what you think. What day works for you?
+
+Thank you po!
+
+Bons
+G. Studio
