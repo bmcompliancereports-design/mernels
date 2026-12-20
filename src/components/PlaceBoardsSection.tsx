@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { Maximize2, Minus, Plus, RotateCcw, X } from 'lucide-react';
-import { PERSISTENT_ATTRIBUTION, PROJECT_ASSETS } from '../data/assets';
+import { PROJECT_ASSETS } from '../data/assets';
 import { computePlaceBoardsTelemetry } from '../lib/choreography';
 import { ensureMotionPlugins, scheduleScrollRefresh } from '../lib/motion';
 import { MakilingRidgeline } from './motifs/MakilingRidgeline';
@@ -962,9 +962,6 @@ export function PlaceBoardsSection() {
               </div>
             </div>
 
-            <div className="border-t border-white/15 px-5 py-2.5 text-[11px] text-white/60 sm:px-8">
-              {PERSISTENT_ATTRIBUTION}
-            </div>
           </div>
         </div>
       )}

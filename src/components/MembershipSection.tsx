@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import gsap from 'gsap';
 import { Check, Heart, RotateCcw } from 'lucide-react';
-import { PERSISTENT_ATTRIBUTION } from '../data/assets';
 import { MER_NELS_BRANCHES, getBranchById } from '../data/branches';
 import { computePortraitTilt } from '../lib/choreography';
 import {
@@ -625,7 +624,7 @@ export function MembershipSection({
                         {/* Card Middle Row: Member Identity + Stylized QR Badge */}
                         <div className="flex items-end justify-between gap-4 border-y border-white/16 py-4">
                           <div className="min-w-0">
-                            <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-white/65">
+                            <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/65">
                               Member Name
                             </p>
                             <p
@@ -690,7 +689,7 @@ export function MembershipSection({
                                       />
                                     </span>
                                   ) : (
-                                    <span className="font-mono text-[9px] tabular-nums text-white/45">
+                                    <span className="font-mono text-[10px] tabular-nums text-white/65">
                                       0{idx + 1}
                                     </span>
                                   )}
@@ -893,7 +892,7 @@ export function MembershipSection({
 
               <p className="mt-5 text-[12px] leading-relaxed text-white/58">
                 Demonstration Only: no payment is processed and no live membership account is
-                created. {PERSISTENT_ATTRIBUTION}
+                created.
               </p>
             </div>
           </div>

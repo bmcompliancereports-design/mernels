@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import gsap from 'gsap';
 import {
-  PERSISTENT_ATTRIBUTION,
   PROJECT_ASSETS,
 } from '../data/assets';
 import { computePortraitTilt } from '../lib/choreography';
@@ -953,7 +952,7 @@ export function DedicationStudioSection({
               {/* Subtle Archival Note */}
               <p className="mt-6 text-[12px] leading-relaxed text-[#575754]">
                 Piped lettering is rendered on demand to preview how your custom dedication rests
-                on Mer-Nel’s classic 9×13 glossy chocolate ganache. {PERSISTENT_ATTRIBUTION}
+                on Mer-Nel’s classic 9×13 glossy chocolate ganache.
               </p>
             </form>
           </div>

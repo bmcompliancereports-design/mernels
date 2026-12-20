@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { ArrowRight, X } from 'lucide-react';
-import { PERSISTENT_ATTRIBUTION } from '../data/assets';
 import type { CakePlateItem } from '../data/catalog';
 import { formatPhpPrice } from '../lib/catalogLogic';
 import { CakeStudyPlate } from './CakeStudyPlate';
@@ -146,7 +145,7 @@ export function CakeQuickViewModal({
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
               <p className="mt-3 text-[11px] text-[#575754]">
-                Demonstration preview only · {PERSISTENT_ATTRIBUTION}
+                Demonstration preview only
               </p>
             </div>
           </div>

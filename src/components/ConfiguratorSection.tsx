@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { Check, Compass, Heart, MapPin, RotateCcw } from 'lucide-react';
-import { PERSISTENT_ATTRIBUTION } from '../data/assets';
 import {
   AREA_PRESETS,
   MER_NELS_BRANCHES,
@@ -644,7 +643,7 @@ export function ConfiguratorSection({
                           {branch.isNearest && (
                             <span
                               data-testid="nearest-branch-tag"
-                              className="rounded-[2px] bg-[#C4161C] px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-white"
+                              className="rounded-[2px] bg-[#C4161C] px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-white"
                             >
                               NEAREST
                             </span>
@@ -771,7 +770,7 @@ export function ConfiguratorSection({
                     {/* If piped dedication was carried over, render miniature chocolate script plate */}
                     {carriedDedication && (
                       <div className="mb-6 rounded-[2px] bg-[#24120B] px-5 py-4 text-center shadow-inner">
-                        <p className="mb-1.5 font-mono text-[9px] uppercase tracking-[0.16em] text-white/60">
+                        <p className="mb-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/60">
                           Hand-Piped Dedication · {carriedDedication.icingColorLabel}
                         </p>
                         {carriedDedication.line1 && (
@@ -894,7 +893,7 @@ export function ConfiguratorSection({
                     </dl>
 
                     <p className="mt-6 border-t border-black/10 pt-4 text-xs leading-relaxed text-[#575754]">
-                      Demonstration Pickup Pass Only · {PERSISTENT_ATTRIBUTION}
+                      Demonstration Pickup Pass Only
                     </p>
 
                     <div className="mt-6 flex flex-wrap gap-3">

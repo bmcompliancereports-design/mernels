@@ -805,7 +805,7 @@ export function OpeningSection({
                   OPEN 1996
                 </span>
                 <span className="mt-1.5 h-px w-8 bg-white/55" aria-hidden="true" />
-                <span className="mt-1.5 font-mono text-[9px] tracking-[0.08em] text-white/90">
+                <span className="mt-1.5 font-mono text-[10px] tracking-[0.08em] text-white/90">
                   Play 20s Film
                 </span>
               </span>
@@ -871,9 +871,6 @@ export function OpeningSection({
                 />
               </div>
 
-              <p className="mt-2.5 font-mono text-[10px] text-white/65">
-                {OPENING_ATTRIBUTION}
-              </p>
             </div>
           </div>
         </div>
@@ -1030,7 +1027,6 @@ export function OpeningSection({
         <div className="pointer-events-none absolute inset-x-0 bottom-0 z-30 border-t border-black/10 bg-white/90 px-10 py-3 text-[#111111] backdrop-blur-xs transition-colors duration-300 group-data-[tone=red]/stage:border-white/20 group-data-[tone=red]/stage:bg-[#BA0F18]/90 group-data-[tone=red]/stage:text-white xl:px-14">
           <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 font-mono text-[10px] tracking-[0.12em] uppercase">
             <div ref={stagePhaseLabelRef}>01 · Carried Home · The Red Box</div>
-            <p className="normal-case tracking-normal opacity-80">{PERSISTENT_ATTRIBUTION}</p>
             <span className="tabular-nums opacity-75">14°10′N · 121°14′E</span>
           </div>
           <div className="mt-2 h-[2px] w-full bg-black/10 group-data-[tone=red]/stage:bg-white/25">
@@ -1232,7 +1228,6 @@ export function OpeningSection({
               />
             </div>
 
-            <p className="mt-4 font-mono text-[10px] text-white/80">{PERSISTENT_ATTRIBUTION}</p>
           </div>
         </div>
         </div>

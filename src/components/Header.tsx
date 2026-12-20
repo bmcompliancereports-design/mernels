@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowLeft, Menu, X } from 'lucide-react';
 import { ensureMotionPlugins, scrollToSection } from '../lib/motion';
+import { liveMode } from '../lib/shopApi';
 
 export type HeaderAppView = 'story' | 'price-list' | 'founders-story';
 
@@ -29,6 +30,15 @@ export function Header({
   onReturnToStory,
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  // Real orders on: say "Order", not "Demo Order".
+  const [shopLive, setShopLive] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    liveMode().then((mode) => alive && setShopLive(mode !== 'off'));
+    return () => {
+      alive = false;
+    };
+  }, []);
   const hairlineRef = useRef<HTMLDivElement | null>(null);
 
   // Living Top Reading Hairline: razor-thin 2px #C4161C bar scaling 0 -> 1 across document scroll
@@ -138,9 +148,15 @@ export function Header({
             type="button"
             data-cursor="magnetic"
             onClick={onJumpToConfigurator}
-            className="hidden sm:inline-flex min-h-[38px] items-center justify-center rounded-[2px] bg-[#C4161C] px-4 py-2 text-xs font-medium tracking-[0.02em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#A51117] will-change-transform"
+            data-testid="header-order-cta"
+            className="inline-flex min-h-[44px] sm:min-h-[38px] items-center justify-center rounded-[2px] bg-[#C4161C] px-4 py-2 text-xs font-medium tracking-[0.02em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#A51117] will-change-transform"
           >
-            Demo Order
+            {shopLive ? 'Order' : (
+              <>
+                <span className="sm:hidden">Order</span>
+                <span className="hidden sm:inline">Demo Order</span>
+              </>
+            )}
           </button>
 
           <button
@@ -209,7 +225,7 @@ export function Header({
               }}
               className="flex min-h-[44px] w-full items-center justify-center rounded-[2px] bg-[#C4161C] px-4 py-2.5 text-sm font-medium text-white"
             >
-              Demo Order
+              {shopLive ? 'Order' : 'Demo Order'}
             </button>
           </div>
         </nav>

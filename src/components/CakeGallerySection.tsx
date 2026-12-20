@@ -103,8 +103,8 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
             scrollTrigger: {
               trigger: card,
               containerAnimation: move,
-              start: 'left 85%',
-              end: 'left 45%',
+              start: 'left 98%',
+              end: 'left 68%',
               scrub: true,
             },
           },
@@ -179,7 +179,7 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
                 <p data-cake-meta className="line-clamp-2 text-[13px] leading-[1.5] text-[#4A4A47]">
                   {cake.editorialNote}
                 </p>
-                <div data-cake-meta className="mt-1 flex gap-2">
+                <div className="mt-1 flex gap-2">
                   <button
                     type="button"
                     onClick={() => onInspectCake(cake)}

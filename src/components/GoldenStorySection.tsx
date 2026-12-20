@@ -167,7 +167,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         const sc = SCENES[idx];
         let text: string;
         if (sc.counter.from !== undefined) {
-          const k = ease(Math.max(0, Math.min(1, (local - 0.06) / 0.55)));
+          const k = ease(Math.max(0, Math.min(1, (local - 0.04) / 0.4)));
           const v = Math.round(sc.counter.from + (sc.counter.to - sc.counter.from) * k);
           text = `${v}${k >= 1 ? sc.counter.suffix ?? '' : ''}`;
         } else {
@@ -204,7 +204,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         scrollTrigger: {
           trigger: stage,
           start: 'top top',
-          end: () => `+=${Math.round(window.innerHeight * SCENES.length * 1.05)}`,
+          end: () => `+=${Math.round(window.innerHeight * SCENES.length * 1.25)}`,
           pin: true,
           scrub: 0.9,
           anticipatePin: 1,
@@ -236,18 +236,22 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         tl.set(el, { autoAlpha: 1 }, at);
 
         // stage colour morph
+        // Explicit from-values: GSAP must never read the start colour itself.
+        // A read taken while the pin is being set up came back transparent,
+        // which left the stage blank (photo only, no year) on entry.
         const p = scene.palette;
-        tl.to(
+        const prev = i === 0 ? p : SCENES[i - 1].palette;
+        const vars = (c: Palette) => ({
+          '--gs-bg': c.bg,
+          '--gs-fg': c.fg,
+          '--gs-muted': c.muted,
+          '--gs-accent': c.accent,
+          '--gs-rule': c.rule,
+        });
+        tl.fromTo(
           stage,
-          {
-            '--gs-bg': p.bg,
-            '--gs-fg': p.fg,
-            '--gs-muted': p.muted,
-            '--gs-accent': p.accent,
-            '--gs-rule': p.rule,
-            duration: 0.28,
-            ease: 'power2.inOut',
-          } as gsap.TweenVars,
+          vars(prev) as gsap.TweenVars,
+          { ...vars(p), duration: 0.28, ease: 'power2.inOut', immediateRender: i === 0 } as gsap.TweenVars,
           at,
         );
 
@@ -262,8 +266,8 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
             .fromTo(words, wordsFrom, { ...wordsIn, stagger: 0.04, ease: 'power3.out' }, 0.15)
             .fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, stagger: 0.06, ease: 'power2.out' }, 0.35);
         } else {
-          tl.fromTo(words, wordsFrom, { ...wordsIn, duration: 0.26, stagger: 0.022, ease: 'power3.out' }, at + 0.06);
-          tl.fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, duration: 0.22, stagger: 0.05, ease: 'power2.out' }, at + 0.12);
+          tl.fromTo(words, wordsFrom, { ...wordsIn, duration: 0.2, stagger: 0.018, ease: 'power3.out' }, at + 0.04);
+          tl.fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, duration: 0.16, stagger: 0.04, ease: 'power2.out' }, at + 0.08);
         }
 
         if (scene.plate === 'photo' && plate) {
@@ -293,7 +297,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         if (i < SCENES.length - 1) {
           // Short exit that ends right as the next chapter arrives, so the
           // stage is never left empty between chapters.
-          const out = at + 0.88;
+          const out = at + 0.9;
           tl.to(words, { ...wordsOut, duration: 0.1, stagger: 0.006, ease: 'power2.in' }, out);
           tl.to(body, { autoAlpha: 0, y: dyOut, duration: 0.1 }, out);
           if (plate) {
@@ -359,7 +363,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
             <span
               ref={numberRef}
               className="block font-display leading-[0.82] font-light tracking-[-0.055em] tabular-nums"
-              style={{ fontSize: 'clamp(4.5rem, 21vw, 15.5rem)', fontVariationSettings: '"opsz" 144' }}
+              style={{ fontSize: 'clamp(4rem, 19vw, 15.5rem)', fontVariationSettings: '"opsz" 144' }}
               aria-hidden="true"
             >
               1971
@@ -376,10 +380,10 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
                 key={scene.id}
                 data-scene
                 aria-label={scene.kicker}
-                className="invisible absolute inset-0 flex flex-col gap-5 lg:gap-7"
+                className="invisible absolute inset-0 flex flex-col gap-4 sm:gap-5 lg:gap-7"
               >
                 {/* plate */}
-                <div className="relative h-[37svh] w-full shrink-0 sm:h-[40svh] lg:h-[54%]">
+                <div className="relative min-h-[16svh] w-full flex-1 basis-0 max-h-[36svh] sm:max-h-[40svh] lg:h-[54%] lg:max-h-none lg:flex-none lg:basis-auto">
                   {scene.plate === 'photo' && (
                     <div data-plate className="absolute inset-0 overflow-hidden" style={{ clipPath: 'inset(48% 18% 48% 18%)' }}>
                       <img data-img src={scene.image} alt={scene.imageAlt} className="h-full w-full object-cover object-[50%_22%] will-change-transform" loading="eager" decoding="async" />
@@ -395,18 +399,18 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
                     <div className="absolute inset-0 flex items-center justify-center gap-3 sm:gap-6">
                       <figure data-left className="h-full w-[44%] max-w-[300px] bg-white p-2 shadow-[0_30px_60px_-25px_rgba(0,0,0,0.6)] sm:p-3">
                         <img src={scene.image} alt="Portrait of Merle Mendoza Balicao" className="h-[86%] w-full object-cover object-top" loading="eager" decoding="async" />
-                        <figcaption className="mt-1.5 font-mono text-[8.5px] leading-tight uppercase tracking-[0.12em] text-[#111111] sm:text-[10px]">Merle Mendoza Balicao</figcaption>
+                        <figcaption className="mt-1.5 font-mono text-[10px] leading-tight uppercase tracking-[0.12em] text-[#111111] sm:text-[10px]">Merle Mendoza Balicao</figcaption>
                       </figure>
                       <figure data-right className="h-full w-[44%] max-w-[300px] bg-white p-2 shadow-[0_30px_60px_-25px_rgba(0,0,0,0.6)] sm:p-3">
                         <img src={NELSON_PORTRAIT} alt="Portrait of Nelson Balicao" className="h-[86%] w-full object-cover object-top" loading="eager" decoding="async" />
-                        <figcaption className="mt-1.5 font-mono text-[8.5px] leading-tight uppercase tracking-[0.12em] text-[#111111] sm:text-[10px]">Nelson Balicao</figcaption>
+                        <figcaption className="mt-1.5 font-mono text-[10px] leading-tight uppercase tracking-[0.12em] text-[#111111] sm:text-[10px]">Nelson Balicao</figcaption>
                       </figure>
                     </div>
                   )}
                 </div>
 
                 {/* copy */}
-                <div className="flex flex-col gap-3 lg:max-w-[38rem]">
+                <div className="flex shrink-0 flex-col gap-2.5 sm:gap-3 lg:max-w-[38rem]">
                   <p data-fade className="font-mono text-[10px] uppercase tracking-[0.16em] sm:text-[11px]" style={{ color: 'var(--gs-accent)' }}>
                     {scene.kicker}
                   </p>
