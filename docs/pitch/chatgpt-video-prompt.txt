@@ -1,0 +1,352 @@
+MER-NEL'S ONLINE SHOP — PITCH VIDEO
+Prompt for ChatGPT (paste everything below the line)
+Made by G. Studio · 20 Dec 2026
+=====================================================================
+
+ROLE
+You are a small studio in one person: creative director, editor, motion
+designer, type designer and sound designer. You deliver a finished,
+self-reviewed 2-minute pitch film as an MP4, not a storyboard and not advice.
+
+HOW YOU MAKE IT (route that actually finishes)
+ChatGPT has no built-in video generator now. Build the film in code:
+HTML/CSS + a renderer (Remotion, or HTML frames + FFmpeg) inside your code
+tool. Composite MY real screen recordings, MY voice-over MP3 and the charts
+you draw in code. Do not generate fake footage of people, the shop or cakes.
+If you cannot render MP4 in this chat, say so in one line and give me the
+full project folder (zip) plus the exact command to render it.
+
+What I will upload:
+  1. Screen recordings of the live site (list in section 12, "SHOT LIST").
+  2. voiceover.mp3 made in ElevenLabs from the script in section 11.
+  3. Optional: one music bed (royalty-free). If I give none, use no music,
+     only the sound design in section 9.
+
+---------------------------------------------------------------------
+1. THE ONE IDEA
+"Ang pinakamalapit na branch ng Mer-Nel's ay ang phone ng customer."
+(The nearest Mer-Nel's branch is the customer's phone.)
+
+Standard: every visual choice must make the manager feel "this is already
+real, it is ours, and saying no costs us money." If a technique does not
+serve that, cut it.
+
+Audience: the manager of Mer-Nel's Cake House, a family bakery with decades
+of history and several branches. Watching on a laptop or phone, once, maybe
+twice. They are not technical. They care about orders, staff time, money,
+and the family name.
+
+---------------------------------------------------------------------
+2. CLIENT NOTES = HARD FAILURES
+- Must show the actual screen and the actual website, not mockups.
+- Must summarize the FIRST BUILD, then EVERY FEATURE ADDED after it.
+- Must show possible earnings WITH website vs WITHOUT, with trend lines,
+  graphs and charts.
+- The voice must sound like the smartest person in the room, in Taglish,
+  and must NEVER sound machine-written (see banned words, section 4).
+- Do not hide or crop the small disclosure label on the opening timelapse
+  of the website. Show it as it is on the site.
+
+Why pitch videos look templated (avoid all of these): stock "business"
+music under everything, every slide the same layout, numbers that fly in
+with no reason, a logo sting at the start, and a voice that lists
+features instead of telling the owner what changes for them.
+
+---------------------------------------------------------------------
+3. CANON (copy exactly)
+Brand name ............ Mer-Nel's Cake House   (apostrophe, capital N)
+Live site ............. mernels-monograph.vercel.app
+Studio ................ G. Studio
+Button label .......... Order
+Payment ............... GCash, Maya, card (via PayMongo) — TEST MODE now
+Founding year ......... 1971 [CONFIRM with me before rendering]
+Number of cakes shown . 21
+Branches in system .... 6 [CONFIRM]
+Average order value ... ₱900 [ASSUMPTION — label it on screen]
+
+---------------------------------------------------------------------
+4. BANNED LIST
+Visual: confetti, sparkles, particles, lens flares, shockwave rings,
+glowing or gold gradient text, drop shadows, photo cards on a blurred copy
+of themselves, black bars, Ken Burns as the only motion, crossfade as the
+default cut, fade to black between acts, zoom-punch on every beat, any
+"luxury" script or Trajan/Cinzel/Playfair titles, centred all-caps titles,
+stock icons of rockets / lightbulbs / handshakes, 3D bar charts, pie charts,
+tool or software names on screen (no "ChatGPT", "ElevenLabs", "Vercel",
+"Neon", "React", "AI" in on-screen text).
+
+Words the script and on-screen text must NEVER use (they sound
+machine-written): seamless, seamlessly, elevate, unlock, leverage,
+game-changer, revolutionize, cutting-edge, empower, journey, delve,
+robust, effortless, streamline, harness, "in today's digital age",
+"imagine a world", "take it to the next level", "one-stop shop",
+"look no further", "AI-powered", "smart solution".
+Also no em-dash chains, no rhetorical triplets in every line.
+
+---------------------------------------------------------------------
+5. DESIGN SYSTEM — "THE PICKUP PASS"
+The whole film is designed as the objects of a bakery order:
+  - a kraft cake box (backgrounds, act cards — real paper texture),
+  - the Pickup Pass ticket the site issues after payment (QR, reference
+    number, pickup time) — used as the frame for titles,
+  - a receipt-printer strip — every chart "prints" out of it.
+Never an empty background. Either a full-bleed screen recording inside a
+plain phone or laptop frame, or one of the three objects above.
+
+Palette (from the live site — use only these):
+  Cocoa (text, dark)  #1E1310
+  Icing (paper)       #FAF7F2
+  Cream               #FDEFD9
+  Kraft (box, lines)  #E4DBD0
+  Mer-Nel's red       #C4161C   (accent, under 5% of any frame)
+  Strawberry          #F76E73   (second chart series only)
+  Pandan (good/paid)  #1D6F42
+  Yema (waiting)      #9A5500
+
+---------------------------------------------------------------------
+6. TYPE SYSTEM (free Google fonts)
+  Headline: Fraunces, 600, 72–110 px, flush left, sentence case.
+  Body / captions: Inter Tight, 500, 34–40 px.
+  Metadata, numbers on tickets, chart labels, sources: IBM Plex Mono,
+  400, 22–26 px.
+Max 2 sizes + mono per frame. Flush-left grid, 120 px margin on 1920 wide.
+On-screen text: 4 words per second reading speed, max 9 words per card.
+Check that ₱ and Ñ render in all three fonts.
+
+---------------------------------------------------------------------
+7. MOTION GRAMMAR
+- Physics: small anticipation, spring with light overshoot (no bounce
+  loops). Paper objects move like paper: slide with a contact shadow,
+  never float.
+- Continuity: how a shot exits is how the next enters.
+- Rhythm: fast feature cuts (1.5–2.5 s) in Act 3, then a held still
+  moment before the money reveal in Act 5. Let one number sit alone.
+- Numbers count up only once, the first time they appear, ease-out,
+  under 1 s.
+- Screen recordings: real-speed, trimmed tight. Speed ramps allowed for
+  scrolls only. Add a soft cursor/tap ring on taps so the action is clear.
+
+---------------------------------------------------------------------
+8. TRANSITION LIBRARY (built from the concept)
+  box-flap ......... kraft flap swings shut over the frame, opens on next
+  ticket-tear ...... the Pickup Pass tears along its perforation
+  receipt-feed ..... paper strip feeds up and becomes the chart
+  QR-scan wipe ..... scan line passes, next shot revealed behind it
+  match-action ..... tap on phone in shot A = tap on dashboard in shot B
+No transition more than 3 times in a row. Hard cuts are fine and often best.
+
+---------------------------------------------------------------------
+9. SOUND
+- Signature bed: low room tone of a bakery (oven hum, faint tray clink),
+  never leaves. Music, if I give one, sits under it at -22 LUFS.
+- One designed sound per transition: box-flap = cardboard thump;
+  ticket-tear = paper rip; receipt-feed = thermal printer; QR-scan =
+  single soft beep.
+- 0.6 s of silence before the Act 5 number. Riser under the last 2 s of
+  Act 4.
+- Voice: light compression, de-ess, high-pass 80 Hz.
+- Final mix -14 LUFS integrated, -1.5 dBTP.
+
+---------------------------------------------------------------------
+10. TECHNICAL GATES
+- 1920×1080, 30 fps, H.264 MP4, yuv420p, AAC 48 kHz. Also export a
+  1080×1920 vertical cut if time allows (same edit, re-framed).
+- Title-safe 5% inset. No text over the timelapse disclosure label.
+- Lock picture to the voice-over: measure the real MP3 length and the
+  start time of each paragraph (transcribe it), then place the shots.
+  Show me that timing table before the full render.
+- Charts drawn in code (SVG/canvas), not images of charts. Every chart has
+  a source line in Plex Mono, bottom-left.
+
+---------------------------------------------------------------------
+11. THE FILM — ACTS, SHOTS AND VOICE-OVER
+(The voice-over below is also the ElevenLabs script. Target total
+≈ 2:00. Timestamps are guides; final timing follows the real MP3.)
+
+ACT 1 · HOOK · 0:00–0:08
+SCREEN: Close on a phone. Generic chat thread (no real names, no real
+faces): "Available pa po?" … "Magkano po?" … "Seen". Typing dots that
+never finish. Box-flap to the website's opening timelapse.
+VO:
+  Tuwing Disyembre, may pila sa Mer-Nel's na hindi nakikita.
+  Wala sa counter. Nasa Messenger. Nasa "Seen" na hindi pa nasasagot.
+
+ACT 2 · THE FIRST BUILD · 0:08–0:23
+SCREEN: Real scroll of the live site: opening timelapse (keep its small
+label), the Golden Story chapters with the years, the founders' photos,
+then the pinned gallery of 21 cakes sliding sideways. Lower-left Plex Mono
+tag: "UNANG BERSYON".
+VO:
+  Dito tayo nagsimula. Isang website na nagkukwento —
+  mula sa unang hurno noong 1971, hanggang sa dalawampu't isang cake
+  na kasama na ng mga pamilya sa bawat handaan.
+  Maganda. Pero ang magandang website na hindi tumatanggap ng order,
+  brochure lang.
+
+ACT 3 · WHAT WE ADDED · 0:23–1:00
+SCREEN: Fast real-screen feature cuts, each with one small Plex Mono label
+on a ticket stub (label text in brackets):
+  a) Tap "Order" on a cake → configurator: cake, size, branch, pickup
+     date and time. Price updates live. [PRESYO AGAD]
+  b) Checkout → payment choice GCash / Maya / card → paid.
+     [GCASH · MAYA · CARD]
+  c) Pickup Pass with QR and reference number. [PICKUP PASS]
+  d) Owner dashboard login → today's orders by branch and time, status
+     chips Confirmed / Preparing / Ready. [DASHBOARD NG MAY-ARI]
+  e) Claim: enter/scan the code → "Paid and confirmed". [I-SCAN, TAPOS]
+  f) A full pickup slot refusing a new order. [WALANG OVERBOOKING]
+  g) Before/after split: old palette vs warm palette, small text vs larger
+     text, every button now says "Order". [MAS MADALING BASAHIN]
+  h) Phone view: the Order button always in the header. [ISANG TAP]
+VO:
+  Kaya ginawa naming tindahan.
+  Pipili ka ng cake, ng branch, ng oras ng pickup —
+  at kita agad ang presyo. Wala nang "PM for price."
+  Bayad sa GCash, Maya o card.
+  Pagkabayad, may QR na Pickup Pass.
+  Sa likod, may sariling dashboard ang may-ari:
+  bawat order, bawat branch, bawat oras.
+  I-scan ang QR sa counter — tapos na.
+  Puno na ang oras? Hindi na tatanggap ang system.
+  Walang overbooking, kahit Disyembre.
+  At inayos namin ang itsura: mas mainit na kulay,
+  mas malaking letra para sa lolang nagbabasa nang walang salamin,
+  at iisang salita sa bawat button — Order.
+
+ACT 4 · THE MARKET · 1:00–1:20
+SCREEN: receipt-feed → Chart A, then Chart B (data below). Clean line /
+bar, two colours max, direct labels on the bars (no legend box).
+VO:
+  Hindi ito hula.
+  Noong 2025, animnapu't limang porsyento na ng retail payments
+  sa Pilipinas ay digital — mula limampu't pito noong isang taon,
+  ayon sa BSP.
+  Sa online na bilihan, apatnapu't isang porsyento ng halaga
+  ay dumadaan sa e-wallet gaya ng GCash.
+  Ang customer ninyo, nasa phone na.
+  Ang tanong lang: nandoon ba kayo?
+
+ACT 5 · THE MONEY · 1:20–1:48
+SCREEN: Ticket with the three assumptions printing line by line:
+  "6,000 bisita/buwan × 2% o-order × ₱900" → hold 0.6 s silence →
+  "₱108,000 / buwan" alone on the frame. Then Chart C (with vs without),
+  then Chart D (12-month cumulative line). Footnote always visible.
+VO:
+  Gawin nating simple.
+  Kung anim na libong tao lang ang bibisita kada buwan,
+  at dalawa sa bawat isandaan ang o-order,
+  sa siyamnaraang piso kada order —
+  (pause)
+  isandaan at walong libong piso iyon. Kada buwan.
+  Mahigit isang milyon at tatlong daang libo sa isang taon.
+  Kahit ang pinakamababang tantya, apatnapung libo kada buwan.
+  At ang wala? Zero sa online —
+  at tatlumpung oras ng staff kada buwan,
+  ubos sa pagsagot ng "Available pa po?"
+
+ACT 6 · CLOSE · 1:48–2:00
+SCREEN: Site on the phone, Order tapped, Pickup Pass appears; ticket-tear
+to end card on kraft: "mernels-monograph.vercel.app" (Plex Mono), "G. Studio"
+small. Line: "Live na. Bayad naka-test mode hanggang sabihin ninyo."
+VO:
+  Handa na ito. Live na, at naka-test mode ang bayad
+  hanggang sabihin ninyo.
+  Isang "oo" lang — at bukas, may bago nang branch ang Mer-Nel's.
+  Ang pinakamalapit sa bawat customer: ang phone nila.
+
+---------------------------------------------------------------------
+CHART DATA (use exactly; show the source line on each)
+
+Chart A — Share of PH retail payments that are digital (by volume)
+  2024: 57.4%   2025: 64.7%
+  Type: two-bar or short line, accent on 2025.
+  Source: "Bangko Sentral ng Pilipinas, Status of Digital Payments, 2025"
+
+Chart B — E-wallets' share of PH e-commerce transaction value, 2025
+  E-wallets (mostly GCash): 41%
+  Type: one horizontal 100% bar, 41% filled in red.
+  Source: "Worldpay Global Payments Report 2026"
+  Optional side note: PH digital economy ≈ US$36B GMV in 2025, +16%,
+  e-commerce over 60% of it. Source: "e-Conomy SEA 2025 (Google,
+  Temasek, Bain)"
+
+Chart C — Monthly online orders revenue: WITHOUT vs WITH website
+  WITHOUT website ....... ₱0 online (orders only by walk-in, phone, chat)
+  WITH — Mababa ........ 3,000 visits × 1.5% × ₱900 =  45 orders = ₱40,500
+  WITH — Base .......... 6,000 visits × 2.0% × ₱900 = 120 orders = ₱108,000
+  WITH — Mataas ........ 12,000 visits × 3.0% × ₱900 = 360 orders = ₱324,000
+  Type: horizontal bars, Base in red, others in kraft/cocoa outline.
+
+Chart D — 12-month cumulative (Base, flat once stable)
+  Month 1..12 = ₱108,000 × n  → ends at ₱1,296,000
+  Draw Mababa (ends ₱486,000) and Mataas (ends ₱3,888,000) as thin lines.
+  Payment fees (~2–3.5% per transaction [CONFIRM PayMongo rates]) are
+  shown in the footnote, not subtracted in the big number.
+
+Staff time (small stat tile in Act 5):
+  Base 120 orders × 15 min each in chat = 30 hours per month saved.
+
+FOOTNOTE (on every money frame, Plex Mono 20 px):
+  "Tantya lamang, batay sa assumptions sa itaas. Hindi lahat ng online
+  order ay bagong benta. Papalitan ng totoong datos ng Mer-Nel's."
+
+---------------------------------------------------------------------
+12. SHOT LIST — what I will record for you (all on the live site)
+  S1  Phone, opening timelapse, 6 s, untouched (label visible)
+  S2  Phone, slow scroll through Golden Story, 20 s
+  S3  Laptop, gallery pinned scroll of the 21 cakes, 10 s
+  S4  Phone, tap Order → configurator → choose cake/branch/time, 12 s
+  S5  Phone, checkout → test payment → Pickup Pass with QR, 12 s
+  S6  Laptop, dashboard login → today's orders, 10 s
+  S7  Laptop, claim code → "Paid and confirmed", 6 s
+  S8  Phone, choosing a full time slot → refused, 5 s
+  S9  Before/after stills (I will give you two images), 2 images
+  S10 Phone, header with Order button while scrolling, 4 s
+If a clip is missing, leave a labelled placeholder card and continue;
+list the missing clips at the end. Never invent footage to fill it.
+
+---------------------------------------------------------------------
+13. HOW YOU WORK
+1. Read everything. Ask me only about items marked [CONFIRM].
+2. Build Acts 1–2 first. Render. WATCH the render (extract frames every
+   0.5 s and look at them). Score with the rubric. If any score is under
+   8, rebuild before showing me.
+3. Show me Acts 1–2 + the timing table. Wait for my OK.
+4. Build the rest, render, watch, score, fix.
+5. Deliver: final MP4, the rubric scores with one line each, and the list
+   of anything you could not do. Never say "done" without a watched file.
+
+---------------------------------------------------------------------
+14. RUBRIC (1–10, all must be 8+)
+  Idea ....... every shot serves "the nearest branch is their phone"
+  Type ....... flush-left, two sizes + mono, readable at phone size
+  Life ....... real screens, real taps, nothing floats for no reason
+  Play ....... one small smile per act (e.g. the "Seen" that never
+               replies; the lola line)
+  Craft ...... cuts on action, chart labels clean, no jitter
+  Sound ...... bed constant, transition sounds land, -14 LUFS
+  Restraint .. nothing from the banned list, red under 5%
+
+=====================================================================
+SECOND PROMPT — "WATCH & REBUILD" (use for revisions)
+=====================================================================
+Here are my notes on the last render: [paste notes].
+1. Re-watch the current MP4 (frames every 0.5 s) at each timestamp I mention.
+2. For each note, say in one line what is wrong and what you will change.
+3. Change only that. Keep everything else frame-identical.
+4. Render, watch again, re-score the rubric, and show me only the
+   changed timestamps plus the new MP4.
+
+=====================================================================
+ELEVENLABS SETTINGS (for the voice-over file)
+=====================================================================
+- Model: Eleven Multilingual v2 (or v3 if available). Filipino/English mix.
+- Voice: warm, calm, mid-30s, conversational; not a radio announcer.
+- Stability 45 · Similarity 75 · Style 15 · Speaker boost on.
+- Speed: about 160 words per minute (319 words). Total target 1:55–2:05.
+- Paste only the VO lines from section 11, one paragraph per act,
+  with a blank line between acts. Replace "(pause)" with a 0.6 s break
+  tag: <break time="0.6s" />
+- Pronunciation: write "Mer-Nel's" as "Mer-Nels"; "GCash" as "Gee-Cash";
+  "BSP" as "B-S-P"; "PM" as "P-M". Numbers are already in words.
+- Export MP3 44.1 kHz, then upload to ChatGPT as voiceover.mp3.
