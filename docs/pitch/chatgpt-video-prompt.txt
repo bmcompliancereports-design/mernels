@@ -17,7 +17,7 @@ If you cannot render MP4 in this chat, say so in one line and give me the
 full project folder (zip) plus the exact command to render it.
 
 What I will upload:
-  1. Screen recordings of the live site (list in section 12, "SHOT LIST").
+  1. mernels-screen-recordings.zip — screen recordings of the site (section 12).
   2. voiceover.mp3 made in ElevenLabs from the script in section 11.
   3. Optional: one music bed (royalty-free). If I give none, use no music,
      only the sound design in section 9.
@@ -59,7 +59,7 @@ Live site ............. mernels-monograph.vercel.app
 Studio ................ G. Studio
 Button label .......... Order
 Payment ............... GCash, Maya, card (via PayMongo) — TEST MODE now
-Founding year ......... 1971 [CONFIRM with me before rendering]
+Story begins ......... 1971 (founders); Cake House opened 1996 (site: EST. 1996)
 Number of cakes shown . 21
 Branches in system .... 6 [CONFIRM]
 Average order value ... ₱900 [ASSUMPTION — label it on screen]
@@ -178,7 +178,7 @@ then the pinned gallery of 21 cakes sliding sideways. Lower-left Plex Mono
 tag: "UNANG BERSYON".
 VO:
   Dito tayo nagsimula. Isang website na nagkukwento —
-  mula sa unang hurno noong 1971, hanggang sa dalawampu't isang cake
+  mula sa isang kusina noong 1971, hanggang sa dalawampu't isang cake
   na kasama na ng mga pamilya sa bawat handaan.
   Maganda. Pero ang magandang website na hindi tumatanggap ng order,
   brochure lang.
@@ -291,19 +291,19 @@ FOOTNOTE (on every money frame, Plex Mono 20 px):
   order ay bagong benta. Papalitan ng totoong datos ng Mer-Nel's."
 
 ---------------------------------------------------------------------
-12. SHOT LIST — what I will record for you (all on the live site)
-  S1  Phone, opening timelapse, 6 s, untouched (label visible)
-  S2  Phone, slow scroll through Golden Story, 20 s
-  S3  Laptop, gallery pinned scroll of the 21 cakes, 10 s
-  S4  Phone, tap Order → configurator → choose cake/branch/time, 12 s
-  S5  Phone, checkout → test payment → Pickup Pass with QR, 12 s
-  S6  Laptop, dashboard login → today's orders, 10 s
-  S7  Laptop, claim code → "Paid and confirmed", 6 s
-  S8  Phone, choosing a full time slot → refused, 5 s
-  S9  Before/after stills (I will give you two images), 2 images
-  S10 Phone, header with Order button while scrolling, 4 s
-If a clip is missing, leave a labelled placeholder card and continue;
-list the missing clips at the end. Never invent footage to fill it.
+12. SHOT LIST — already recorded (mernels-screen-recordings.zip)
+All clips are laptop view 1440x900, 30 fps, no audio. A red ring marks each tap.
+Show them inside a plain laptop frame on the 1920x1080 canvas.
+  S1-timelapse.mp4      opening timelapse 1996 -> Present, disclosure visible  (Act 2)
+  S2-story.mp4          Golden Story 1971 -> 2026, already 2x speed            (Act 2)
+  S3-gallery.mp4        21-cake gallery, already 2x speed                       (Act 2)
+  S4-S5-order-pay.mp4   Order -> form -> pay (GCash/Maya/card) -> Pickup Pass   (Act 3 a-c)
+  S6-S7-dashboard.mp4   owner login -> orders -> prepare -> ready -> handed over (Act 3 d-e)
+  S8-full-slot.mp4      "That pickup time is full" (zoom on the red line)       (Act 3 f)
+  S9-before-after-*.jpg old vs new look                                         (Act 3 g)
+  S10-header-order.mp4  Order button stays in the header while scrolling        (Act 3 h)
+Trim and speed-ramp freely; never invent footage. If something you need is
+missing, leave a labelled placeholder card and tell me.
 
 ---------------------------------------------------------------------
 13. HOW YOU WORK
