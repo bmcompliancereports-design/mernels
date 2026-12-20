@@ -167,7 +167,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         const sc = SCENES[idx];
         let text: string;
         if (sc.counter.from !== undefined) {
-          const k = ease(Math.max(0, Math.min(1, (local - 0.04) / 0.4)));
+          const k = ease(Math.max(0, Math.min(1, (local - 0.06) / 0.55)));
           const v = Math.round(sc.counter.from + (sc.counter.to - sc.counter.from) * k);
           text = `${v}${k >= 1 ? sc.counter.suffix ?? '' : ''}`;
         } else {
@@ -204,7 +204,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         scrollTrigger: {
           trigger: stage,
           start: 'top top',
-          end: () => `+=${Math.round(window.innerHeight * SCENES.length * 1.25)}`,
+          end: () => `+=${Math.round(window.innerHeight * SCENES.length * 1.05)}`,
           pin: true,
           scrub: 0.9,
           anticipatePin: 1,
@@ -266,8 +266,8 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
             .fromTo(words, wordsFrom, { ...wordsIn, stagger: 0.04, ease: 'power3.out' }, 0.15)
             .fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, stagger: 0.06, ease: 'power2.out' }, 0.35);
         } else {
-          tl.fromTo(words, wordsFrom, { ...wordsIn, duration: 0.2, stagger: 0.018, ease: 'power3.out' }, at + 0.04);
-          tl.fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, duration: 0.16, stagger: 0.04, ease: 'power2.out' }, at + 0.08);
+          tl.fromTo(words, wordsFrom, { ...wordsIn, duration: 0.26, stagger: 0.022, ease: 'power3.out' }, at + 0.06);
+          tl.fromTo(body, { autoAlpha: 0, y: dy }, { autoAlpha: 1, y: 0, duration: 0.22, stagger: 0.05, ease: 'power2.out' }, at + 0.12);
         }
 
         if (scene.plate === 'photo' && plate) {
@@ -297,7 +297,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
         if (i < SCENES.length - 1) {
           // Short exit that ends right as the next chapter arrives, so the
           // stage is never left empty between chapters.
-          const out = at + 0.9;
+          const out = at + 0.88;
           tl.to(words, { ...wordsOut, duration: 0.1, stagger: 0.006, ease: 'power2.in' }, out);
           tl.to(body, { autoAlpha: 0, y: dyOut, duration: 0.1 }, out);
           if (plate) {
