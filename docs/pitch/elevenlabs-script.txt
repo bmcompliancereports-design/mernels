@@ -1,0 +1,11 @@
+Tuwing Disyembre, may pila sa Mer-Nels na hindi nakikita. Wala sa counter. Nasa Messenger. Nasa "Seen" na hindi pa nasasagot.
+
+Dito tayo nagsimula. Isang website na nagkukwento — mula sa isang kusina noong nineteen seventy-one, hanggang sa dalawampu't isang cake na kasama na ng mga pamilya sa bawat handaan. Maganda. Pero ang magandang website na hindi tumatanggap ng order, brochure lang.
+
+Kaya ginawa naming tindahan. Pipili ka ng cake, ng branch, ng oras ng pickup — at kita agad ang presyo. Wala nang "P-M for price." Bayad sa Gee-Cash, Maya o card. Pagkabayad, may QR na Pickup Pass. Sa likod, may sariling dashboard ang may-ari: bawat order, bawat branch, bawat oras. I-scan ang QR sa counter — tapos na. Puno na ang oras? Hindi na tatanggap ang system. Walang overbooking, kahit Disyembre. At inayos namin ang itsura: mas mainit na kulay, mas malaking letra para sa lolang nagbabasa nang walang salamin, at iisang salita sa bawat button — Order.
+
+Hindi ito hula. Noong twenty twenty-five, animnapu't limang porsyento na ng retail payments sa Pilipinas ay digital — mula limampu't pito noong isang taon, ayon sa B-S-P. Sa online na bilihan, apatnapu't isang porsyento ng halaga ay dumadaan sa e-wallet gaya ng Gee-Cash. Ang customer ninyo, nasa phone na. Ang tanong lang: nandoon ba kayo?
+
+Gawin nating simple. Kung anim na libong tao lang ang bibisita kada buwan, at dalawa sa bawat isandaan ang o-order, sa siyamnaraang piso kada order — <break time="0.6s" /> isandaan at walong libong piso iyon. Kada buwan. Mahigit isang milyon at tatlong daang libo sa isang taon. Kahit ang pinakamababang tantya, apatnapung libo kada buwan. At ang wala? Zero sa online — at tatlumpung oras ng staff kada buwan, ubos sa pagsagot ng "Available pa po?"
+
+Handa na ito. Live na, at naka-test mode ang bayad hanggang sabihin ninyo. Isang "oo" lang — at bukas, may bago nang branch ang Mer-Nels. Ang pinakamalapit sa bawat customer: ang phone nila.
