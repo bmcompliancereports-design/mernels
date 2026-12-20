@@ -40,13 +40,13 @@ export function GoogleDriveSyncBar({
   return (
     <div
       data-testid="drive-sync-bar"
-      className={`border border-black/12 bg-[#F9F9F7] ${
+      className={`border border-black/12 bg-[#FAF7F2] ${
         compact ? 'px-4 py-3' : 'px-5 py-4 sm:px-6'
       }`}
     >
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="min-w-0 flex-1">
-          <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+          <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
             <FolderSync className="h-3.5 w-3.5 text-[#C4161C]" aria-hidden="true" />
             <span>
               Google Drive Archive · “{folderName ?? TARGET_DRIVE_FOLDER_NAME}”
@@ -54,20 +54,20 @@ export function GoogleDriveSyncBar({
           </div>
 
           {hasSynced ? (
-            <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#111111]">
+            <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#1E1310]">
               <span className="inline-flex items-center gap-1 font-medium text-[#C4161C]">
                 <Check className="h-3.5 w-3.5" aria-hidden="true" />
                 Synced from Drive
               </span>
-              <span className="text-[#575754]">
+              <span className="text-[#5C4D48]">
                 {matchedPhotoCount} cake photos &amp; {matchedDescriptionCount} descriptions loaded
                 {user?.email ? ` (${user.email})` : ''}.
               </span>
             </p>
           ) : (
-            <p className="mt-1 text-xs leading-relaxed text-[#575754]">
+            <p className="mt-1 text-xs leading-relaxed text-[#5C4D48]">
               All 21 studio cake photographs &amp; descriptions from{' '}
-              <span className="font-medium text-[#111111]">“{TARGET_DRIVE_FOLDER_NAME}”</span> are
+              <span className="font-medium text-[#1E1310]">“{TARGET_DRIVE_FOLDER_NAME}”</span> are
               loaded. Sign in with Google to pull live updates directly from your Drive folder.
             </p>
           )}
@@ -122,7 +122,7 @@ export function GoogleDriveSyncBar({
                 type="button"
                 onClick={onResync}
                 disabled={isSyncing}
-                className="inline-flex min-h-[38px] items-center gap-2 rounded-[2px] border border-black/15 bg-white px-3.5 py-2 text-xs font-medium text-[#111111] transition-colors hover:border-[#C4161C] hover:text-[#C4161C] disabled:opacity-60"
+                className="inline-flex min-h-[38px] items-center gap-2 rounded-[2px] border border-black/15 bg-white px-3.5 py-2 text-xs font-medium text-[#1E1310] transition-colors hover:border-[#C4161C] hover:text-[#C4161C] disabled:opacity-60"
               >
                 <RefreshCw
                   className={`h-3.5 w-3.5 ${isSyncing ? 'animate-spin' : ''}`}
@@ -133,7 +133,7 @@ export function GoogleDriveSyncBar({
               <button
                 type="button"
                 onClick={onSignOut}
-                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-[2px] border border-black/12 bg-white px-3 py-2 text-xs text-[#575754] transition-colors hover:border-black/30 hover:text-[#111111]"
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-[2px] border border-black/12 bg-white px-3 py-2 text-xs text-[#5C4D48] transition-colors hover:border-black/30 hover:text-[#1E1310]"
               >
                 <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Sign out</span>

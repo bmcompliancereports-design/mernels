@@ -14,9 +14,9 @@ const NEXT: Partial<Record<LiveStatus, { to: LiveStatus; label: string }>> = {
 };
 const FILTERS: (LiveStatus | "all")[] = ["all", "confirmed", "preparing", "ready", "claimed", "cancelled"];
 const CHIP: Partial<Record<LiveStatus, string>> = {
-  confirmed: "bg-[#fde9c8] text-choc",
-  preparing: "bg-[#dfe9ff] text-choc",
-  ready: "bg-[#d9f2dd] text-choc",
+  confirmed: "bg-yema/10 text-yema",
+  preparing: "bg-cream-deep text-choc",
+  ready: "bg-pandan text-white",
   claimed: "bg-choc text-cream",
   cancelled: "bg-[#eee] text-choc/60 line-through",
 };
@@ -272,7 +272,7 @@ function ClaimBox({ onClaimed }: { onClaimed: () => void }) {
         {canScan && <button type="button" className="btn btn-ghost !min-h-[44px]" onClick={() => setScanning((s) => !s)}>{scanning ? "Stop camera" : "Scan QR"}</button>}
       </form>
       {scanning && <video ref={videoRef} muted playsInline className="mt-3 aspect-video w-full max-w-sm bg-black object-cover" />}
-      {msg && <p role="status" className={`mt-3 font-bold ${msg.ok ? "text-[#1b6b2a]" : "text-heritage"}`} data-testid="claim-msg">{msg.text}</p>}
+      {msg && <p role="status" className={`mt-3 font-bold ${msg.ok ? "text-pandan" : "text-heritage"}`} data-testid="claim-msg">{msg.text}</p>}
     </section>
   );
 }

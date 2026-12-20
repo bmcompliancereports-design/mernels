@@ -119,26 +119,26 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
   );
 
   return (
-    <section ref={rootRef} id="collection" aria-label="The 21 cakes of Mer-Nel’s" className="relative bg-[#F9F9F7]">
+    <section ref={rootRef} id="collection" aria-label="The 21 cakes of Mer-Nel’s" className="relative bg-[#FAF7F2]">
       <div ref={stageRef} className="relative h-[100svh] overflow-hidden">
-        <div className="pointer-events-none absolute inset-x-0 top-[56px] z-20 flex items-center justify-between border-b border-black/12 px-5 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[#4A4A47] sm:px-8 lg:px-12">
+        <div className="pointer-events-none absolute inset-x-0 top-[56px] z-20 flex items-center justify-between border-b border-black/12 px-5 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[#5C4D48] sm:px-8 lg:px-12">
           <span>Chapter 03 · The Collection</span>
           <span>
-            <span ref={countRef} className="tabular-nums text-[#111111]">01</span> / {String(featured.length).padStart(2, '0')} signatures
+            <span ref={countRef} className="tabular-nums text-[#1E1310]">01</span> / {String(featured.length).padStart(2, '0')} signatures
           </span>
         </div>
 
         <div ref={trackRef} className="flex h-full w-max items-stretch gap-4 pt-[100px] pb-8 pl-5 sm:gap-6 sm:pl-8 lg:gap-8 lg:pt-[112px] lg:pb-12 lg:pl-12">
           {/* intro panel */}
           <div className="flex w-[82vw] max-w-[560px] shrink-0 flex-col justify-end pr-4 pb-4 sm:w-[60vw] lg:w-[34vw]">
-            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#B3141A]">Since 1980 · Los Baños</p>
-            <h2 className="mt-4 font-display text-[clamp(2.6rem,9vw,6.2rem)] leading-[0.92] font-normal tracking-[-0.045em] text-[#111111]">
+            <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#C4161C]">Since 1980 · Los Baños</p>
+            <h2 className="mt-4 font-display text-[clamp(2.6rem,9vw,6.2rem)] leading-[0.92] font-normal tracking-[-0.045em] text-[#1E1310]">
               Every celebration has a <em className="text-[#C4161C]">cake</em>.
             </h2>
-            <p className="mt-5 max-w-[28rem] text-[15px] leading-[1.6] text-[#4A4A47]">
+            <p className="mt-5 max-w-[28rem] text-[15px] leading-[1.6] text-[#5C4D48]">
               Twenty-one cakes, from the heart that started it all to the nine-flavour Yema series. Keep scrolling — they come to you.
             </p>
-            <span className="mt-6 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[#111111]">
+            <span className="mt-6 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[#1E1310]">
               Scroll <ArrowRight size={14} aria-hidden="true" />
             </span>
           </div>
@@ -147,9 +147,9 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
             <article
               key={cake.id}
               data-cake-card
-              className="group relative flex w-[74vw] max-w-[440px] shrink-0 flex-col border border-black/10 bg-white sm:w-[46vw] lg:w-[28vw]"
+              className="group relative flex w-[74vw] max-w-[440px] shrink-0 flex-col border border-kraft bg-white sm:w-[46vw] lg:w-[28vw]"
             >
-              <div className="flex items-center justify-between border-b border-black/10 px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#4A4A47]">
+              <div className="flex items-center justify-between border-b border-black/10 px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
                 <span>Plate {String(i + 1).padStart(2, '0')}</span>
                 <span className="truncate pl-3">{cake.category}</span>
               </div>
@@ -169,28 +169,28 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
                     decoding="async"
                   />
                 ) : (
-                  <span className="font-display text-2xl text-[#111111]">{cake.name}</span>
+                  <span className="font-display text-2xl text-[#1E1310]">{cake.name}</span>
                 )}
               </button>
               <div className="flex flex-col gap-2 border-t border-black/10 px-4 py-4">
-                <h3 data-cake-meta className="font-display text-[22px] leading-tight tracking-[-0.02em] text-[#111111] [overflow-wrap:anywhere]">
+                <h3 data-cake-meta className="font-display text-[22px] leading-tight tracking-[-0.02em] text-[#1E1310] [overflow-wrap:anywhere]">
                   {cake.name}
                 </h3>
-                <p data-cake-meta className="line-clamp-2 text-[13px] leading-[1.5] text-[#4A4A47]">
+                <p data-cake-meta className="line-clamp-2 text-[15px] leading-[1.5] text-[#5C4D48]">
                   {cake.editorialNote}
                 </p>
                 <div className="mt-1 flex gap-2">
                   <button
                     type="button"
                     onClick={() => onInspectCake(cake)}
-                    className="min-h-[44px] flex-1 rounded-[2px] border border-black/18 px-3 text-[12px] font-medium text-[#111111] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
+                    className="min-h-[48px] flex-1 rounded-[2px] border border-black/18 px-3 text-[15px] font-medium text-[#1E1310] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
                   >
                     Inspect
                   </button>
                   <button
                     type="button"
                     onClick={() => onSelectForDemoOrder(cake, cake.availableSizes[0])}
-                    className="min-h-[44px] flex-1 rounded-[2px] bg-[#C4161C] px-3 text-[12px] font-medium text-white transition-colors hover:bg-[#A51117]"
+                    className="min-h-[48px] flex-1 rounded-[2px] bg-[#C4161C] px-3 text-[15px] font-bold text-white transition-colors hover:bg-[#8E0E13]"
                   >
                     Order
                   </button>
@@ -208,7 +208,7 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
             <button
               type="button"
               onClick={onOpenPriceList}
-              className="mt-8 inline-flex min-h-[48px] w-fit items-center gap-2 rounded-[2px] bg-white px-5 text-[13px] font-medium text-[#A51117] transition-transform hover:-translate-y-0.5"
+              className="mt-8 inline-flex min-h-[48px] w-fit items-center gap-2 rounded-[2px] bg-white px-5 text-[13px] font-medium text-[#8E0E13] transition-transform hover:-translate-y-0.5"
             >
               Open the price list <ArrowRight size={15} aria-hidden="true" />
             </button>

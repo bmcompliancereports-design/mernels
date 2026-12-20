@@ -20,7 +20,7 @@ export const ICING_SWATCHES: readonly IcingColorSwatch[] = [
     hex: '#FFFDF8',
     highlightHex: '#FFFFFF',
     depthShadow: 'rgba(18, 8, 4, 0.78)',
-    swatchBorder: 'rgba(17, 17, 17, 0.22)',
+    swatchBorder: 'rgba(30,19,16, 0.22)',
   },
   {
     id: 'blush-pink',

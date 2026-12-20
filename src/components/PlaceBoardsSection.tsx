@@ -435,7 +435,7 @@ export function PlaceBoardsSection() {
       id="los-banos"
       ref={sectionRef}
       aria-label="Place Boards: Beneath Mount Makiling — Los Baños Exhibition Wall"
-      className="relative overflow-x-clip bg-[#F9F9F7] text-[#111111]"
+      className="relative overflow-x-clip bg-[#FAF7F2] text-[#1E1310]"
     >
       {/* =================================================================== */}
       {/* DESKTOP PINNED HORIZONTAL MUSEUM EXHIBITION WALL (>= 1024px)        */}
@@ -444,12 +444,12 @@ export function PlaceBoardsSection() {
       <div
         ref={desktopStageRef}
         data-testid="place-desktop-wall"
-        className="relative hidden h-[100svh] min-h-[640px] w-full flex-col justify-between overflow-hidden bg-[#F9F9F7] lg:flex motion-reduce:hidden!"
+        className="relative hidden h-[100svh] min-h-[640px] w-full flex-col justify-between overflow-hidden bg-[#FAF7F2] lg:flex motion-reduce:hidden!"
       >
         {/* Top Architectural Exhibition Margin Header (below 56px site nav) */}
         <div className="relative z-20 shrink-0 px-10 pt-[4.5rem] xl:px-14">
           <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-6 border-b border-black/[0.08] pb-3.5">
-            <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.12em] uppercase text-[#575754]">
+            <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.12em] uppercase text-[#5C4D48]">
               <span className="text-[#C4161C]">Chapter 02</span>
               <span aria-hidden="true">·</span>
               <span>Los Baños Architectural Exhibition</span>
@@ -458,12 +458,12 @@ export function PlaceBoardsSection() {
             {/* Zero-re-render DOM-ref plate index readout */}
             <div
               aria-live="polite"
-              className="flex items-center gap-3 font-mono text-[11px] tracking-[0.08em] text-[#575754]"
+              className="flex items-center gap-3 font-mono text-[11px] tracking-[0.08em] text-[#5C4D48]"
             >
               <span
                 ref={plateTitleRef}
                 data-testid="place-plate-title"
-                className="uppercase text-[#111111]"
+                className="uppercase text-[#1E1310]"
               >
                 Plate I · Mount Makiling
               </span>
@@ -504,7 +504,7 @@ export function PlaceBoardsSection() {
                 </p>
               </div>
               <h2
-                className="mt-4 font-display text-[clamp(2.5rem,4.1vw,4.15rem)] font-normal leading-[1.02] tracking-[-0.03em] text-[#111111]"
+                className="mt-4 font-display text-[clamp(2.5rem,4.1vw,4.15rem)] font-normal leading-[1.02] tracking-[-0.03em] text-[#1E1310]"
                 style={{ textWrap: 'balance' }}
               >
                 <span
@@ -515,7 +515,7 @@ export function PlaceBoardsSection() {
                 </span>
                 <span
                   data-place-anchor-line
-                  className="block font-light italic text-[#111111]/85 will-change-[transform,clip-path,opacity]"
+                  className="block font-normal italic text-[#1E1310]/85 will-change-[transform,clip-path,opacity]"
                 >
                   Makiling
                 </span>
@@ -523,7 +523,7 @@ export function PlaceBoardsSection() {
               <div className="mt-6 max-w-md overflow-hidden">
                 <p
                   data-place-anchor-line
-                  className="text-[15px] leading-[1.68] text-[#575754] will-change-[transform,clip-path,opacity]"
+                  className="text-[15px] leading-[1.68] text-[#5C4D48] will-change-[transform,clip-path,opacity]"
                 >
                   Anchored between the forested slopes of Mount Makiling and Laguna de Bay—the exact
                   landscape surrounding Mer-Nel’s Cake House since 1996.
@@ -534,7 +534,7 @@ export function PlaceBoardsSection() {
                 <div className="overflow-hidden">
                   <p
                     data-place-anchor-line
-                    className="font-mono text-[11px] tracking-[0.1em] uppercase tabular-nums text-[#111111] will-change-[transform,clip-path,opacity]"
+                    className="font-mono text-[11px] tracking-[0.1em] uppercase tabular-nums text-[#1E1310] will-change-[transform,clip-path,opacity]"
                   >
                     14°10′N 121°14′E · Elev. 1,090m
                   </p>
@@ -542,7 +542,7 @@ export function PlaceBoardsSection() {
                 <div className="mt-5 overflow-hidden">
                   <div
                     data-place-anchor-line
-                    className="inline-flex items-center gap-4 font-mono text-[11px] tracking-[0.12em] uppercase text-[#575754] will-change-[transform,clip-path,opacity]"
+                    className="inline-flex items-center gap-4 font-mono text-[11px] tracking-[0.12em] uppercase text-[#5C4D48] will-change-[transform,clip-path,opacity]"
                   >
                     <span>Traverse exhibition wall</span>
                     <span aria-hidden="true" className="h-px w-12 bg-black/25" />
@@ -561,7 +561,7 @@ export function PlaceBoardsSection() {
               data-testid="place-panel-1"
               className="-mt-8 w-[54vw] max-w-[820px] shrink-0"
             >
-              <div className="place-board-mask relative aspect-[16/10] max-h-[54svh] w-full overflow-hidden bg-[#F9F9F7]">
+              <div className="place-board-mask relative aspect-[16/10] max-h-[54svh] w-full overflow-hidden bg-[#FAF7F2]">
                 <img
                   ref={plate1ImgRef}
                   src={PROJECT_ASSETS.placeBoards.mtMakiling}
@@ -573,8 +573,8 @@ export function PlaceBoardsSection() {
                   className="relative -left-[8%] h-full w-[116%] max-w-none object-cover object-center will-change-transform"
                 />
               </div>
-              <figcaption className="mt-3.5 flex items-baseline justify-between gap-4 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#575754]">
-                <span className="tracking-[0.08em] uppercase text-[#111111]">
+              <figcaption className="mt-3.5 flex items-baseline justify-between gap-4 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#5C4D48]">
+                <span className="tracking-[0.08em] uppercase text-[#1E1310]">
                   Plate I · Mount Makiling
                 </span>
                 <span className="tabular-nums">1,090m Summit · Morning Horizon Study</span>
@@ -589,7 +589,7 @@ export function PlaceBoardsSection() {
               data-testid="place-panel-2"
               className="mt-14 w-[48vw] max-w-[740px] shrink-0"
             >
-              <div className="place-board-mask relative aspect-[4/3] max-h-[52svh] w-full overflow-hidden bg-[#F9F9F7]">
+              <div className="place-board-mask relative aspect-[4/3] max-h-[52svh] w-full overflow-hidden bg-[#FAF7F2]">
                 <img
                   ref={plate2ImgRef}
                   src={PROJECT_ASSETS.placeBoards.aerialLosBanos}
@@ -601,8 +601,8 @@ export function PlaceBoardsSection() {
                   className="relative -left-[8%] h-full w-[116%] max-w-none object-cover object-center will-change-transform"
                 />
               </div>
-              <figcaption className="mt-3.5 flex items-baseline justify-between gap-4 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#575754]">
-                <span className="tracking-[0.08em] uppercase text-[#111111]">
+              <figcaption className="mt-3.5 flex items-baseline justify-between gap-4 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#5C4D48]">
+                <span className="tracking-[0.08em] uppercase text-[#1E1310]">
                   Plate II · Los Baños &amp; Laguna de Bay
                 </span>
                 <span className="tabular-nums">14°10′N · 121°14′E</span>
@@ -620,10 +620,10 @@ export function PlaceBoardsSection() {
               {/* Controls strictly outside print margin */}
               <div className="mb-3 flex items-end justify-between gap-4">
                 <div>
-                  <p className="font-mono text-[11px] tracking-[0.1em] uppercase text-[#111111]">
+                  <p className="font-mono text-[11px] tracking-[0.1em] uppercase text-[#1E1310]">
                     Plate III · Topographic Elevation Print
                   </p>
-                  <p className="mt-0.5 font-mono text-[11px] tabular-nums text-[#575754]">
+                  <p className="mt-0.5 font-mono text-[11px] tabular-nums text-[#5C4D48]">
                     Mt. Makiling · 1,090m · Scale 1:55,000
                   </p>
                 </div>
@@ -631,7 +631,7 @@ export function PlaceBoardsSection() {
                 <button
                   type="button"
                   onClick={openMapModal}
-                  className="inline-flex min-h-[40px] items-center gap-2 rounded-[2px] border border-black/20 bg-white px-4 py-2 font-mono text-[11px] tracking-[0.08em] uppercase text-[#111111] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
+                  className="inline-flex min-h-[40px] items-center gap-2 rounded-[2px] border border-black/20 bg-white px-4 py-2 font-mono text-[11px] tracking-[0.08em] uppercase text-[#1E1310] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
                 >
                   <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Inspect Map</span>
@@ -639,7 +639,7 @@ export function PlaceBoardsSection() {
               </div>
 
               {/* Archival Swiss Topographic Elevation Print (locked exact 4:3 — zero letterboxing) */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F9F9F7] ring-1 ring-black/[0.08]">
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#FAF7F2] ring-1 ring-black/[0.08]">
                 <img
                   src={PROJECT_ASSETS.placeBoards.elevationMap}
                   alt="Swiss architectural topographic elevation print of Mount Makiling (1,090m) and Los Baños, Laguna (14°10′N 121°14′E) in monochrome black contour lines on archival off-white paper with a crimson pinpoint at Los Baños"
@@ -662,8 +662,8 @@ export function PlaceBoardsSection() {
                 />
               </div>
 
-              <div className="mt-3 flex items-baseline justify-between gap-4 border-t border-black/[0.08] pt-2.5 font-mono text-[11px] text-[#575754]">
-                <span className="tabular-nums text-[#111111]">
+              <div className="mt-3 flex items-baseline justify-between gap-4 border-t border-black/[0.08] pt-2.5 font-mono text-[11px] text-[#5C4D48]">
+                <span className="tabular-nums text-[#1E1310]">
                   Los Baños Marker · 14°10′N 121°14′E
                 </span>
                 <span>Archival Monochrome Print</span>
@@ -681,14 +681,14 @@ export function PlaceBoardsSection() {
           <div className="w-full px-4 xl:px-8">
             <MakilingRidgeline
               pathRef={desktopRidgelinePrimaryRef}
-              strokeColor="#111111"
+              strokeColor="#1E1310"
               strokeWidth={1.15}
               opacity={0.42}
               showSecondaryContours={true}
               className="h-14 w-full"
             />
           </div>
-          <div className="mx-auto mt-1 flex max-w-[1440px] items-center justify-between gap-4 border-t border-black/[0.08] px-10 pt-2.5 font-mono text-[10px] tracking-[0.1em] uppercase text-[#575754] xl:px-14">
+          <div className="mx-auto mt-1 flex max-w-[1440px] items-center justify-between gap-4 border-t border-black/[0.08] px-10 pt-2.5 font-mono text-[10px] tracking-[0.1em] uppercase text-[#5C4D48] xl:px-14">
             <span>Mount Makiling → Los Baños → Cake Collection</span>
             <span className="tabular-nums">14°10′N · 121°14′E · Elev. 1,090m</span>
           </div>
@@ -701,7 +701,7 @@ export function PlaceBoardsSection() {
       {/* =================================================================== */}
       <div
         data-testid="place-mobile-fallback"
-        className="block bg-[#F9F9F7] px-5 py-16 sm:px-8 lg:hidden lg:px-12 lg:py-24 motion-reduce:block!"
+        className="block bg-[#FAF7F2] px-5 py-16 sm:px-8 lg:hidden lg:px-12 lg:py-24 motion-reduce:block!"
       >
         <div className="mx-auto max-w-[1344px]">
           {/* Editorial Lead-In */}
@@ -719,12 +719,12 @@ export function PlaceBoardsSection() {
                 </p>
               </div>
               <h2
-                className="mt-3 font-display text-[clamp(2.25rem,8vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.025em] text-[#111111]"
+                className="mt-3 font-display text-[clamp(2.25rem,8vw,3.75rem)] font-normal leading-[1.04] tracking-[-0.025em] text-[#1E1310]"
                 style={{ textWrap: 'balance' }}
               >
                 <span className="block overflow-hidden pb-1">
                   <span data-place-mobile-heading-line className="block will-change-transform">
-                    Beneath Mount <span className="font-light italic text-[#111111]/85">Makiling</span>
+                    Beneath Mount <span className="font-normal italic text-[#1E1310]/85">Makiling</span>
                   </span>
                 </span>
               </h2>
@@ -733,13 +733,13 @@ export function PlaceBoardsSection() {
               <div className="overflow-hidden">
                 <p
                   data-place-mobile-heading-line
-                  className="max-w-md text-[15px] leading-[1.68] text-[#575754] will-change-transform"
+                  className="max-w-md text-[15px] leading-[1.68] text-[#5C4D48] will-change-transform"
                 >
                   Anchored between the forested slopes of Mount Makiling and Laguna de Bay—the exact
                   landscape surrounding Mer-Nel’s Cake House since 1996.
                 </p>
               </div>
-              <p className="mt-3 font-mono text-[11px] tracking-[0.1em] uppercase tabular-nums text-[#111111]">
+              <p className="mt-3 font-mono text-[11px] tracking-[0.1em] uppercase tabular-nums text-[#1E1310]">
                 14°10′N 121°14′E · Elev. 1,090m
               </p>
             </div>
@@ -751,7 +751,7 @@ export function PlaceBoardsSection() {
             <figure data-place-mobile-plate className="w-full">
               <div
                 data-place-mobile-aperture
-                className="place-board-mask relative aspect-[16/10] w-full overflow-hidden bg-[#ECECE8] will-change-[clip-path,opacity]"
+                className="place-board-mask relative aspect-[16/10] w-full overflow-hidden bg-[#F2EBE0] will-change-[clip-path,opacity]"
               >
                 <img
                   data-place-mobile-img
@@ -766,9 +766,9 @@ export function PlaceBoardsSection() {
               </div>
               <figcaption
                 data-place-mobile-copy
-                className="mt-3.5 flex flex-wrap items-baseline justify-between gap-3 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#575754]"
+                className="mt-3.5 flex flex-wrap items-baseline justify-between gap-3 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#5C4D48]"
               >
-                <span className="tracking-[0.08em] uppercase text-[#111111]">
+                <span className="tracking-[0.08em] uppercase text-[#1E1310]">
                   Plate I · Mount Makiling
                 </span>
                 <span className="tabular-nums">1,090m Summit · Morning Horizon Study</span>
@@ -782,7 +782,7 @@ export function PlaceBoardsSection() {
             >
               <div
                 data-place-mobile-aperture
-                className="place-board-mask relative aspect-[4/3] w-full overflow-hidden bg-[#ECECE8] will-change-[clip-path,opacity]"
+                className="place-board-mask relative aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0] will-change-[clip-path,opacity]"
               >
                 <img
                   data-place-mobile-img
@@ -797,9 +797,9 @@ export function PlaceBoardsSection() {
               </div>
               <figcaption
                 data-place-mobile-copy
-                className="mt-3.5 flex flex-wrap items-baseline justify-between gap-3 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#575754]"
+                className="mt-3.5 flex flex-wrap items-baseline justify-between gap-3 border-t border-black/[0.08] pt-3 font-mono text-[11px] text-[#5C4D48]"
               >
-                <span className="tracking-[0.08em] uppercase text-[#111111]">
+                <span className="tracking-[0.08em] uppercase text-[#1E1310]">
                   Plate II · Los Baños &amp; Laguna de Bay
                 </span>
                 <span className="tabular-nums">14°10′N · 121°14′E</span>
@@ -813,10 +813,10 @@ export function PlaceBoardsSection() {
                 className="mb-4 flex flex-wrap items-end justify-between gap-4"
               >
                 <div>
-                  <p className="font-mono text-[11px] tracking-[0.1em] uppercase text-[#111111]">
+                  <p className="font-mono text-[11px] tracking-[0.1em] uppercase text-[#1E1310]">
                     Plate III · Topographic Elevation Print
                   </p>
-                  <p className="mt-0.5 font-mono text-[11px] tabular-nums text-[#575754]">
+                  <p className="mt-0.5 font-mono text-[11px] tabular-nums text-[#5C4D48]">
                     Mt. Makiling · 1,090m · Scale 1:55,000
                   </p>
                 </div>
@@ -824,7 +824,7 @@ export function PlaceBoardsSection() {
                 <button
                   type="button"
                   onClick={openMapModal}
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[2px] border border-black/20 bg-white px-4 py-2 font-mono text-[11px] tracking-[0.08em] uppercase text-[#111111] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-[2px] border border-black/20 bg-white px-4 py-2 font-mono text-[11px] tracking-[0.08em] uppercase text-[#1E1310] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
                 >
                   <Maximize2 className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Inspect Map</span>
@@ -833,7 +833,7 @@ export function PlaceBoardsSection() {
 
               <div
                 data-place-mobile-aperture
-                className="relative aspect-[4/3] w-full overflow-hidden bg-[#F9F9F7] ring-1 ring-black/[0.08] will-change-[clip-path,opacity]"
+                className="relative aspect-[4/3] w-full overflow-hidden bg-[#FAF7F2] ring-1 ring-black/[0.08] will-change-[clip-path,opacity]"
               >
                 <img
                   data-place-mobile-img
@@ -854,9 +854,9 @@ export function PlaceBoardsSection() {
 
               <div
                 data-place-mobile-copy
-                className="mt-3 flex flex-wrap items-baseline justify-between gap-3 border-t border-black/[0.08] pt-2.5 font-mono text-[11px] text-[#575754]"
+                className="mt-3 flex flex-wrap items-baseline justify-between gap-3 border-t border-black/[0.08] pt-2.5 font-mono text-[11px] text-[#5C4D48]"
               >
-                <span className="tabular-nums text-[#111111]">
+                <span className="tabular-nums text-[#1E1310]">
                   Los Baños Marker · 14°10′N 121°14′E
                 </span>
                 <span>Archival Monochrome Print</span>
@@ -867,13 +867,13 @@ export function PlaceBoardsSection() {
           {/* Full Makiling Ridgeline Bridge into Chapter 03 */}
           <div data-place-mobile-ridgeline className="mt-14 pt-6">
             <MakilingRidgeline
-              strokeColor="#111111"
+              strokeColor="#1E1310"
               strokeWidth={1.15}
               opacity={0.38}
               showSecondaryContours={true}
               className="h-14 w-full"
             />
-            <div className="mt-2 flex flex-wrap items-center justify-between gap-3 border-t border-black/[0.08] pt-2.5 font-mono text-[10px] tracking-[0.1em] uppercase text-[#575754]">
+            <div className="mt-2 flex flex-wrap items-center justify-between gap-3 border-t border-black/[0.08] pt-2.5 font-mono text-[10px] tracking-[0.1em] uppercase text-[#5C4D48]">
               <span>Mount Makiling → Los Baños → Cake Collection</span>
               <span className="tabular-nums">14°10′N · 121°14′E · Elev. 1,090m</span>
             </div>
@@ -890,7 +890,7 @@ export function PlaceBoardsSection() {
           role="dialog"
           aria-modal="true"
           aria-label="Mount Makiling Topographic Elevation Print high-resolution viewer"
-          className="fixed inset-0 z-[60] flex flex-col bg-[#111111] text-white will-change-[opacity]"
+          className="fixed inset-0 z-[60] flex flex-col bg-[#1E1310] text-white will-change-[opacity]"
         >
           <div
             ref={modalPanelRef}
@@ -938,7 +938,7 @@ export function PlaceBoardsSection() {
                   type="button"
                   onClick={() => setMapModalOpen(false)}
                   aria-label="Close map viewer"
-                  className="ml-2 inline-flex min-h-[40px] items-center gap-1.5 rounded-[2px] bg-[#C4161C] px-3.5 text-xs font-medium text-white transition-colors hover:bg-[#A51117]"
+                  className="ml-2 inline-flex min-h-[40px] items-center gap-1.5 rounded-[2px] bg-[#C4161C] px-3.5 text-xs font-medium text-white transition-colors hover:bg-[#8E0E13]"
                 >
                   <X className="h-4 w-4" />
                   <span>Close</span>
@@ -957,7 +957,7 @@ export function PlaceBoardsSection() {
                     transformOrigin: 'top center',
                     transition: 'transform 200ms cubic-bezier(0.16, 1, 0.3, 1)',
                   }}
-                  className="max-h-[82vh] w-auto max-w-full bg-[#F9F9F7]"
+                  className="max-h-[82vh] w-auto max-w-full bg-[#FAF7F2]"
                 />
               </div>
             </div>

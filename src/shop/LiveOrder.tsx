@@ -40,7 +40,7 @@ function Shell({ children }: { children: React.ReactNode }) {
   return (
     <main className="shop-root px-5 pb-24 pt-10 md:px-[4vw]">
       <div className="mx-auto max-w-3xl">
-        <button type="button" onClick={() => goHome()} className="mono mb-10 inline-block text-[#575754] hover:text-[#C4161C]">
+        <button type="button" onClick={() => goHome()} className="mono mb-10 inline-block text-[#5C4D48] hover:text-[#C4161C]">
           ← Mer-Nel’s Cake House
         </button>
         {children}
@@ -66,7 +66,7 @@ export function OrderStatusPage({ ref, q }: { ref: string; q: URLSearchParams })
 
   useEffect(() => {
     if (order?.claimCode) {
-      QRCode.toDataURL(`MERNELS:${order.ref}:${order.claimCode}`, { margin: 1, width: 480, color: { dark: "#111111", light: "#ffffff" } }).then(setQr);
+      QRCode.toDataURL(`MERNELS:${order.ref}:${order.claimCode}`, { margin: 1, width: 480, color: { dark: "#1E1310", light: "#ffffff" } }).then(setQr);
     }
   }, [order?.claimCode, order?.ref]);
 
@@ -78,7 +78,7 @@ export function OrderStatusPage({ ref, q }: { ref: string; q: URLSearchParams })
   return (
     <Shell>
       <TestBanner show={order.testMode} />
-      <p className="eyebrow text-heritage">{paid ? "Paid and confirmed" : STATUS_LABEL[order.status]}</p>
+      <p className={`eyebrow ${paid ? "text-pandan" : "text-yema"}`}>{paid ? "Paid and confirmed" : STATUS_LABEL[order.status]}</p>
       <h1 className="mt-2 text-[clamp(2.4rem,4vw,4rem)] font-medium" data-testid="order-ref">Order {order.ref}</h1>
 
       {order.status === "pending_payment" && (

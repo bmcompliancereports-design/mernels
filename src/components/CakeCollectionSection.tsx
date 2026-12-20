@@ -256,7 +256,7 @@ function CakePlateCard({
     >
       <div>
         {/* Plate Header Index */}
-        <div className="mb-4 flex items-center justify-between text-[11px] font-mono text-[#575754]">
+        <div className="mb-4 flex items-center justify-between text-[11px] font-mono text-[#5C4D48]">
           <span className="tabular-nums">Plate {cake.index} / 21</span>
           <span>{cake.category}</span>
         </div>
@@ -296,7 +296,7 @@ function CakePlateCard({
                   className="pointer-events-none absolute -inset-x-[7%] bottom-2 z-0 will-change-transform"
                 >
                   <MakilingRidgeline
-                    strokeColor="#111111"
+                    strokeColor="#1E1310"
                     strokeWidth={1}
                     opacity={0.14}
                     showSecondaryContours={false}
@@ -350,7 +350,7 @@ function CakePlateCard({
 
         {/* Read-First Primary Typography (Scroll-velocity variable Fraunces axis 320..760) */}
         <div className="mt-6">
-          <h3 className="cake-title-variable text-[clamp(1.375rem,2vw,1.95rem)] tracking-[-0.02em] text-[#111111]">
+          <h3 className="cake-title-variable text-[clamp(1.375rem,2vw,1.95rem)] tracking-[-0.02em] text-[#1E1310]">
             <button
               type="button"
               onClick={() => onInspect(cake)}
@@ -360,7 +360,7 @@ function CakePlateCard({
             </button>
           </h3>
 
-          <p className="mt-2.5 max-w-prose text-[14px] leading-[1.65] text-[#575754]">
+          <p className="mt-2.5 max-w-prose text-[14px] leading-[1.65] text-[#5C4D48]">
             {cake.editorialNote}
           </p>
 
@@ -372,7 +372,7 @@ function CakePlateCard({
                   key={size}
                   type="button"
                   onClick={() => onSelectForDemoOrder(cake, size)}
-                  className="min-h-[32px] rounded-[2px] border border-black/12 bg-white px-2.5 py-1 font-mono text-[11px] tabular-nums text-[#111111] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
+                  className="min-h-[32px] rounded-[2px] border border-black/12 bg-white px-2.5 py-1 font-mono text-[11px] tabular-nums text-[#1E1310] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
                 >
                   {size}
                 </button>
@@ -387,12 +387,12 @@ function CakePlateCard({
         data-cake-meta
         className="mt-5 flex items-center justify-between gap-4 border-t border-black/10 pt-3.5 text-xs will-change-transform"
       >
-        <div className="flex items-center gap-3 font-mono tabular-nums text-[#111111]">
+        <div className="flex items-center gap-3 font-mono tabular-nums text-[#1E1310]">
           <span>{cake.sizeLabel}</span>
           <span aria-hidden="true" className="text-black/30">
             /
           </span>
-          <span className={formattedPrice ? 'font-medium text-[#C4161C]' : 'text-[#575754]'}>
+          <span className={formattedPrice ? 'font-medium text-[#C4161C]' : 'text-[#5C4D48]'}>
             {formattedPrice ?? 'Inquire / Seasonal'}
           </span>
         </div>
@@ -400,7 +400,7 @@ function CakePlateCard({
         <button
           type="button"
           onClick={() => onInspect(cake)}
-          className="min-h-[36px] font-medium text-[#111111] underline decoration-black/25 underline-offset-4 transition-colors hover:text-[#C4161C] hover:decoration-[#C4161C]"
+          className="min-h-[36px] font-medium text-[#1E1310] underline decoration-black/25 underline-offset-4 transition-colors hover:text-[#C4161C] hover:decoration-[#C4161C]"
         >
           Inspect Plate
         </button>
@@ -726,7 +726,7 @@ export function CakeCollectionSection({
       id="collection"
       ref={sectionRef}
       aria-label="Cake Collection: The 21 Cakes of Mer-Nel’s"
-      className="relative bg-white py-20 text-[#111111] lg:py-32"
+      className="relative bg-white py-20 text-[#1E1310] lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         {/* Dramatic Split-Line Chapter Header */}
@@ -735,7 +735,7 @@ export function CakeCollectionSection({
             <p className="font-mono text-[11px] tracking-[0.14em] uppercase text-[#C4161C]">
               Chapter 03 · Complete Culinary Monograph · 21 Cakes
             </p>
-            <h2 className="mt-3 font-display text-[clamp(2.25rem,4.6vw,4.35rem)] font-normal leading-[1.03] tracking-[-0.03em] text-[#111111]">
+            <h2 className="mt-3 font-display text-[clamp(2.25rem,4.6vw,4.35rem)] font-normal leading-[1.03] tracking-[-0.03em] text-[#1E1310]">
               <span className="block overflow-hidden pb-1">
                 <span data-collection-split-line className="block will-change-transform">
                   Every Celebration Has a Name
@@ -750,7 +750,7 @@ export function CakeCollectionSection({
           </div>
 
           <div className="flex flex-col items-start gap-5 lg:col-span-4 lg:items-end">
-            <p className="max-w-md text-[15px] leading-[1.68] text-[#575754] lg:text-right">
+            <p className="max-w-md text-[15px] leading-[1.68] text-[#5C4D48] lg:text-right">
               All twenty-one Mer-Nel’s cakes—from the flagship 8” Heart Choco Delight and
               Classic Floral rounds to the nine-flavor Yema-Filled series.
             </p>
@@ -760,7 +760,7 @@ export function CakeCollectionSection({
               type="button"
               data-cursor="magnetic"
               onClick={onOpenPriceList}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-[2px] bg-[#C4161C] px-6 py-3 text-xs font-medium tracking-[0.04em] uppercase text-white whitespace-nowrap transition-colors hover:bg-[#A51117] will-change-transform"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-[2px] bg-[#C4161C] px-6 py-3 text-xs font-medium tracking-[0.04em] uppercase text-white whitespace-nowrap transition-colors hover:bg-[#8E0E13] will-change-transform"
             >
               <span>View Full 21-Cake Price List</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -808,13 +808,13 @@ export function CakeCollectionSection({
                   className={`min-h-[40px] rounded-[2px] border px-3.5 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-colors ${
                     isSelected
                       ? 'border-[#C4161C] bg-[#C4161C] text-white'
-                      : 'border-black/14 bg-white text-[#111111] hover:border-[#C4161C] hover:text-[#C4161C]'
+                      : 'border-black/14 bg-white text-[#1E1310] hover:border-[#C4161C] hover:text-[#C4161C]'
                   }`}
                 >
                   <span>{category}</span>
                   <span
                     className={`ml-2 font-mono text-[10px] tabular-nums ${
-                      isSelected ? 'text-white/80' : 'text-[#575754]'
+                      isSelected ? 'text-white/80' : 'text-[#5C4D48]'
                     }`}
                   >
                     {String(count).padStart(2, '0')}
@@ -824,7 +824,7 @@ export function CakeCollectionSection({
             })}
           </div>
 
-          <p className="font-mono text-xs tabular-nums text-[#575754]" aria-live="polite">
+          <p className="font-mono text-xs tabular-nums text-[#5C4D48]" aria-live="polite">
             Showing {filteredCakes.length} of {cakes.length} cakes
           </p>
         </div>
@@ -858,7 +858,7 @@ export function CakeCollectionSection({
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#C4161C]">
               Complete Counter Reference
             </p>
-            <h3 className="mt-2 font-display text-2xl font-normal tracking-[-0.02em] text-[#111111] sm:text-3xl">
+            <h3 className="mt-2 font-display text-2xl font-normal tracking-[-0.02em] text-[#1E1310] sm:text-3xl">
               Compare all 21 formats &amp; sizes in one index.
             </h3>
           </div>
@@ -866,7 +866,7 @@ export function CakeCollectionSection({
             type="button"
             data-cursor="magnetic"
             onClick={onOpenPriceList}
-            className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-[2px] border border-[#111111] bg-[#111111] px-6 py-3 text-xs font-medium tracking-[0.04em] uppercase text-white whitespace-nowrap transition-colors hover:border-[#C4161C] hover:bg-[#C4161C] will-change-transform"
+            className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-[2px] border border-[#1E1310] bg-[#1E1310] px-6 py-3 text-xs font-medium tracking-[0.04em] uppercase text-white whitespace-nowrap transition-colors hover:border-[#C4161C] hover:bg-[#C4161C] will-change-transform"
           >
             <span>View Full 21-Cake Price List</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />

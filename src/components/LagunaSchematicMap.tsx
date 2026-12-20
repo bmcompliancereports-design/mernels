@@ -104,12 +104,12 @@ export function LagunaSchematicMap({
   return (
     <div
       data-testid="laguna-schematic-map"
-      className="relative w-full overflow-hidden bg-[#F9F9F7]"
+      className="relative w-full overflow-hidden bg-[#FAF7F2]"
     >
       {/* Top Cartographic Scale Strip */}
-      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-black/10 bg-white px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-black/10 bg-white px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
         <span>Laguna – Batangas Schematic · 06 Verified Hubs</span>
-        <span className="tabular-nums text-[#111111]">
+        <span className="tabular-nums text-[#1E1310]">
           Origin: {originCoord.label}
         </span>
       </div>
@@ -123,7 +123,7 @@ export function LagunaSchematicMap({
           className="h-full w-full"
         >
           {/* Subtle Archival Grid Hairlines */}
-          <g stroke="#111111" strokeOpacity="0.06" strokeWidth="1">
+          <g stroke="#1E1310" strokeOpacity="0.06" strokeWidth="1">
             <line x1="0" y1="84" x2="600" y2="84" />
             <line x1="0" y1="168" x2="600" y2="168" />
             <line x1="0" y1="252" x2="600" y2="252" />
@@ -138,14 +138,14 @@ export function LagunaSchematicMap({
           <path
             d="M 196 0 C 216 42, 232 76, 266 106 C 304 139, 364 150, 412 152 C 454 154, 496 144, 544 154 C 572 160, 588 168, 600 174 L 600 0 Z"
             fill="#EAECE7"
-            stroke="#111111"
+            stroke="#1E1310"
             strokeOpacity="0.18"
             strokeWidth="1.2"
           />
           <path
             d="M 224 0 C 242 36, 258 64, 286 88 C 324 120, 380 132, 434 133 C 474 134, 514 125, 560 134 C 580 138, 592 142, 600 146"
             fill="none"
-            stroke="#111111"
+            stroke="#1E1310"
             strokeOpacity="0.08"
             strokeWidth="1"
             strokeDasharray="3 4"
@@ -154,7 +154,7 @@ export function LagunaSchematicMap({
             x="430"
             y="68"
             textAnchor="middle"
-            className="fill-[#575754] font-display italic"
+            className="fill-[#5C4D48] font-display italic"
             fontSize="14"
             letterSpacing="0.04em"
           >
@@ -164,7 +164,7 @@ export function LagunaSchematicMap({
             x="430"
             y="84"
             textAnchor="middle"
-            className="fill-[#575754]/75 font-mono uppercase"
+            className="fill-[#5C4D48]/75 font-mono uppercase"
             fontSize="8.5"
             letterSpacing="0.16em"
           >
@@ -179,7 +179,7 @@ export function LagunaSchematicMap({
               rx="46"
               ry="32"
               fill="none"
-              stroke="#111111"
+              stroke="#1E1310"
               strokeOpacity="0.1"
               strokeWidth="1"
             />
@@ -189,7 +189,7 @@ export function LagunaSchematicMap({
               rx="31"
               ry="21"
               fill="none"
-              stroke="#111111"
+              stroke="#1E1310"
               strokeOpacity="0.15"
               strokeWidth="1"
             />
@@ -199,16 +199,16 @@ export function LagunaSchematicMap({
               rx="16"
               ry="11"
               fill="none"
-              stroke="#111111"
+              stroke="#1E1310"
               strokeOpacity="0.22"
               strokeWidth="1"
             />
-            <polygon points="0,-6 5.5,4 -5.5,4" fill="#111111" fillOpacity="0.65" />
+            <polygon points="0,-6 5.5,4 -5.5,4" fill="#1E1310" fillOpacity="0.65" />
             <text
               x="0"
               y="19"
               textAnchor="middle"
-              className="fill-[#575754] font-mono uppercase"
+              className="fill-[#5C4D48] font-mono uppercase"
               fontSize="8"
               letterSpacing="0.11em"
             >
@@ -217,7 +217,7 @@ export function LagunaSchematicMap({
           </g>
 
           {/* Regional Highway Corridors (SLEX / Maharlika & National Hwy) */}
-          <g fill="none" stroke="#111111" strokeOpacity="0.16" strokeWidth="1.25">
+          <g fill="none" stroke="#1E1310" strokeOpacity="0.16" strokeWidth="1.25">
             <path
               d={`M ${ptStaRosa.x} ${ptStaRosa.y} Q 222 122 ${ptCalamba.x} ${ptCalamba.y} Q 252 192 ${ptSantoTomas.x} ${ptSantoTomas.y} Q 262 292 ${ptLipa.x} ${ptLipa.y}`}
               strokeDasharray="4 4"
@@ -241,8 +241,8 @@ export function LagunaSchematicMap({
 
           {/* Origin Coordinate Crosshair */}
           <g transform={`translate(${originPt.x}, ${originPt.y})`}>
-            <circle cx="0" cy="0" r="6" fill="none" stroke="#111111" strokeWidth="1.1" />
-            <circle cx="0" cy="0" r="2.2" fill="#111111" />
+            <circle cx="0" cy="0" r="6" fill="none" stroke="#1E1310" strokeWidth="1.1" />
+            <circle cx="0" cy="0" r="2.2" fill="#1E1310" />
           </g>
 
           {/* Pulsing Concentric Crimson Beacon Ring on Active Branch */}
@@ -276,7 +276,7 @@ export function LagunaSchematicMap({
                   cy={pt.y}
                   r={isSelected ? 7 : 5}
                   fill={isSelected ? '#C4161C' : '#FFFFFF'}
-                  stroke={isSelected ? '#FFFFFF' : '#111111'}
+                  stroke={isSelected ? '#FFFFFF' : '#1E1310'}
                   strokeWidth={isSelected ? 2 : 1.5}
                 />
                 {branch.isNearest && !isSelected && (
@@ -295,11 +295,11 @@ export function LagunaSchematicMap({
                   y={pt.y + branch.mapLabelOffset.dy}
                   textAnchor={anchor}
                   className={`font-mono ${
-                    isSelected ? 'fill-[#C4161C] font-semibold' : 'fill-[#111111]'
+                    isSelected ? 'fill-[#C4161C] font-semibold' : 'fill-[#1E1310]'
                   }`}
                   style={{
                     paintOrder: 'stroke',
-                    stroke: '#F9F9F7',
+                    stroke: '#FAF7F2',
                     strokeWidth: '3.5px',
                     strokeLinejoin: 'round',
                   }}
@@ -313,7 +313,7 @@ export function LagunaSchematicMap({
           })}
 
           {/* Corner Cartographic Coordinate Labels */}
-          <g className="fill-[#575754]/75 font-mono" fontSize="8" letterSpacing="0.1em">
+          <g className="fill-[#5C4D48]/75 font-mono" fontSize="8" letterSpacing="0.1em">
             <text x="14" y="20">
               14°20′N · LAGUNA
             </text>

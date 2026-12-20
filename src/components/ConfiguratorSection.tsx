@@ -414,7 +414,7 @@ export function ConfiguratorSection({
       ref={scopeRef}
       id="configurator"
       aria-label="Chapter 06: Order and Nearest Branch Pickup Locator"
-      className="relative overflow-x-clip bg-[#F9F9F7] py-20 text-[#111111] lg:py-32"
+      className="relative overflow-x-clip bg-[#FAF7F2] py-20 text-[#1E1310] lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         {/* Chapter 07 Header */}
@@ -431,7 +431,7 @@ export function ConfiguratorSection({
           <div className="mt-3 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
               <h2
-                className="font-display text-[clamp(2.15rem,3.9vw,3.55rem)] font-normal leading-[1.08] tracking-[-0.025em] text-[#111111]"
+                className="font-display text-[clamp(2.15rem,3.9vw,3.55rem)] font-normal leading-[1.08] tracking-[-0.025em] text-[#1E1310]"
                 style={{ textWrap: 'balance' }}
               >
                 <span className="block overflow-hidden pb-2 -mb-2">
@@ -442,7 +442,7 @@ export function ConfiguratorSection({
               </h2>
             </div>
             <div className="lg:col-span-5">
-              <p className="max-w-md text-[14px] leading-[1.68] text-[#575754]">
+              <p className="max-w-md text-[14px] leading-[1.68] text-[#5C4D48]">
                 Find the closest Mer-Nel’s counter across Laguna and Batangas, review your piped
                 dedication and Red Box Club privileges, and generate a demonstration pickup pass.
               </p>
@@ -459,13 +459,13 @@ export function ConfiguratorSection({
         {/* PART A: SMART NEAREST-BRANCH FINDER & LAGUNA–BATANGAS SCHEMATIC MAP */}
         <div id="branches" className="scroll-mt-20">
           {/* Finder Toolbar */}
-          <div className="flex flex-col gap-4 border border-black/10 bg-white p-5 sm:p-6">
+          <div className="flex flex-col gap-4 border border-kraft bg-white p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#C4161C]">
                   Smart Nearest-Branch Locator
                 </p>
-                <p className="mt-1 text-sm text-[#575754]">
+                <p className="mt-1 text-sm text-[#5C4D48]">
                   Detect your location or tap your area to rank all 6 verified Laguna &amp; Batangas
                   pickup hubs by distance.
                 </p>
@@ -477,7 +477,7 @@ export function ConfiguratorSection({
                 data-testid="detect-nearest-branch-btn"
                 onClick={handleDetectNearest}
                 disabled={isLocating}
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] bg-[#111111] px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.13em] text-white transition-colors hover:bg-[#C4161C] disabled:opacity-60 whitespace-nowrap shrink-0"
+                className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] bg-[#1E1310] px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.13em] text-white transition-colors hover:bg-[#C4161C] disabled:opacity-60 whitespace-nowrap shrink-0"
               >
                 <Compass className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{isLocating ? 'Locating...' : 'Detect My Nearest Branch'}</span>
@@ -486,7 +486,7 @@ export function ConfiguratorSection({
 
             {/* One-Click Area Presets */}
             <div className="flex flex-wrap items-center gap-2 border-t border-black/8 pt-4">
-              <span className="mr-1 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+              <span className="mr-1 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
                 Quick Area:
               </span>
               {AREA_PRESETS.map((preset) => {
@@ -501,7 +501,7 @@ export function ConfiguratorSection({
                     className={`min-h-[38px] rounded-[2px] border px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
                       isSelected
                         ? 'border-[#C4161C] bg-[#C4161C] text-white'
-                        : 'border-black/14 bg-[#F9F9F7] text-[#111111] hover:border-[#C4161C] hover:text-[#C4161C]'
+                        : 'border-black/14 bg-[#FAF7F2] text-[#1E1310] hover:border-[#C4161C] hover:text-[#C4161C]'
                     }`}
                   >
                     {preset.label}
@@ -514,7 +514,7 @@ export function ConfiguratorSection({
               <p
                 role="status"
                 data-testid="geo-status-note"
-                className="border-t border-black/8 pt-3 text-xs text-[#575754]"
+                className="border-t border-black/8 pt-3 text-xs text-[#5C4D48]"
               >
                 {geoStatus}
               </p>
@@ -528,7 +528,7 @@ export function ConfiguratorSection({
               <BoxAperture
                 tickTone="red"
                 tickSize={14}
-                innerClassName="border border-black/10 bg-white"
+                innerClassName="border border-kraft bg-white"
               >
                 <LagunaSchematicMap
                   branches={rankedBranches}
@@ -559,28 +559,28 @@ export function ConfiguratorSection({
                           <span aria-hidden="true" className="text-black/30">
                             ·
                           </span>
-                          <span className="text-[#111111]">
+                          <span className="text-[#1E1310]">
                             Red Box Club Express Lane Available
                           </span>
                         </>
                       )}
                     </div>
-                    <span className="font-mono text-xs font-medium tabular-nums text-[#111111]">
+                    <span className="font-mono text-xs font-medium tabular-nums text-[#1E1310]">
                       {selectedBranch.distanceKm.toFixed(1)} km from {originCoord.label}
                     </span>
                   </div>
 
                   <h3
                     data-testid="active-branch-name"
-                    className="mt-2 font-display text-2xl font-normal text-[#111111]"
+                    className="mt-2 font-display text-2xl font-normal text-[#1E1310]"
                   >
                     {selectedBranch.name}
                   </h3>
-                  <p className="mt-1 text-sm leading-relaxed text-[#575754]">
+                  <p className="mt-1 text-sm leading-relaxed text-[#5C4D48]">
                     {selectedBranch.address}
                   </p>
 
-                  <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1.5 border-t border-black/8 pt-3.5 font-mono text-[11px] tabular-nums text-[#575754]">
+                  <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-1.5 border-t border-black/8 pt-3.5 font-mono text-[11px] tabular-nums text-[#5C4D48]">
                     <span>Hours: {selectedBranch.hours}</span>
                     {selectedBranch.phone && (
                       <>
@@ -600,10 +600,10 @@ export function ConfiguratorSection({
             {/* Right 5 Cols: Ranked 6-Branch Directory */}
             <div className="lg:col-span-5">
               <div className="flex items-baseline justify-between border-b border-black/12 pb-3">
-                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754]">
+                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48]">
                   Ranked Pickup Branches (Nearest First)
                 </p>
-                <span className="font-mono text-[11px] tabular-nums text-[#111111]">
+                <span className="font-mono text-[11px] tabular-nums text-[#1E1310]">
                   06 Locations
                 </span>
               </div>
@@ -626,15 +626,15 @@ export function ConfiguratorSection({
                       className={`block w-full px-4 py-4 text-left transition-colors ${
                         isSelected
                           ? 'bg-[#C4161C]/[0.05] ring-1 ring-inset ring-[#C4161C]'
-                          : 'bg-white hover:bg-[#F9F9F7]'
+                          : 'bg-white hover:bg-[#FAF7F2]'
                       }`}
                     >
                       <div className="flex items-baseline justify-between gap-3">
                         <div className="flex min-w-0 items-baseline gap-2">
-                          <span className="font-mono text-[10px] tabular-nums text-[#575754]">
+                          <span className="font-mono text-[10px] tabular-nums text-[#5C4D48]">
                             0{idx + 1}
                           </span>
-                          <span className="truncate font-display text-[17px] font-normal text-[#111111]">
+                          <span className="truncate font-display text-[17px] font-normal text-[#1E1310]">
                             {branch.shortName}
                           </span>
                         </div>
@@ -648,17 +648,17 @@ export function ConfiguratorSection({
                               NEAREST
                             </span>
                           )}
-                          <span className="text-[#111111]">
+                          <span className="text-[#1E1310]">
                             {branch.distanceKm.toFixed(1)} km
                           </span>
                         </div>
                       </div>
 
-                      <p className="mt-1 line-clamp-1 pl-6 text-xs text-[#575754]">
+                      <p className="mt-1 line-clamp-1 pl-6 text-xs text-[#5C4D48]">
                         {branch.address}
                       </p>
 
-                      <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 pl-6 font-mono text-[10px] text-[#575754]">
+                      <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 pl-6 font-mono text-[10px] text-[#5C4D48]">
                         <span className="tabular-nums">{branch.hours}</span>
                         {branch.hasExpressLane && (
                           <>
@@ -682,11 +682,11 @@ export function ConfiguratorSection({
               <p className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#C4161C]">
                 Unified Demonstration Order
               </p>
-              <h3 className="mt-2 font-display text-[clamp(1.75rem,3vw,2.6rem)] font-normal leading-[1.1] tracking-[-0.02em] text-[#111111]">
+              <h3 className="mt-2 font-display text-[clamp(1.75rem,3vw,2.6rem)] font-normal leading-[1.1] tracking-[-0.02em] text-[#1E1310]">
                 Your Red Box Pickup Pass
               </h3>
             </div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]">
+            <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]">
               {selectedBranch.shortName} · {selectedBranch.distanceKm.toFixed(1)} km
             </p>
           </div>
@@ -710,7 +710,7 @@ export function ConfiguratorSection({
 
               <div className="mt-6 border-t border-black/10 pt-5">
                 <div className="flex items-baseline justify-between gap-4">
-                  <h4 className="font-display text-2xl font-normal text-[#111111]">
+                  <h4 className="font-display text-2xl font-normal text-[#1E1310]">
                     {activeCake.name}
                   </h4>
                   {verifiedPrice && (
@@ -719,10 +719,10 @@ export function ConfiguratorSection({
                     </span>
                   )}
                 </div>
-                <p className="mt-2 text-sm leading-relaxed text-[#575754]">
+                <p className="mt-2 text-sm leading-relaxed text-[#5C4D48]">
                   {activeCake.editorialNote}
                 </p>
-                <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-[#575754] tabular-nums">
+                <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-[#5C4D48] tabular-nums">
                   <span>Format: {selectedVariant}</span>
                   <span aria-hidden="true">·</span>
                   <span>KEEP REFRIGERATED</span>
@@ -736,7 +736,7 @@ export function ConfiguratorSection({
                 <div
                   ref={ticketRef}
                   data-testid="demo-order-slip"
-                  className="relative overflow-hidden border border-[#C4161C]/40 bg-white shadow-[0_24px_60px_-28px_rgba(17,17,17,0.22)] will-change-[clip-path,transform]"
+                  className="relative overflow-hidden border border-[#C4161C]/40 bg-white shadow-[0_24px_60px_-28px_rgba(30,19,16,0.22)] will-change-[clip-path,transform]"
                 >
                   {/* Signature Crimson Red-Box Top Archival Band */}
                   <div className="relative bg-[#C4161C] px-6 py-5 text-white sm:px-8">
@@ -804,42 +804,42 @@ export function ConfiguratorSection({
 
                     <dl className="divide-y divide-black/10 text-sm">
                       <div className="flex flex-wrap justify-between gap-4 py-3">
-                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#575754]">
+                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#5C4D48]">
                           Pickup Branch
                         </dt>
-                        <dd className="max-w-md text-right text-[#111111]">
+                        <dd className="max-w-md text-right text-[#1E1310]">
                           <span className="block font-medium">{selectedBranch.name}</span>
-                          <span className="mt-0.5 block text-xs text-[#575754]">
+                          <span className="mt-0.5 block text-xs text-[#5C4D48]">
                             {selectedBranch.address}
                           </span>
                         </dd>
                       </div>
 
                       <div className="flex justify-between gap-4 py-3">
-                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#575754]">
+                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#5C4D48]">
                           Pickup Date &amp; Window
                         </dt>
-                        <dd className="text-right font-mono text-xs tabular-nums text-[#111111]">
+                        <dd className="text-right font-mono text-xs tabular-nums text-[#1E1310]">
                           {formatReadablePickupDate(pickupDate)} · {submittedSlip.pickupWindow}
                         </dd>
                       </div>
 
                       <div className="flex justify-between gap-4 py-3">
-                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#575754]">
+                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#5C4D48]">
                           Format / Variant
                         </dt>
-                        <dd className="font-medium tabular-nums text-[#111111]">
+                        <dd className="font-medium tabular-nums text-[#1E1310]">
                           {submittedSlip.sizeOrVariant}
                         </dd>
                       </div>
 
                       <div className="flex justify-between gap-4 py-3">
-                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#575754]">
+                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#5C4D48]">
                           Guest Name &amp; Contact
                         </dt>
-                        <dd className="text-right text-[#111111]">
+                        <dd className="text-right text-[#1E1310]">
                           <span className="block font-medium">{submittedSlip.guestName}</span>
-                          <span className="mt-0.5 block font-mono text-xs tabular-nums text-[#575754]">
+                          <span className="mt-0.5 block font-mono text-xs tabular-nums text-[#5C4D48]">
                             {submittedSlip.contactNumber}
                           </span>
                         </dd>
@@ -847,24 +847,24 @@ export function ConfiguratorSection({
 
                       {submittedSlip.dedication && (
                         <div className="flex justify-between gap-4 py-3">
-                          <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#575754]">
+                          <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#5C4D48]">
                             Box Dedication
                           </dt>
-                          <dd className="text-right italic text-[#111111]">
+                          <dd className="text-right italic text-[#1E1310]">
                             “{submittedSlip.dedication}”
                           </dd>
                         </div>
                       )}
 
                       <div className="flex justify-between gap-4 py-3">
-                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#575754]">
+                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#5C4D48]">
                           Red Box Club &amp; Demo Total
                         </dt>
                         <dd className="text-right">
-                          <span className="block font-mono text-xs font-semibold tabular-nums text-[#111111]">
+                          <span className="block font-mono text-xs font-semibold tabular-nums text-[#1E1310]">
                             {pricing.totalDisplayLabel}
                           </span>
-                          <span className="mt-0.5 block text-xs text-[#575754]">
+                          <span className="mt-0.5 block text-xs text-[#5C4D48]">
                             {pricing.perkNote}
                           </span>
                           {pricing.heartsEarned > 0 && (
@@ -883,7 +883,7 @@ export function ConfiguratorSection({
                       </div>
 
                       <div className="flex justify-between gap-4 py-3">
-                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#575754]">
+                        <dt className="font-mono text-xs uppercase tracking-[0.08em] text-[#5C4D48]">
                           Box Handling
                         </dt>
                         <dd className="font-mono text-xs text-[#C4161C]">
@@ -892,7 +892,7 @@ export function ConfiguratorSection({
                       </div>
                     </dl>
 
-                    <p className="mt-6 border-t border-black/10 pt-4 text-xs leading-relaxed text-[#575754]">
+                    <p className="mt-6 border-t border-black/10 pt-4 text-xs leading-relaxed text-[#5C4D48]">
                       Demonstration Pickup Pass Only
                     </p>
 
@@ -900,14 +900,14 @@ export function ConfiguratorSection({
                       <button
                         type="button"
                         onClick={() => setSubmittedSlip(null)}
-                        className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] border border-black/20 bg-white px-5 py-2.5 text-xs font-medium text-[#111111] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
+                        className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] border border-black/20 bg-white px-5 py-2.5 text-xs font-medium text-[#1E1310] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
                       >
                         Edit Pickup Pass
                       </button>
                       <button
                         type="button"
                         onClick={handleReset}
-                        className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] border border-transparent px-4 py-2.5 text-xs font-medium text-[#575754] transition-colors hover:text-[#111111]"
+                        className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[2px] border border-transparent px-4 py-2.5 text-xs font-medium text-[#5C4D48] transition-colors hover:text-[#1E1310]"
                       >
                         <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Reset Form</span>
@@ -919,13 +919,13 @@ export function ConfiguratorSection({
                 <form
                   onSubmit={handleSubmit}
                   noValidate
-                  className="space-y-7 border border-black/10 bg-white p-6 sm:p-8"
+                  className="space-y-7 border border-kraft bg-white p-6 sm:p-8"
                 >
                   {/* Carried-Over Piped Dedication from Chapter 05 Dedication Studio */}
                   {carriedDedication && (
                     <div
                       data-testid="configurator-carried-dedication"
-                      className="border border-[#C4161C]/30 bg-[#F9F9F7] p-4 sm:p-5"
+                      className="border border-[#C4161C]/30 bg-[#FAF7F2] p-4 sm:p-5"
                     >
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <p className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[#C4161C]">
@@ -942,7 +942,7 @@ export function ConfiguratorSection({
                           <button
                             type="button"
                             onClick={() => scrollToSection('#dedication-studio', -72)}
-                            className="text-[#111111] underline-offset-4 hover:text-[#C4161C] hover:underline whitespace-nowrap"
+                            className="text-[#1E1310] underline-offset-4 hover:text-[#C4161C] hover:underline whitespace-nowrap"
                           >
                             Edit in Dedication Studio ↑
                           </button>
@@ -950,7 +950,7 @@ export function ConfiguratorSection({
                             <button
                               type="button"
                               onClick={onClearCarriedDedication}
-                              className="text-[#575754] hover:text-[#111111]"
+                              className="text-[#5C4D48] hover:text-[#1E1310]"
                             >
                               Remove
                             </button>
@@ -992,7 +992,7 @@ export function ConfiguratorSection({
                           <p className="font-mono text-[10px] uppercase tracking-[0.11em] text-[#C4161C]">
                             {carriedDedication.meaningEra}
                           </p>
-                          <p className="mt-1 text-xs leading-snug text-[#575754]">
+                          <p className="mt-1 text-xs leading-snug text-[#5C4D48]">
                             {carriedDedication.meaningTitle}
                           </p>
                         </div>
@@ -1004,7 +1004,7 @@ export function ConfiguratorSection({
                   <div>
                     <label
                       htmlFor="demo-cake-select"
-                      className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]"
+                      className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]"
                     >
                       01 · Select Cake (21 Verified Plates)
                     </label>
@@ -1012,7 +1012,7 @@ export function ConfiguratorSection({
                       id="demo-cake-select"
                       value={activeCake.id}
                       onChange={(e) => handleCakeChange(e.target.value)}
-                      className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#111111] transition-colors focus:border-[#C4161C]"
+                      className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#1E1310] transition-colors focus:border-[#C4161C]"
                     >
                       {cakes.map((item) => (
                         <option key={item.id} value={item.id}>
@@ -1024,7 +1024,7 @@ export function ConfiguratorSection({
 
                   {/* Step 2: Format / Variant */}
                   <fieldset>
-                    <legend className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]">
+                    <legend className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]">
                       02 · Format / Variant
                     </legend>
                     <div className="mt-2.5 flex flex-wrap gap-2">
@@ -1039,7 +1039,7 @@ export function ConfiguratorSection({
                             className={`min-h-[40px] rounded-[2px] border px-3.5 py-2 text-xs font-medium tabular-nums transition-colors ${
                               active
                                 ? 'border-[#C4161C] bg-[#C4161C] text-white'
-                                : 'border-black/16 bg-white text-[#111111] hover:border-[#C4161C]'
+                                : 'border-black/16 bg-white text-[#1E1310] hover:border-[#C4161C]'
                             }`}
                           >
                             {size}
@@ -1054,11 +1054,11 @@ export function ConfiguratorSection({
                     <div className="flex items-baseline justify-between">
                       <label
                         htmlFor="demo-dedication"
-                        className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]"
+                        className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]"
                       >
                         03 · Box Dedication Note (Optional)
                       </label>
-                      <span className="font-mono text-[11px] tabular-nums text-[#575754]">
+                      <span className="font-mono text-[11px] tabular-nums text-[#5C4D48]">
                         {dedication.length}/48
                       </span>
                     </div>
@@ -1069,7 +1069,7 @@ export function ConfiguratorSection({
                       value={dedication}
                       onChange={(e) => setDedication(e.target.value)}
                       placeholder="e.g., Happy Birthday, or Happy Graduation!"
-                      className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#111111] placeholder:text-black/35 focus:border-[#C4161C]"
+                      className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#1E1310] placeholder:text-black/35 focus:border-[#C4161C]"
                     />
                     {errors.dedication && (
                       <p role="alert" className="mt-1.5 text-xs text-[#C4161C]">
@@ -1081,10 +1081,10 @@ export function ConfiguratorSection({
                   {/* Step 4: Selected Nearest Branch + Date + Express Pickup Window */}
                   <div className="border-t border-black/10 pt-6">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]">
+                      <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]">
                         04 · Pickup Branch, Date &amp; Express Window
                       </p>
-                      <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-[#111111]">
+                      <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-[#1E1310]">
                         <MapPin className="h-3.5 w-3.5 text-[#C4161C]" aria-hidden="true" />
                         <span>{selectedBranch.shortName}</span>
                       </span>
@@ -1094,7 +1094,7 @@ export function ConfiguratorSection({
                       <div className="sm:col-span-5">
                         <label
                           htmlFor="demo-pickup-date"
-                          className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#575754]"
+                          className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#5C4D48]"
                         >
                           Pickup Date
                         </label>
@@ -1104,12 +1104,12 @@ export function ConfiguratorSection({
                           value={pickupDate}
                           min={minPickupDate}
                           onChange={(e) => setPickupDate(e.target.value)}
-                          className="mt-1.5 block min-h-[44px] w-full rounded-[2px] border border-black/18 bg-white px-3 py-2 font-mono text-xs tabular-nums text-[#111111] focus:border-[#C4161C]"
+                          className="mt-1.5 block min-h-[44px] w-full rounded-[2px] border border-black/18 bg-white px-3 py-2 font-mono text-xs tabular-nums text-[#1E1310] focus:border-[#C4161C]"
                         />
                       </div>
 
                       <fieldset className="sm:col-span-7">
-                        <legend className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#575754]">
+                        <legend className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#5C4D48]">
                           Express Pickup Window
                         </legend>
                         <div className="mt-1.5 grid grid-cols-1 gap-2 sm:grid-cols-3">
@@ -1124,7 +1124,7 @@ export function ConfiguratorSection({
                                 className={`min-h-[44px] rounded-[2px] border px-2.5 py-2 text-center font-mono text-[11px] tabular-nums transition-colors whitespace-nowrap ${
                                   active
                                     ? 'border-[#C4161C] bg-[#C4161C] text-white'
-                                    : 'border-black/16 bg-white text-[#111111] hover:border-[#C4161C]'
+                                    : 'border-black/16 bg-white text-[#1E1310] hover:border-[#C4161C]'
                                 }`}
                               >
                                 {win}
@@ -1139,10 +1139,10 @@ export function ConfiguratorSection({
                   {/* Step 5: Red Box Club Perk Panel */}
                   <div
                     data-testid="configurator-club-perk-panel"
-                    className="border border-black/12 bg-[#F9F9F7] p-4 sm:p-5"
+                    className="border border-black/12 bg-[#FAF7F2] p-4 sm:p-5"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <p className="font-mono text-[11px] uppercase tracking-[0.13em] text-[#111111]">
+                      <p className="font-mono text-[11px] uppercase tracking-[0.13em] text-[#1E1310]">
                         05 · Red Box Club Privileges
                       </p>
                       {memberState.isMember ? (
@@ -1164,7 +1164,7 @@ export function ConfiguratorSection({
                     </div>
 
                     <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
-                      <label className="inline-flex min-h-[38px] cursor-pointer items-center gap-2.5 text-sm text-[#111111]">
+                      <label className="inline-flex min-h-[38px] cursor-pointer items-center gap-2.5 text-sm text-[#1E1310]">
                         <input
                           type="checkbox"
                           data-testid="birthday-perk-toggle"
@@ -1187,10 +1187,10 @@ export function ConfiguratorSection({
                     </div>
 
                     <div className="mt-3 flex flex-wrap items-baseline justify-between gap-2 border-t border-black/10 pt-3">
-                      <span className="text-xs text-[#575754]">{pricing.perkNote}</span>
+                      <span className="text-xs text-[#5C4D48]">{pricing.perkNote}</span>
                       <span
                         data-testid="configurator-demo-total"
-                        className="font-mono text-xs font-semibold tabular-nums text-[#111111]"
+                        className="font-mono text-xs font-semibold tabular-nums text-[#1E1310]"
                       >
                         {pricing.totalDisplayLabel}
                       </span>
@@ -1198,16 +1198,16 @@ export function ConfiguratorSection({
                   </div>
 
                   {isLive && (
-                    <div data-testid="live-order-panel" className="border border-[#C4161C]/40 bg-[#F9F9F7] p-4 sm:p-5">
+                    <div data-testid="live-order-panel" className="border border-[#C4161C]/40 bg-[#FAF7F2] p-4 sm:p-5">
                       <div className="flex flex-wrap items-baseline justify-between gap-2">
                         <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#C4161C]">
                           Pay online · GCash, Maya or card
                         </p>
-                        <span data-testid="live-order-price" className="font-mono text-sm font-semibold tabular-nums text-[#111111]">
+                        <span data-testid="live-order-price" className="font-mono text-sm font-semibold tabular-nums text-[#1E1310]">
                           {onlinePrice ? `₱${onlinePrice.toLocaleString('en-US')}` : 'Counter price only'}
                         </span>
                       </div>
-                      <p className="mt-2 text-xs leading-relaxed text-[#575754]">
+                      <p className="mt-2 text-xs leading-relaxed text-[#5C4D48]">
                         {onlinePrice
                           ? 'One cake per order. Pay now to hold your pickup slot; the Red Box perk above is a demo and is not deducted.'
                           : 'This size cannot be paid online yet. Choose another size or order at the branch counter.'}
@@ -1225,7 +1225,7 @@ export function ConfiguratorSection({
                     <div>
                       <label
                         htmlFor="demo-guest-name"
-                        className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]"
+                        className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]"
                       >
                         06 · Guest Name
                       </label>
@@ -1237,7 +1237,7 @@ export function ConfiguratorSection({
                         onChange={(e) => setGuestName(e.target.value)}
                         placeholder="Full name"
                         aria-invalid={Boolean(errors.guestName)}
-                        className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#111111] placeholder:text-black/35 focus:border-[#C4161C]"
+                        className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#1E1310] placeholder:text-black/35 focus:border-[#C4161C]"
                       />
                       {errors.guestName && (
                         <p role="alert" className="mt-1.5 text-xs text-[#C4161C]">
@@ -1249,7 +1249,7 @@ export function ConfiguratorSection({
                     <div>
                       <label
                         htmlFor="demo-contact"
-                        className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]"
+                        className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]"
                       >
                         07 · Contact Number
                       </label>
@@ -1261,7 +1261,7 @@ export function ConfiguratorSection({
                         onChange={(e) => setContactNumber(e.target.value)}
                         placeholder="09XX XXX XXXX"
                         aria-invalid={Boolean(errors.contactNumber)}
-                        className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 font-mono text-sm tabular-nums text-[#111111] placeholder:text-black/35 focus:border-[#C4161C]"
+                        className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 font-mono text-sm tabular-nums text-[#1E1310] placeholder:text-black/35 focus:border-[#C4161C]"
                       />
                       {errors.contactNumber && (
                         <p role="alert" className="mt-1.5 text-xs text-[#C4161C]">
@@ -1276,7 +1276,7 @@ export function ConfiguratorSection({
                       <div>
                         <label
                           htmlFor="live-email"
-                          className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]"
+                          className="block font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]"
                         >
                           08 · Email for the receipt (optional)
                         </label>
@@ -1287,10 +1287,10 @@ export function ConfiguratorSection({
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
                           placeholder="you@example.com"
-                          className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#111111] placeholder:text-black/35 focus:border-[#C4161C]"
+                          className="mt-2 block min-h-[46px] w-full rounded-[2px] border border-black/18 bg-white px-3.5 py-2.5 text-sm text-[#1E1310] placeholder:text-black/35 focus:border-[#C4161C]"
                         />
                       </div>
-                      <label className="flex items-start gap-3 text-xs leading-relaxed text-[#575754]">
+                      <label className="flex items-start gap-3 text-xs leading-relaxed text-[#5C4D48]">
                         <input
                           type="checkbox"
                           data-testid="privacy-consent"
@@ -1316,7 +1316,7 @@ export function ConfiguratorSection({
 
                   {/* Submit Bar */}
                   <div className="flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-6">
-                    <p className="max-w-sm text-xs leading-relaxed text-[#575754]">
+                    <p className="max-w-sm text-xs leading-relaxed text-[#5C4D48]">
                       {isLive
                         ? 'You will pay on the next screen. Your pickup slot is held for 30 minutes while you pay.'
                         : 'Demonstration only. No real payment or counter reservation is placed.'}
@@ -1326,7 +1326,7 @@ export function ConfiguratorSection({
                       data-cursor="magnetic"
                       data-testid="generate-pickup-pass-cta"
                       disabled={placing}
-                      className="inline-flex min-h-[48px] items-center justify-center rounded-[2px] bg-[#C4161C] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#A51117] disabled:opacity-50"
+                      className="inline-flex min-h-[48px] items-center justify-center rounded-[2px] bg-[#C4161C] px-7 py-3 text-[15px] font-bold tracking-[0.01em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#8E0E13] disabled:opacity-50"
                     >
                       {isLive ? (placing ? 'Reserving…' : 'Reserve & Pay →') : 'Generate Demo Pickup Pass →'}
                     </button>

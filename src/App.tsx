@@ -436,7 +436,7 @@ export default function App() {
     Boolean(welcomeBackMessage);
 
   return (
-    <div className="min-h-screen bg-white text-[#111111]">
+    <div className="min-h-screen bg-white text-[#1E1310]">
       {/* Global Desktop Magnetic Kinetic Cursor Layer */}
       <KineticCursor />
 
@@ -500,7 +500,7 @@ export default function App() {
             <aside
               data-testid="welcome-back-pill"
               aria-label="Saved visitor pass and dedication reminder"
-              className="fixed right-4 bottom-16 left-4 z-40 mx-auto max-w-xl border border-black/14 bg-white/95 px-4 py-3 text-[#111111] shadow-xl shadow-black/12 backdrop-blur-sm sm:right-6 sm:bottom-16 sm:left-auto"
+              className="fixed right-4 bottom-16 left-4 z-40 mx-auto max-w-xl border border-black/14 bg-white/95 px-4 py-3 text-[#1E1310] shadow-xl shadow-black/12 backdrop-blur-sm sm:right-6 sm:bottom-16 sm:left-auto"
             >
               <div className="flex items-start gap-3">
                 <span
@@ -508,7 +508,7 @@ export default function App() {
                   className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#C4161C]"
                 />
                 <div className="min-w-0 flex-1">
-                  <p className="text-xs font-medium leading-relaxed text-[#111111]">
+                  <p className="text-xs font-medium leading-relaxed text-[#1E1310]">
                     {welcomeBackMessage}
                   </p>
                   <button
@@ -529,7 +529,7 @@ export default function App() {
                   data-testid="welcome-back-dismiss-btn"
                   aria-label="Dismiss welcome back reminder"
                   onClick={() => setWelcomeBackDismissed(true)}
-                  className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-[2px] text-[#575754] transition-colors hover:bg-black/5 hover:text-[#111111]"
+                  className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-[2px] text-[#5C4D48] transition-colors hover:bg-black/5 hover:text-[#1E1310]"
                 >
                   <X className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>

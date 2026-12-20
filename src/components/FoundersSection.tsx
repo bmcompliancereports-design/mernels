@@ -776,7 +776,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
       <section
         id="founders"
         aria-label="Founders: Merle Mendoza Balicao and Nelson Balicao"
-        className="relative overflow-x-clip bg-[#F9F9F7] pt-20 pb-8 text-[#111111] lg:pt-32 lg:pb-12"
+        className="relative overflow-x-clip bg-[#FAF7F2] pt-20 pb-8 text-[#1E1310] lg:pt-32 lg:pb-12"
       >
         {/* Monumental Parallax Era Watermark (1971 -> 1977 -> 1980 -> 1996 -> 500+) */}
         <div
@@ -791,7 +791,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
               <span
                 ref={watermarkTextRef}
                 data-testid="founders-watermark-year"
-                className="block font-display text-[clamp(12rem,30vw,33rem)] font-normal leading-none tracking-[-0.045em] text-[#111111] opacity-[0.045] tabular-nums will-change-transform"
+                className="block font-display text-[clamp(12rem,30vw,33rem)] font-normal leading-none tracking-[-0.045em] text-[#1E1310] opacity-[0.045] tabular-nums will-change-transform"
               >
                 1971
               </span>
@@ -814,7 +814,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
               <div className="overflow-hidden">
                 <h2
                   data-founders-lead-line
-                  className="font-display text-[clamp(2.35rem,4.4vw,4.15rem)] font-normal leading-[1.03] tracking-[-0.025em] text-[#111111]"
+                  className="font-display text-[clamp(2.35rem,4.4vw,4.15rem)] font-normal leading-[1.03] tracking-[-0.025em] text-[#1E1310]"
                   style={{ textWrap: 'balance' }}
                 >
                   Merle &amp; Nelson Balicao
@@ -823,7 +823,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
               <div className="max-w-md overflow-hidden lg:text-right">
                 <p
                   data-founders-lead-line
-                  className="text-[14px] leading-relaxed text-[#575754]"
+                  className="text-[14px] leading-relaxed text-[#5C4D48]"
                 >
                   {UNIFIED_THEME_STATEMENT}
                 </p>
@@ -845,15 +845,15 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                 <BoxAperture
                   tickTone="red"
                   tickSize={14}
-                  innerClassName="border border-black/10 bg-[#F9F9F7]"
+                  innerClassName="border border-black/10 bg-[#FAF7F2]"
                 >
                   {/* Top Archival Plate Index Bar */}
-                  <div className="flex items-center justify-between border-b border-black/10 bg-[#F9F9F7] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+                  <div className="flex items-center justify-between border-b border-black/10 bg-[#FAF7F2] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
                     <span>Archival Portrait Stage</span>
                     <span
                       ref={plateCounterRef}
                       data-testid="founders-plate-counter"
-                      className="tabular-nums text-[#111111]"
+                      className="tabular-nums text-[#1E1310]"
                     >
                       01 / 06
                     </span>
@@ -861,7 +861,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
 
                   {/* Interactive 3D Tilt + Living Ken Burns Breath + Specular Sheen Viewport */}
                   <LivingPortraitStage
-                    className="aspect-[5/4] w-full bg-[#D5D5D3]"
+                    className="aspect-[5/4] w-full bg-[#E4DBD0]"
                     maxTiltDeg={6}
                     testId="founders-sticky-living-portrait"
                   >
@@ -869,7 +869,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                     <div
                       ref={stageMerleRef}
                       data-stage-layer="merle"
-                      className="absolute inset-0 z-10 overflow-hidden bg-[#D5D5D3]"
+                      className="absolute inset-0 z-10 overflow-hidden bg-[#E4DBD0]"
                     >
                       <img
                         ref={stageMerleImgRef}
@@ -886,7 +886,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                     <div
                       ref={stageNelsonRef}
                       data-stage-layer="nelson"
-                      className="absolute inset-0 z-20 overflow-hidden bg-[#D5D5D3]"
+                      className="absolute inset-0 z-20 overflow-hidden bg-[#E4DBD0]"
                     >
                       <img
                         ref={stageNelsonImgRef}
@@ -903,7 +903,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                     <div
                       ref={stageDiptychRef}
                       data-stage-layer="diptych"
-                      className="absolute inset-0 z-30 overflow-hidden bg-[#D5D5D3]"
+                      className="absolute inset-0 z-30 overflow-hidden bg-[#E4DBD0]"
                     >
                       <div
                         ref={stageDiptychImgsRef}
@@ -938,13 +938,13 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                     </div>
                   </LivingPortraitStage>
 
-                  {/* Clean Editorial Plate Footer on #F9F9F7 */}
-                  <div className="border-t border-black/10 bg-[#F9F9F7] px-5 py-4">
+                  {/* Clean Editorial Plate Footer on #FAF7F2 */}
+                  <div className="border-t border-black/10 bg-[#FAF7F2] px-5 py-4">
                     <div className="flex items-baseline justify-between gap-4">
                       <p
                         ref={plateCaptionRef}
                         data-testid="founders-plate-caption"
-                        className="font-display text-[1.35rem] font-normal leading-tight tracking-[-0.01em] text-[#111111]"
+                        className="font-display text-[1.35rem] font-normal leading-tight tracking-[-0.01em] text-[#1E1310]"
                       >
                         Merle Mendoza Balicao
                       </p>
@@ -954,7 +954,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                     </div>
                     <p
                       ref={plateRoleRef}
-                      className="mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#575754]"
+                      className="mt-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#5C4D48]"
                     >
                       Co-Founder · 1971 UPLB Cafeteria Beginnings
                     </p>
@@ -986,18 +986,18 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                 <BoxAperture
                   tickTone="red"
                   tickSize={12}
-                  innerClassName="border border-black/10 bg-[#F9F9F7]"
+                  innerClassName="border border-black/10 bg-[#FAF7F2]"
                 >
-                  <div className="flex items-center justify-between border-b border-black/10 bg-[#F9F9F7] px-4 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+                  <div className="flex items-center justify-between border-b border-black/10 bg-[#FAF7F2] px-4 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
                     <span>Archival Diptych</span>
-                    <span className="tabular-nums text-[#111111]">1971 — Present</span>
+                    <span className="tabular-nums text-[#1E1310]">1971 — Present</span>
                   </div>
 
                   <LivingPortraitStage
-                    className="aspect-[5/4] w-full bg-[#D5D5D3]"
+                    className="aspect-[5/4] w-full bg-[#E4DBD0]"
                     enableKenBurns={true}
                   >
-                    <div className="relative grid h-full w-full grid-cols-2 overflow-hidden bg-[#D5D5D3]">
+                    <div className="relative grid h-full w-full grid-cols-2 overflow-hidden bg-[#E4DBD0]">
                       <div className="h-full w-full overflow-hidden">
                         <img
                           src={PROJECT_ASSETS.founders.merlePortrait}
@@ -1025,11 +1025,11 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                     </div>
                   </LivingPortraitStage>
 
-                  <div className="border-t border-black/10 bg-[#F9F9F7] px-4 py-3.5">
-                    <p className="font-display text-lg font-normal leading-tight text-[#111111]">
+                  <div className="border-t border-black/10 bg-[#FAF7F2] px-4 py-3.5">
+                    <p className="font-display text-lg font-normal leading-tight text-[#1E1310]">
                       Merle + Nelson · Mer-Nel’s
                     </p>
-                    <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-[#575754]">
+                    <p className="mt-1 font-mono text-[10px] uppercase tracking-[0.12em] text-[#5C4D48]">
                       Merle Mendoza Balicao &amp; Nelson Balicao · Los Baños, Laguna
                     </p>
                   </div>
@@ -1054,7 +1054,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                   y1="0"
                   x2="1"
                   y2="1000"
-                  stroke="#111111"
+                  stroke="#1E1310"
                   strokeOpacity="0.1"
                   strokeWidth="1"
                 />
@@ -1082,7 +1082,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                       <div
                         data-founder-node
                         aria-hidden="true"
-                        className="pointer-events-none absolute -left-16 top-0 flex h-11 w-11 items-center justify-center rounded-full bg-[#F9F9F7] sm:-left-20 lg:-left-24 will-change-transform"
+                        className="pointer-events-none absolute -left-16 top-0 flex h-11 w-11 items-center justify-center rounded-full bg-[#FAF7F2] sm:-left-20 lg:-left-24 will-change-transform"
                       >
                         <IcingFlowerMotif
                           size={40}
@@ -1091,12 +1091,12 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                         />
                       </div>
 
-                      <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754] tabular-nums">
+                      <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48] tabular-nums">
                         <span className="text-[#C4161C]">{beat.index}</span> · {beat.label}
                       </p>
 
                       <p
-                        className="mt-4 max-w-2xl font-display text-[clamp(1.45rem,2.35vw,2.25rem)] font-normal leading-[1.32] tracking-[-0.018em] text-[#111111]"
+                        className="mt-4 max-w-2xl font-display text-[clamp(1.45rem,2.35vw,2.25rem)] font-normal leading-[1.32] tracking-[-0.018em] text-[#1E1310]"
                         style={{ textWrap: 'balance' }}
                       >
                         {beat.statement}
@@ -1108,11 +1108,11 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                           <BoxAperture
                             tickTone="red"
                             tickSize={10}
-                            innerClassName="border border-black/10 bg-white"
+                            innerClassName="border border-kraft bg-white"
                           >
                             <div
                               data-era-shutter-frame
-                              className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8] will-change-[clip-path]"
+                              className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0] will-change-[clip-path]"
                             >
                               <img
                                 data-era-shutter-img
@@ -1125,7 +1125,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                               />
                             </div>
                           </BoxAperture>
-                          <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-2 font-mono text-[10px] tracking-[0.08em] text-[#575754]">
+                          <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-2 font-mono text-[10px] tracking-[0.08em] text-[#5C4D48]">
                             <span className="uppercase text-[#C4161C]">
                               {photo.plateCode} · {photo.era}
                             </span>
@@ -1141,9 +1141,9 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                         <figure className="mt-9">
                           <div
                             data-era-tilt-plate
-                            className="overflow-hidden border border-black/12 bg-white p-2.5 shadow-[0_18px_40px_-24px_rgba(17,17,17,0.22)] sm:p-3 will-change-[clip-path,transform]"
+                            className="overflow-hidden border border-black/12 bg-white p-2.5 shadow-[0_18px_40px_-24px_rgba(30,19,16,0.22)] sm:p-3 will-change-[clip-path,transform]"
                           >
-                            <div className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8]">
+                            <div className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0]">
                               <img
                                 data-era-tilt-img
                                 src={photo.src}
@@ -1155,12 +1155,12 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                                 className="h-full w-full object-cover will-change-transform"
                               />
                             </div>
-                            <div className="flex items-center justify-between pt-3 font-mono text-[10px] uppercase tracking-[0.12em] text-[#575754]">
+                            <div className="flex items-center justify-between pt-3 font-mono text-[10px] uppercase tracking-[0.12em] text-[#5C4D48]">
                               <span className="text-[#C4161C]">{photo.plateCode} · 1977</span>
                               <span>Home Kitchen · 3 Orders / Day</span>
                             </div>
                           </div>
-                          <figcaption className="mt-3 text-[13px] leading-relaxed text-[#575754]">
+                          <figcaption className="mt-3 text-[13px] leading-relaxed text-[#5C4D48]">
                             {photo.caption}
                           </figcaption>
                         </figure>
@@ -1190,7 +1190,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                             >
                               <div
                                 data-era-portal-frame
-                                className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8] will-change-[clip-path,transform]"
+                                className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0] will-change-[clip-path,transform]"
                               >
                                 <img
                                   src={photo.src}
@@ -1204,7 +1204,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                               </div>
                             </BoxAperture>
                           </div>
-                          <figcaption className="relative z-10 mt-3 flex flex-wrap items-baseline justify-between gap-2 font-mono text-[10px] tracking-[0.08em] text-[#575754]">
+                          <figcaption className="relative z-10 mt-3 flex flex-wrap items-baseline justify-between gap-2 font-mono text-[10px] tracking-[0.08em] text-[#5C4D48]">
                             <span className="uppercase text-[#C4161C]">
                               {photo.plateCode} · Valentine’s Day 1980
                             </span>
@@ -1223,7 +1223,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                           >
                             <p
                               data-era-kinetic-bg
-                              className="whitespace-nowrap font-display text-[clamp(2.4rem,5.5vw,4.75rem)] font-normal leading-none tracking-[-0.03em] text-[#111111] opacity-[0.075] will-change-transform"
+                              className="whitespace-nowrap font-display text-[clamp(2.4rem,5.5vw,4.75rem)] font-normal leading-none tracking-[-0.03em] text-[#1E1310] opacity-[0.075] will-change-transform"
                             >
                               MER-NEL’S · 1996 · LOPEZ AVENUE · LOS BAÑOS
                             </p>
@@ -1232,9 +1232,9 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                           <BoxAperture
                             tickTone="red"
                             tickSize={12}
-                            innerClassName="border border-black/10 bg-white"
+                            innerClassName="border border-kraft bg-white"
                           >
-                            <div className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8]">
+                            <div className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0]">
                               <img
                                 data-era-parallax-img
                                 src={photo.src}
@@ -1247,7 +1247,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                               />
                             </div>
                           </BoxAperture>
-                          <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-2 font-mono text-[10px] tracking-[0.08em] text-[#575754]">
+                          <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-2 font-mono text-[10px] tracking-[0.08em] text-[#5C4D48]">
                             <span className="uppercase text-[#C4161C]">
                               {photo.plateCode} · January 1996
                             </span>
@@ -1270,9 +1270,9 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                             <BoxAperture
                               tickTone="red"
                               tickSize={10}
-                              innerClassName="h-full border border-black/10 bg-white"
+                              innerClassName="h-full border border-kraft bg-white"
                             >
-                              <div className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8]">
+                              <div className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0]">
                                 <img
                                   src={photo.src}
                                   alt={photo.alt}
@@ -1283,7 +1283,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                                   className="h-full w-full object-cover object-[50%_18%]"
                                 />
                               </div>
-                              <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#575754]">
+                              <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#5C4D48]">
                                 <span className="uppercase text-[#C4161C]">
                                   {photo.plateCode}
                                 </span>
@@ -1307,7 +1307,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                               {/* Odometer 1: 3 -> 500+ Cakes Daily */}
                               <div className="mt-6 border-b border-black/10 pb-5">
                                 <div className="flex items-baseline gap-2.5 font-display leading-none tracking-[-0.03em] tabular-nums">
-                                  <span className="text-[1.45rem] text-[#575754]">3</span>
+                                  <span className="text-[1.45rem] text-[#5C4D48]">3</span>
                                   <span
                                     aria-hidden="true"
                                     className="font-mono text-sm text-[#C4161C]"
@@ -1317,12 +1317,12 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                                   <span
                                     ref={cakesDailyCounterRef}
                                     data-testid="odometer-cakes-daily"
-                                    className="text-[clamp(2.5rem,4vw,3.35rem)] text-[#111111]"
+                                    className="text-[clamp(2.5rem,4vw,3.35rem)] text-[#1E1310]"
                                   >
                                     500+
                                   </span>
                                 </div>
-                                <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+                                <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
                                   Cakes Baked Daily
                                 </p>
                               </div>
@@ -1336,13 +1336,13 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                                 >
                                   100+
                                 </span>
-                                <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+                                <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
                                   Los Baños Employees
                                 </p>
                               </div>
                             </div>
 
-                            <p className="mt-6 border-t border-black/8 pt-4 text-[12px] leading-relaxed text-[#575754]">
+                            <p className="mt-6 border-t border-black/8 pt-4 text-[12px] leading-relaxed text-[#5C4D48]">
                               Including Mer-Nel’s Place—a three-story restaurant and events venue in
                               Brgy. Maahas, Los Baños.
                             </p>
@@ -1356,7 +1356,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                           <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#C4161C]">
                             The Red Box of Los Baños
                           </p>
-                          <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-[#575754]">
+                          <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-[#5C4D48]">
                             {UNIFIED_THEME_STATEMENT}
                           </p>
                           <div className="mt-7">
@@ -1364,7 +1364,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                               type="button"
                               data-cursor="magnetic"
                               onClick={onOpenFoundersStory}
-                              className="group inline-flex items-center gap-3.5 border border-[#111111] bg-[#111111] px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white transition-colors duration-300 hover:border-[#C4161C] hover:bg-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
+                              className="group inline-flex items-center gap-3.5 border border-[#1E1310] bg-[#1E1310] px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.15em] text-white transition-colors duration-300 hover:border-[#C4161C] hover:bg-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
                             >
                               <span
                                 aria-hidden="true"
@@ -1400,13 +1400,13 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
             >
               <path
                 d="M 553 0 C 553 56, 526 88, 474 74 C 446 66, 424 44, 392 50 C 344 60, 294 102, 224 134 C 150 166, 76 176, 0 182"
-                stroke="#111111"
+                stroke="#1E1310"
                 strokeOpacity="0.08"
                 strokeWidth="1"
               />
               <path
                 d="M 553 0 C 553 56, 578 82, 622 72 C 656 64, 686 80, 732 108 C 804 150, 950 174, 1200 184"
-                stroke="#111111"
+                stroke="#1E1310"
                 strokeOpacity="0.08"
                 strokeWidth="1"
               />
@@ -1444,7 +1444,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
             >
               <path
                 d="M 22 0 C 22 68, 48 108, 102 96 C 142 87, 166 50, 198 44 C 222 40, 240 62, 266 56 C 296 49, 326 86, 360 102 C 376 110, 388 114, 400 116"
-                stroke="#111111"
+                stroke="#1E1310"
                 strokeOpacity="0.09"
                 strokeWidth="1"
               />
@@ -1457,7 +1457,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
               />
             </svg>
 
-            <div className="mt-3 flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-4 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
               <span>Mount Makiling Elevation Contour · Los Baños, Laguna</span>
               <span className="tabular-nums">1971 — 1996 — Present</span>
             </div>
@@ -1468,7 +1468,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                 <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#C4161C]">
                   Solo Archival Edition · 4 Verified Published Sources
                 </p>
-                <p className="mt-2 font-display text-2xl font-normal leading-snug tracking-[-0.02em] text-[#111111] sm:text-[1.75rem]">
+                <p className="mt-2 font-display text-2xl font-normal leading-snug tracking-[-0.02em] text-[#1E1310] sm:text-[1.75rem]">
                   Read the complete documentary monograph of Merle &amp; Nelson Balicao.
                 </p>
               </div>
@@ -1477,7 +1477,7 @@ export function FoundersSection({ onOpenFoundersStory }: FoundersSectionProps) {
                 data-testid="open-founders-solo-btn"
                 data-cursor="magnetic"
                 onClick={onOpenFoundersStory}
-                className="group inline-flex min-h-[50px] shrink-0 items-center gap-3.5 rounded-[2px] border border-[#111111] bg-[#111111] px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.14em] text-white transition-colors duration-300 hover:border-[#C4161C] hover:bg-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C] will-change-transform"
+                className="group inline-flex min-h-[50px] shrink-0 items-center gap-3.5 rounded-[2px] border border-[#1E1310] bg-[#1E1310] px-6 py-3.5 font-mono text-[11px] uppercase tracking-[0.14em] text-white transition-colors duration-300 hover:border-[#C4161C] hover:bg-[#C4161C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C] will-change-transform"
               >
                 <span>Read the Full Documentary &amp; Published Sources</span>
                 <span

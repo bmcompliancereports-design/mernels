@@ -54,7 +54,7 @@ export function BoxAperture({
     tickTone === 'white'
       ? 'rgba(255, 255, 255, 0.72)'
       : tickTone === 'ink'
-        ? 'rgba(17, 17, 17, 0.35)'
+        ? 'rgba(30,19,16, 0.35)'
         : 'rgba(196, 22, 28, 0.75)';
 
   return (

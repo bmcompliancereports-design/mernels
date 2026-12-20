@@ -63,7 +63,7 @@ export function FoundersStoryMonograph() {
       navLabelRefs.current.forEach((label, i) => {
         if (!label) return;
         label.classList.toggle('text-[#C4161C]', i === idx);
-        label.classList.toggle('text-[#111111]', i !== idx);
+        label.classList.toggle('text-[#1E1310]', i !== idx);
       });
     };
 
@@ -339,7 +339,7 @@ export function FoundersStoryMonograph() {
       ref={monographRef}
       id="founders-story"
       aria-label="Founders Full Archival Story Monograph"
-      className="relative overflow-x-clip bg-white py-20 text-[#111111] lg:py-32"
+      className="relative overflow-x-clip bg-white py-20 text-[#1E1310] lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         {/* =================================================================
@@ -353,11 +353,11 @@ export function FoundersStoryMonograph() {
               <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C4161C]">
                 Archival Monograph · Full Documentary Essay
               </p>
-              <p className="mt-2 max-w-2xl text-[14px] text-[#575754]">
+              <p className="mt-2 max-w-2xl text-[14px] text-[#5C4D48]">
                 {UNIFIED_THEME_STATEMENT}
               </p>
             </div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754] tabular-nums">
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48] tabular-nums">
               1971 — Present · 6 Verified Chapters
             </p>
           </div>
@@ -369,7 +369,7 @@ export function FoundersStoryMonograph() {
           >
             <span
               data-hero-word-left
-              className="font-display text-[clamp(3.1rem,10vw,8.25rem)] font-normal leading-[0.9] tracking-[-0.035em] text-[#111111] will-change-transform"
+              className="font-display text-[clamp(3.1rem,10vw,8.25rem)] font-normal leading-[0.9] tracking-[-0.035em] text-[#1E1310] will-change-transform"
             >
               MER-
             </span>
@@ -385,16 +385,16 @@ export function FoundersStoryMonograph() {
           <BoxAperture
             tickTone="red"
             tickSize={14}
-            innerClassName="border border-black/10 bg-[#F9F9F7]"
+            innerClassName="border border-black/10 bg-[#FAF7F2]"
           >
-            <div className="relative grid grid-cols-1 bg-[#D5D5D3] sm:grid-cols-2">
+            <div className="relative grid grid-cols-1 bg-[#E4DBD0] sm:grid-cols-2">
               {/* Left Half: Merle Mendoza Balicao */}
               <figure
                 data-hero-merle-shutter
                 className="relative overflow-hidden will-change-[clip-path,transform]"
               >
                 <LivingPortraitStage
-                  className="aspect-[5/4] w-full bg-[#D5D5D3]"
+                  className="aspect-[5/4] w-full bg-[#E4DBD0]"
                   maxTiltDeg={6}
                   testId="story-hero-merle-living"
                 >
@@ -407,8 +407,8 @@ export function FoundersStoryMonograph() {
                     className="h-full w-full object-cover object-top"
                   />
                 </LivingPortraitStage>
-                <figcaption className="flex items-center justify-between border-t border-black/10 bg-[#F9F9F7] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.13em] text-[#575754]">
-                  <span className="text-[#111111]">Merle Mendoza Balicao</span>
+                <figcaption className="flex items-center justify-between border-t border-black/10 bg-[#FAF7F2] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.13em] text-[#5C4D48]">
+                  <span className="text-[#1E1310]">Merle Mendoza Balicao</span>
                   <span>Co-Founder · Plate IV-A</span>
                 </figcaption>
               </figure>
@@ -424,7 +424,7 @@ export function FoundersStoryMonograph() {
                 />
                 <div
                   data-hero-center-emblem
-                  className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full border border-[#C4161C]/35 bg-[#F9F9F7] shadow-sm will-change-transform"
+                  className="relative z-10 flex h-14 w-14 items-center justify-center rounded-full border border-[#C4161C]/35 bg-[#FAF7F2] shadow-sm will-change-transform"
                 >
                   <IcingFlowerMotif
                     size={38}
@@ -444,7 +444,7 @@ export function FoundersStoryMonograph() {
                 className="relative overflow-hidden will-change-[clip-path,transform]"
               >
                 <LivingPortraitStage
-                  className="aspect-[5/4] w-full bg-[#D5D5D3]"
+                  className="aspect-[5/4] w-full bg-[#E4DBD0]"
                   maxTiltDeg={6}
                   testId="story-hero-nelson-living"
                 >
@@ -457,8 +457,8 @@ export function FoundersStoryMonograph() {
                     className="h-full w-full object-cover object-top"
                   />
                 </LivingPortraitStage>
-                <figcaption className="flex items-center justify-between border-t border-black/10 bg-[#F9F9F7] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.13em] text-[#575754]">
-                  <span className="text-[#111111]">Nelson Balicao</span>
+                <figcaption className="flex items-center justify-between border-t border-black/10 bg-[#FAF7F2] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.13em] text-[#5C4D48]">
+                  <span className="text-[#1E1310]">Nelson Balicao</span>
                   <span>Co-Founder · Plate IV-B</span>
                 </figcaption>
               </figure>
@@ -476,7 +476,7 @@ export function FoundersStoryMonograph() {
           <aside className="lg:sticky lg:top-24 lg:col-span-4">
             <div className="border-t border-black/15 pt-6">
               <div className="flex items-center justify-between gap-3">
-                <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#575754]">
+                <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#5C4D48]">
                   Monograph Chapters
                 </p>
                 <span
@@ -509,7 +509,7 @@ export function FoundersStoryMonograph() {
                             ref={(el) => {
                               navLabelRefs.current[idx] = el;
                             }}
-                            className="truncate font-mono text-[11px] uppercase tracking-[0.11em] text-[#111111] transition-colors group-hover:text-[#C4161C]"
+                            className="truncate font-mono text-[11px] uppercase tracking-[0.11em] text-[#1E1310] transition-colors group-hover:text-[#C4161C]"
                           >
                             <span className="mr-1.5 text-[#C4161C] tabular-nums">
                               {beat.index}
@@ -519,7 +519,7 @@ export function FoundersStoryMonograph() {
                         </div>
                         <span
                           aria-hidden="true"
-                          className="shrink-0 font-mono text-[11px] text-[#575754] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:text-[#C4161C]"
+                          className="shrink-0 font-mono text-[11px] text-[#5C4D48] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:text-[#C4161C]"
                         >
                           →
                         </span>
@@ -532,7 +532,7 @@ export function FoundersStoryMonograph() {
 
             {/* Verified Record Metadata Ledger */}
             <div className="mt-8 border-t border-black/15 pt-6">
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#575754]">
+              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#5C4D48]">
                 Verified Record
               </p>
               <dl className="mt-4 space-y-3.5 text-xs">
@@ -541,10 +541,10 @@ export function FoundersStoryMonograph() {
                     key={row.label}
                     className="flex flex-col gap-0.5 border-b border-black/8 pb-3"
                   >
-                    <dt className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#575754]">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.13em] text-[#5C4D48]">
                       {row.label}
                     </dt>
-                    <dd className="text-[13px] leading-relaxed text-[#111111]">
+                    <dd className="text-[13px] leading-relaxed text-[#1E1310]">
                       {row.value}
                     </dd>
                   </div>
@@ -559,14 +559,14 @@ export function FoundersStoryMonograph() {
             <BoxAperture
               tickTone="red"
               tickSize={12}
-              innerClassName="border border-black/10 bg-[#F9F9F7] px-6 py-8 sm:px-10 sm:py-10"
+              innerClassName="border border-black/10 bg-[#FAF7F2] px-6 py-8 sm:px-10 sm:py-10"
             >
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#C4161C]">
                 Verified Documentary Statement
               </p>
               <blockquote
                 data-story-scrub-para
-                className="mt-4 font-display text-[clamp(1.35rem,2.25vw,2.05rem)] font-normal leading-[1.38] tracking-[-0.015em] text-[#111111]"
+                className="mt-4 font-display text-[clamp(1.35rem,2.25vw,2.05rem)] font-normal leading-[1.38] tracking-[-0.015em] text-[#1E1310]"
                 style={{ textWrap: 'balance' }}
               >
                 “{FOUNDERS_VERIFIED_STATEMENT}”
@@ -600,7 +600,7 @@ export function FoundersStoryMonograph() {
                   <div className="overflow-hidden">
                     <p
                       data-story-heading-sweep
-                      className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#575754] tabular-nums will-change-transform"
+                      className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#5C4D48] tabular-nums will-change-transform"
                     >
                       <span className="text-[#C4161C]">{beat.index}</span> · Chapter{' '}
                       {beat.index} of 06 · {beat.yearTag}
@@ -610,7 +610,7 @@ export function FoundersStoryMonograph() {
                   <div className="mt-2.5 overflow-hidden">
                     <h4
                       data-story-heading-sweep
-                      className="font-display text-[clamp(1.6rem,2.7vw,2.35rem)] font-normal leading-[1.18] tracking-[-0.02em] text-[#111111] will-change-transform"
+                      className="font-display text-[clamp(1.6rem,2.7vw,2.35rem)] font-normal leading-[1.18] tracking-[-0.02em] text-[#1E1310] will-change-transform"
                       style={{ textWrap: 'balance' }}
                     >
                       {beat.label}
@@ -639,11 +639,11 @@ export function FoundersStoryMonograph() {
                         <figure
                           key={`inset-${photo.id}`}
                           data-story-inset-card
-                          className={`overflow-hidden border border-black/10 bg-[#F9F9F7] will-change-[clip-path,transform] ${
+                          className={`overflow-hidden border border-black/10 bg-[#FAF7F2] will-change-[clip-path,transform] ${
                             cIdx === 1 ? 'sm:mt-10' : ''
                           }`}
                         >
-                          <div className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8]">
+                          <div className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0]">
                             <img
                               data-story-inset-img
                               src={photo.src}
@@ -655,7 +655,7 @@ export function FoundersStoryMonograph() {
                               className="h-full w-full object-cover will-change-transform"
                             />
                           </div>
-                          <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#575754]">
+                          <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#5C4D48]">
                             <span className="uppercase text-[#C4161C]">{photo.plateCode}</span>
                             {' · '}
                             {photo.caption}
@@ -669,9 +669,9 @@ export function FoundersStoryMonograph() {
                     <div data-story-inset-group className="mt-10">
                       <figure
                         data-story-inset-card
-                        className="overflow-hidden border border-black/10 bg-[#F9F9F7] will-change-[clip-path,transform]"
+                        className="overflow-hidden border border-black/10 bg-[#FAF7F2] will-change-[clip-path,transform]"
                       >
-                        <div className="aspect-[16/10] w-full overflow-hidden bg-[#ECECE8]">
+                        <div className="aspect-[16/10] w-full overflow-hidden bg-[#F2EBE0]">
                           <img
                             data-story-inset-img
                             src={timelinePhotos[2].src}
@@ -683,7 +683,7 @@ export function FoundersStoryMonograph() {
                             className="h-full w-full object-cover object-[50%_22%] will-change-transform"
                           />
                         </div>
-                        <figcaption className="border-t border-black/8 px-5 py-3.5 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#575754]">
+                        <figcaption className="border-t border-black/8 px-5 py-3.5 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#5C4D48]">
                           <span className="uppercase text-[#C4161C]">
                             {timelinePhotos[2].plateCode}
                           </span>
@@ -701,9 +701,9 @@ export function FoundersStoryMonograph() {
                     >
                       <figure
                         data-story-inset-card
-                        className="overflow-hidden border border-black/10 bg-[#F9F9F7] sm:col-span-7 will-change-[clip-path,transform]"
+                        className="overflow-hidden border border-black/10 bg-[#FAF7F2] sm:col-span-7 will-change-[clip-path,transform]"
                       >
-                        <div className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8]">
+                        <div className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0]">
                           <img
                             data-story-inset-img
                             src={timelinePhotos[3].src}
@@ -715,7 +715,7 @@ export function FoundersStoryMonograph() {
                             className="h-full w-full object-cover object-[50%_20%] will-change-transform"
                           />
                         </div>
-                        <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#575754]">
+                        <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#5C4D48]">
                           <span className="uppercase text-[#C4161C]">
                             {timelinePhotos[3].plateCode}
                           </span>
@@ -726,9 +726,9 @@ export function FoundersStoryMonograph() {
 
                       <figure
                         data-story-inset-card
-                        className="overflow-hidden border border-black/10 bg-[#F9F9F7] sm:col-span-5 sm:mt-12 will-change-[clip-path,transform]"
+                        className="overflow-hidden border border-black/10 bg-[#FAF7F2] sm:col-span-5 sm:mt-12 will-change-[clip-path,transform]"
                       >
-                        <div className="aspect-[4/3] w-full overflow-hidden bg-[#ECECE8]">
+                        <div className="aspect-[4/3] w-full overflow-hidden bg-[#F2EBE0]">
                           <img
                             data-story-inset-img
                             src={timelinePhotos[4].src}
@@ -740,7 +740,7 @@ export function FoundersStoryMonograph() {
                             className="h-full w-full object-cover object-[50%_18%] will-change-transform"
                           />
                         </div>
-                        <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#575754]">
+                        <figcaption className="border-t border-black/8 px-4 py-3 font-mono text-[10px] leading-relaxed tracking-[0.06em] text-[#5C4D48]">
                           <span className="uppercase text-[#C4161C]">
                             {timelinePhotos[4].plateCode}
                           </span>
@@ -774,7 +774,7 @@ export function FoundersStoryMonograph() {
                   <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#C4161C]">
                     Archival &amp; Published Sources
                   </p>
-                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754] tabular-nums">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48] tabular-nums">
                     04 Verified Citations
                   </span>
                 </div>
@@ -789,21 +789,21 @@ export function FoundersStoryMonograph() {
                       <span className="font-mono text-[11px] text-[#C4161C] tabular-nums">
                         [{source.index}]
                       </span>
-                      <div className="text-[14px] leading-relaxed text-[#111111]">
-                        <strong className="font-medium text-[#111111]">
+                      <div className="text-[14px] leading-relaxed text-[#1E1310]">
+                        <strong className="font-medium text-[#1E1310]">
                           {source.publication}
                         </strong>
-                        <span className="text-[#575754]"> — </span>
+                        <span className="text-[#5C4D48]"> — </span>
                         <span className="italic text-[#2B2B29]">{source.title}</span>
                       </div>
-                      <span className="font-mono text-[11px] text-[#575754] tabular-nums sm:text-right">
+                      <span className="font-mono text-[11px] text-[#5C4D48] tabular-nums sm:text-right">
                         {source.meta}
                       </span>
                     </li>
                   ))}
                 </ol>
 
-                <p className="mt-6 text-[13px] leading-relaxed text-[#575754]">
+                <p className="mt-6 text-[13px] leading-relaxed text-[#5C4D48]">
                   {FOUNDERS_ARCHIVAL_NOTE}
                 </p>
               </div>
@@ -820,7 +820,7 @@ export function FoundersStoryMonograph() {
             opacity={0.58}
             showSecondaryContours={true}
           />
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-5 font-mono text-[10px] uppercase tracking-[0.13em] text-[#575754]">
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-5 font-mono text-[10px] uppercase tracking-[0.13em] text-[#5C4D48]">
             <span>Folio 04 · Merle Mendoza Balicao &amp; Nelson Balicao</span>
             <span>{PERSISTENT_ATTRIBUTION}</span>
           </div>

@@ -902,13 +902,13 @@ export function OpeningSection({
                 01 · Carried Home · Los Baños, 1996
               </p>
               <h1
-                className="mt-4 font-display text-[clamp(2.75rem,4.8vw,4.75rem)] font-normal leading-[1.01] tracking-[-0.03em] text-[#111111]"
+                className="mt-4 font-display text-[clamp(2.75rem,4.8vw,4.75rem)] font-normal leading-[1.01] tracking-[-0.03em] text-[#1E1310]"
                 style={{ textWrap: 'balance' }}
               >
                 The Red Box
-                <span className="block font-light italic text-[#111111]/85">of Los Baños</span>
+                <span className="block font-normal italic text-[#1E1310]/85">of Los Baños</span>
               </h1>
-              <p className="mt-6 max-w-sm text-[15px] leading-[1.68] text-[#575754]">
+              <p className="mt-6 max-w-sm text-[15px] leading-[1.68] text-[#5C4D48]">
                 Before the lid even lifts, Los Baños knows what is inside. Rigid red board. Keep
                 refrigerated. Carried home from one generation to the next.
               </p>
@@ -917,7 +917,7 @@ export function OpeningSection({
                 <div
                   ref={act2ScrollCueRef}
                   data-testid="opening-scroll-cue"
-                  className="inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.12em] text-[#111111] will-change-transform"
+                  className="inline-flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.12em] text-[#1E1310] will-change-transform"
                 >
                   <span>Scroll to begin the story</span>
                   <ArrowDown className="h-3.5 w-3.5 animate-bounce text-[#C4161C]" aria-hidden="true" />
@@ -928,7 +928,7 @@ export function OpeningSection({
                   data-testid="opening-replay-film-btn"
                   data-cursor="magnetic"
                   onClick={handleReplayFilm}
-                  className="inline-flex min-h-[36px] items-center gap-1.5 rounded-[2px] border border-black/16 bg-[#F9F9F7] px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#111111] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
+                  className="inline-flex min-h-[36px] items-center gap-1.5 rounded-[2px] border border-black/16 bg-[#FAF7F2] px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#1E1310] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
                 >
                   <RotateCcw className="h-3 w-3" aria-hidden="true" />
                   <span>Replay 20s Film</span>
@@ -978,7 +978,7 @@ export function OpeningSection({
                 style={{ textWrap: 'balance' }}
               >
                 Every Celebration
-                <span className="block font-light italic text-white/95">Has a Name.</span>
+                <span className="block font-normal italic text-white/95">Has a Name.</span>
               </h2>
               <p className="mt-6 max-w-sm text-[15px] leading-[1.68] text-white/88">
                 8” Heart Choco Delight. Glossy chocolate ganache, piped icing rosettes, and nearly
@@ -1024,7 +1024,7 @@ export function OpeningSection({
         </div>
 
         {/* Permanent Bottom Architectural Folio + Progress Hairline */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-30 border-t border-black/10 bg-white/90 px-10 py-3 text-[#111111] backdrop-blur-xs transition-colors duration-300 group-data-[tone=red]/stage:border-white/20 group-data-[tone=red]/stage:bg-[#BA0F18]/90 group-data-[tone=red]/stage:text-white xl:px-14">
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-30 border-t border-black/10 bg-white/90 px-10 py-3 text-[#1E1310] backdrop-blur-xs transition-colors duration-300 group-data-[tone=red]/stage:border-white/20 group-data-[tone=red]/stage:bg-[#BA0F18]/90 group-data-[tone=red]/stage:text-white xl:px-14">
           <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 font-mono text-[10px] tracking-[0.12em] uppercase">
             <div ref={stagePhaseLabelRef}>01 · Carried Home · The Red Box</div>
             <span className="tabular-nums opacity-75">14°10′N · 121°14′E</span>
@@ -1087,7 +1087,7 @@ export function OpeningSection({
         {/* Mobile Stage 2 Plate 01: Closed Red Box */}
         <div
           data-mobile-act="closed-box"
-          className="absolute inset-0 flex flex-col justify-center bg-white px-5 pt-[72px] pb-6 text-[#111111] sm:px-8"
+          className="absolute inset-0 flex flex-col justify-center bg-white px-5 pt-[72px] pb-6 text-[#1E1310] sm:px-8"
         >
           <div className="mx-auto max-w-[720px]">
             <div className="flex flex-wrap items-center justify-between gap-3">
@@ -1103,14 +1103,14 @@ export function OpeningSection({
                 type="button"
                 data-testid="opening-mobile-replay-btn"
                 onClick={handleReplayFilm}
-                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-[2px] border border-black/15 bg-[#F9F9F7] px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.11em] text-[#111111] motion-reduce:hidden"
+                className="inline-flex min-h-[38px] items-center gap-1.5 rounded-[2px] border border-black/15 bg-[#FAF7F2] px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.11em] text-[#1E1310] motion-reduce:hidden"
               >
                 <RotateCcw className="h-3 w-3" aria-hidden="true" />
                 <span>Replay 20s Film</span>
               </button>
             </div>
 
-            <h1 className="mt-4 font-display text-[clamp(2.35rem,9vw,3.5rem)] font-normal leading-[1.03] tracking-[-0.03em] text-[#111111]">
+            <h1 className="mt-4 font-display text-[clamp(2.35rem,9vw,3.5rem)] font-normal leading-[1.03] tracking-[-0.03em] text-[#1E1310]">
               <span className="block overflow-hidden pb-1">
                 <span data-mobile-heading className="block will-change-transform">
                   The Red Box
@@ -1119,7 +1119,7 @@ export function OpeningSection({
               <span className="block overflow-hidden pb-1">
                 <span
                   data-mobile-heading
-                  className="block font-light italic text-[#111111]/85 will-change-transform"
+                  className="block font-normal italic text-[#1E1310]/85 will-change-transform"
                 >
                   of Los Baños
                 </span>
@@ -1128,7 +1128,7 @@ export function OpeningSection({
 
             <div
               data-mobile-aperture
-              className="mt-5 overflow-hidden border border-black/10 bg-white will-change-[clip-path,opacity]"
+              className="mt-5 overflow-hidden border border-kraft bg-white will-change-[clip-path,opacity]"
             >
               <img
                 data-mobile-media
@@ -1142,7 +1142,7 @@ export function OpeningSection({
 
             <p
               data-mobile-copy
-              className="mt-6 text-[15px] leading-[1.68] text-[#575754] will-change-transform"
+              className="mt-6 text-[15px] leading-[1.68] text-[#5C4D48] will-change-transform"
             >
               Before the lid even lifts, Los Baños knows what is inside. Rigid red board. Keep
               refrigerated. Carried home from one generation to the next.
@@ -1150,7 +1150,7 @@ export function OpeningSection({
 
             <div
               data-mobile-copy
-              className="mt-5 flex items-center justify-between border-t border-black/10 pt-4 font-mono text-[11px] uppercase tracking-[0.11em] text-[#111111]"
+              className="mt-5 flex items-center justify-between border-t border-black/10 pt-4 font-mono text-[11px] uppercase tracking-[0.11em] text-[#1E1310]"
             >
               <span>Scroll to begin the story</span>
               <ArrowDown className="h-3.5 w-3.5 text-[#C4161C]" aria-hidden="true" />
@@ -1190,7 +1190,7 @@ export function OpeningSection({
               <span className="block overflow-hidden pb-1">
                 <span
                   data-mobile-heading
-                  className="block font-light italic text-white/95 will-change-transform"
+                  className="block font-normal italic text-white/95 will-change-transform"
                 >
                   Has a Name.
                 </span>

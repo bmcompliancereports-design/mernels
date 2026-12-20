@@ -16,11 +16,11 @@ import { ensureMotionPlugins, scheduleScrollRefresh } from '../lib/motion';
 
 type Palette = { bg: string; fg: string; muted: string; accent: string; rule: string };
 
-const PAPER: Palette = { bg: '#F9F9F7', fg: '#111111', muted: '#4A4A47', accent: '#B3141A', rule: 'rgba(17,17,17,0.16)' };
-const WARM: Palette = { bg: '#F2ECE3', fg: '#111111', muted: '#4A4A47', accent: '#A51117', rule: 'rgba(17,17,17,0.16)' };
-const RED: Palette = { bg: '#C4161C', fg: '#FFFFFF', muted: 'rgba(255,255,255,0.92)', accent: '#FFE3C2', rule: 'rgba(255,255,255,0.35)' };
-const INK: Palette = { bg: '#111111', fg: '#F9F9F7', muted: '#CFCFC9', accent: '#F49A8F', rule: 'rgba(249,249,247,0.22)' };
-const DEEP: Palette = { bg: '#8E0E13', fg: '#FFFFFF', muted: 'rgba(255,255,255,0.92)', accent: '#FFE3C2', rule: 'rgba(255,255,255,0.32)' };
+const PAPER: Palette = { bg: '#FAF7F2', fg: '#1E1310', muted: '#5C4D48', accent: '#C4161C', rule: 'rgba(30,19,16,0.16)' };
+const WARM: Palette = { bg: '#F2EBE0', fg: '#1E1310', muted: '#5C4D48', accent: '#8E0E13', rule: 'rgba(30,19,16,0.16)' };
+const RED: Palette = { bg: '#C4161C', fg: '#FFFFFF', muted: 'rgba(255,255,255,0.92)', accent: '#FDEFD9', rule: 'rgba(255,255,255,0.35)' };
+const INK: Palette = { bg: '#1E1310', fg: '#FAF7F2', muted: '#CFCFC9', accent: '#F76E73', rule: 'rgba(250,247,242,0.22)' };
+const DEEP: Palette = { bg: '#8E0E13', fg: '#FFFFFF', muted: 'rgba(255,255,255,0.92)', accent: '#FDEFD9', rule: 'rgba(255,255,255,0.32)' };
 
 interface Scene {
   id: string;
@@ -362,7 +362,7 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
           <div className="pointer-events-none flex flex-col justify-start pb-4 lg:col-span-5 lg:row-start-1 lg:justify-center lg:pb-0">
             <span
               ref={numberRef}
-              className="block font-display leading-[0.82] font-light tracking-[-0.055em] tabular-nums"
+              className="block font-display leading-[0.82] font-normal tracking-[-0.055em] tabular-nums"
               style={{ fontSize: 'clamp(4rem, 19vw, 15.5rem)', fontVariationSettings: '"opsz" 144' }}
               aria-hidden="true"
             >
@@ -399,11 +399,11 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
                     <div className="absolute inset-0 flex items-center justify-center gap-3 sm:gap-6">
                       <figure data-left className="h-full w-[44%] max-w-[300px] bg-white p-2 shadow-[0_30px_60px_-25px_rgba(0,0,0,0.6)] sm:p-3">
                         <img src={scene.image} alt="Portrait of Merle Mendoza Balicao" className="h-[86%] w-full object-cover object-top" loading="eager" decoding="async" />
-                        <figcaption className="mt-1.5 font-mono text-[10px] leading-tight uppercase tracking-[0.12em] text-[#111111] sm:text-[10px]">Merle Mendoza Balicao</figcaption>
+                        <figcaption className="mt-1.5 font-mono text-[10px] leading-tight uppercase tracking-[0.12em] text-[#1E1310] sm:text-[10px]">Merle Mendoza Balicao</figcaption>
                       </figure>
                       <figure data-right className="h-full w-[44%] max-w-[300px] bg-white p-2 shadow-[0_30px_60px_-25px_rgba(0,0,0,0.6)] sm:p-3">
                         <img src={NELSON_PORTRAIT} alt="Portrait of Nelson Balicao" className="h-[86%] w-full object-cover object-top" loading="eager" decoding="async" />
-                        <figcaption className="mt-1.5 font-mono text-[10px] leading-tight uppercase tracking-[0.12em] text-[#111111] sm:text-[10px]">Nelson Balicao</figcaption>
+                        <figcaption className="mt-1.5 font-mono text-[10px] leading-tight uppercase tracking-[0.12em] text-[#1E1310] sm:text-[10px]">Nelson Balicao</figcaption>
                       </figure>
                     </div>
                   )}
@@ -417,10 +417,10 @@ export function GoldenStorySection({ onOpenFoundersStory }: { onOpenFoundersStor
                   <h3 className="font-display text-[clamp(1.85rem,7vw,3.6rem)] leading-[1.02] font-normal tracking-[-0.035em]">
                     <Words text={scene.headline} />
                   </h3>
-                  <p data-fade className="hidden max-w-[34rem] text-[15px] leading-[1.6] sm:block lg:text-base" style={{ color: 'var(--gs-muted)' }}>
+                  <p data-fade className="hidden max-w-[34rem] text-[16px] leading-[1.6] sm:block lg:text-[17px]" style={{ color: 'var(--gs-muted)' }}>
                     {scene.body}
                   </p>
-                  <p data-fade className="text-[14px] leading-[1.55] sm:hidden" style={{ color: 'var(--gs-muted)' }}>
+                  <p data-fade className="text-[16px] leading-[1.5] sm:hidden" style={{ color: 'var(--gs-muted)' }}>
                     {scene.bodyShort}
                   </p>
                   {scene.plate === 'diptych' && (

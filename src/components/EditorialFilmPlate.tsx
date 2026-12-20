@@ -68,7 +68,7 @@ export function EditorialFilmPlate() {
     <section
       ref={scopeRef}
       aria-label="Reserved Editorial Film Plate"
-      className="relative border-t border-black/10 bg-[#F9F9F7] py-20 text-[#111111] lg:py-28"
+      className="relative border-t border-black/10 bg-[#FAF7F2] py-20 text-[#1E1310] lg:py-28"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-wrap items-end justify-between gap-6 pb-8">
@@ -76,13 +76,13 @@ export function EditorialFilmPlate() {
             <div className="overflow-hidden">
               <p
                 data-film-heading-line
-                className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754] will-change-transform"
+                className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48] will-change-transform"
               >
                 Editorial Film Plate · Reserved Feature Slot
               </p>
             </div>
             <h2
-              className="mt-2 font-display text-[clamp(1.75rem,3vw,2.75rem)] font-normal leading-[1.1] tracking-[-0.02em] text-[#111111]"
+              className="mt-2 font-display text-[clamp(1.75rem,3vw,2.75rem)] font-normal leading-[1.1] tracking-[-0.02em] text-[#1E1310]"
               style={{ textWrap: 'balance' }}
             >
               <span className="block overflow-hidden pb-1">
@@ -92,7 +92,7 @@ export function EditorialFilmPlate() {
               </span>
             </h2>
           </div>
-          <p className="font-mono text-xs tabular-nums text-[#575754]">
+          <p className="font-mono text-xs tabular-nums text-[#5C4D48]">
             Aspect 16:9 · Reserved for Upcoming Promotional Film
           </p>
         </div>
@@ -116,28 +116,28 @@ export function EditorialFilmPlate() {
               aria-hidden="true"
               className="pointer-events-none absolute inset-4 border border-black/10 transition-all duration-500 ease-out group-hover:inset-6 group-hover:border-[#C4161C]/55 sm:inset-8 sm:group-hover:inset-10"
             >
-              <span className="absolute top-2.5 left-3 font-mono text-[10px] tracking-[0.14em] uppercase text-[#575754] bg-white/88 px-2 py-0.5">
+              <span className="absolute top-2.5 left-3 font-mono text-[10px] tracking-[0.14em] uppercase text-[#5C4D48] bg-white/88 px-2 py-0.5">
                 16:9 · Studio Plate
               </span>
               <span className="absolute top-2.5 right-3 font-mono text-[10px] tracking-[0.14em] uppercase text-[#C4161C] bg-white/88 px-2 py-0.5">
                 Film Slot Reserved
               </span>
-              <span className="absolute bottom-2.5 left-3 font-mono text-[10px] tracking-[0.12em] text-[#575754] bg-white/88 px-2 py-0.5">
+              <span className="absolute bottom-2.5 left-3 font-mono text-[10px] tracking-[0.12em] text-[#5C4D48] bg-white/88 px-2 py-0.5">
                 Los Baños, Laguna
               </span>
-              <span className="absolute bottom-2.5 right-3 font-mono text-[10px] tracking-[0.12em] tabular-nums text-[#575754] bg-white/88 px-2 py-0.5">
+              <span className="absolute bottom-2.5 right-3 font-mono text-[10px] tracking-[0.12em] tabular-nums text-[#5C4D48] bg-white/88 px-2 py-0.5">
                 00:00:00
               </span>
             </div>
           </div>
         </BoxAperture>
 
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-4 text-xs text-[#575754]">
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-4 text-xs text-[#5C4D48]">
           <p className="max-w-xl">
             This 16:9 Red-Box Aperture plate is intentionally reserved for the upcoming
             Mer-Nel’s promotional film without disrupting the monograph layout.
           </p>
-          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#111111]">
+          <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#1E1310]">
             Ready for Feature Reel
           </span>
         </div>

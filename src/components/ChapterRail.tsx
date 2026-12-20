@@ -76,14 +76,14 @@ export function ChapterRail() {
               aria-current={isActive ? 'location' : undefined}
               className="group relative flex items-center justify-end py-1 text-[11px] font-mono tabular-nums"
             >
-              <span className="pointer-events-none absolute right-6 whitespace-nowrap rounded-[2px] border border-black/12 bg-white/95 px-2 py-0.5 text-[#111111] opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span className="pointer-events-none absolute right-6 whitespace-nowrap rounded-[2px] border border-black/12 bg-white/95 px-2 py-0.5 text-[#1E1310] opacity-0 transition-opacity duration-150 group-hover:opacity-100 group-focus-visible:opacity-100">
                 {ch.num} · {ch.label}
               </span>
               <span
                 className={`block h-[2px] transition-all duration-200 origin-right ${
                   isActive
                     ? 'w-5 bg-[#C4161C] ring-1 ring-white/80'
-                    : 'w-2.5 bg-black/35 group-hover:w-4 group-hover:bg-[#111111]'
+                    : 'w-2.5 bg-black/35 group-hover:w-4 group-hover:bg-[#1E1310]'
                 }`}
               />
             </a>

@@ -89,7 +89,7 @@ export function Header({
         <a
           href="#opening"
           onClick={(e) => handleNavClick(e, '#opening')}
-          className="font-display text-xl font-medium tracking-[-0.02em] text-[#111111] whitespace-nowrap shrink-0 transition-colors hover:text-[#C4161C]"
+          className="font-display text-xl font-medium tracking-[-0.02em] text-[#1E1310] whitespace-nowrap shrink-0 transition-colors hover:text-[#C4161C]"
         >
           Mer-Nel’s
         </a>
@@ -97,14 +97,14 @@ export function Header({
         {/* Zone 2: Clean single-line text navigation links */}
         <nav
           aria-label="Monograph chapters"
-          className="hidden lg:flex items-center gap-5 text-[13px] font-medium tracking-[0.01em] text-[#575754]"
+          className="hidden lg:flex items-center gap-5 text-[13px] font-medium tracking-[0.01em] text-[#5C4D48]"
         >
           {NAV_ITEMS.map((item) => (
             <a
               key={item.href}
               href={item.href}
               onClick={(e) => handleNavClick(e, item.href)}
-              className="whitespace-nowrap shrink-0 py-1 transition-colors hover:text-[#111111] hover:underline underline-offset-4 decoration-[#C4161C]"
+              className="whitespace-nowrap shrink-0 py-1 transition-colors hover:text-[#1E1310] hover:underline underline-offset-4 decoration-[#C4161C]"
             >
               {item.label}
             </a>
@@ -118,7 +118,7 @@ export function Header({
               type="button"
               data-cursor="magnetic"
               onClick={() => onReturnToStory()}
-              className="hidden sm:inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-[2px] border border-black/18 bg-white px-3.5 py-2 text-xs font-medium tracking-[0.02em] text-[#111111] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] will-change-transform"
+              className="hidden sm:inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-[2px] border border-black/18 bg-white px-3.5 py-2 text-xs font-medium tracking-[0.02em] text-[#1E1310] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] will-change-transform"
             >
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Return to Story</span>
@@ -128,7 +128,7 @@ export function Header({
               type="button"
               data-cursor="magnetic"
               onClick={onOpenPriceList}
-              className="hidden sm:inline-flex min-h-[38px] items-center justify-center rounded-[2px] border border-black/18 bg-white px-3.5 py-2 text-xs font-medium tracking-[0.02em] text-[#111111] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] will-change-transform"
+              className="hidden sm:inline-flex min-h-[38px] items-center justify-center rounded-[2px] border border-black/18 bg-white px-3.5 py-2 text-xs font-medium tracking-[0.02em] text-[#1E1310] whitespace-nowrap shrink-0 transition-colors hover:border-[#C4161C] hover:text-[#C4161C] will-change-transform"
             >
               21-Cake Price List
             </button>
@@ -139,7 +139,7 @@ export function Header({
             data-cursor="magnetic"
             onClick={onJumpToConfigurator}
             data-testid="header-order-cta"
-            className="inline-flex min-h-[44px] sm:min-h-[38px] items-center justify-center rounded-[2px] bg-[#C4161C] px-4 py-2 text-xs font-medium tracking-[0.02em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#A51117] will-change-transform"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-[2px] bg-[#C4161C] px-5 py-2 text-[15px] font-bold tracking-[0.02em] text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#8E0E13] will-change-transform"
           >
             Order
           </button>
@@ -149,7 +149,7 @@ export function Header({
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-[2px] border border-black/12 text-[#111111] lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-[2px] border border-black/12 text-[#1E1310] lg:hidden"
           >
             {mobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -168,10 +168,10 @@ export function Header({
                 <a
                   href={item.href}
                   onClick={(e) => handleNavClick(e, item.href)}
-                  className="flex min-h-[44px] items-center justify-between text-sm font-medium text-[#111111]"
+                  className="flex min-h-[44px] items-center justify-between text-sm font-medium text-[#1E1310]"
                 >
                   <span>{item.label}</span>
-                  <span className="font-mono text-[11px] text-[#575754]">↗</span>
+                  <span className="font-mono text-[11px] text-[#5C4D48]">↗</span>
                 </a>
               </li>
             ))}
@@ -185,7 +185,7 @@ export function Header({
                   setMobileMenuOpen(false);
                   onReturnToStory();
                 }}
-                className="flex min-h-[44px] w-full items-center justify-center rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-sm font-medium text-[#111111]"
+                className="flex min-h-[44px] w-full items-center justify-center rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-sm font-medium text-[#1E1310]"
               >
                 ← Return to Story
               </button>
@@ -196,7 +196,7 @@ export function Header({
                   setMobileMenuOpen(false);
                   onOpenPriceList();
                 }}
-                className="flex min-h-[44px] w-full items-center justify-center rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-sm font-medium text-[#111111]"
+                className="flex min-h-[44px] w-full items-center justify-center rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-sm font-medium text-[#1E1310]"
               >
                 View Full 21-Cake Price List →
               </button>

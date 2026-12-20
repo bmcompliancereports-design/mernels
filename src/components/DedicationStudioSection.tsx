@@ -487,7 +487,7 @@ export function DedicationStudioSection({
       ref={scopeRef}
       id="dedication-studio"
       aria-label="Chapter 04: The Dedication Studio — Write It in Icing"
-      className="relative overflow-x-clip bg-[#F9F9F7] py-20 text-[#111111] lg:py-32"
+      className="relative overflow-x-clip bg-[#FAF7F2] py-20 text-[#1E1310] lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         {/* Chapter 05 Editorial Header */}
@@ -503,7 +503,7 @@ export function DedicationStudioSection({
 
           <div className="mt-3 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
-              <h2 className="font-display text-[clamp(2.35rem,4.5vw,4.2rem)] font-normal leading-[1.1] tracking-[-0.025em] text-[#111111]">
+              <h2 className="font-display text-[clamp(2.35rem,4.5vw,4.2rem)] font-normal leading-[1.1] tracking-[-0.025em] text-[#1E1310]">
                 <span className="block overflow-hidden pb-2 -mb-2">
                   <span
                     data-dedication-heading-line
@@ -527,7 +527,7 @@ export function DedicationStudioSection({
               <div className="overflow-hidden">
                 <p
                   data-dedication-heading-line
-                  className="text-[14px] leading-[1.7] text-[#575754] will-change-transform"
+                  className="text-[14px] leading-[1.7] text-[#5C4D48] will-change-transform"
                 >
                   Type any greeting below and watch it piped onto our 9×13 chocolate cake.
                 </p>
@@ -553,14 +553,14 @@ export function DedicationStudioSection({
               <BoxAperture
                 tickTone="red"
                 tickSize={14}
-                innerClassName="border border-black/10 bg-white"
+                innerClassName="border border-kraft bg-white"
               >
                 {/* Studio Plate Top Readout Bar */}
-                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-black/10 bg-[#F9F9F7] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-b border-black/10 bg-[#FAF7F2] px-5 py-3.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
                   <span>9×13” Rectangle Choco Classic · Top-Down Plate</span>
                   <span
                     data-testid="dedication-stage-status"
-                    className="tabular-nums text-[#111111]"
+                    className="tabular-nums text-[#1E1310]"
                   >
                     {pipedState
                       ? `Piped · ${activePipedSwatch.label}`
@@ -723,7 +723,7 @@ export function DedicationStudioSection({
                 </div>
 
                 {/* Plate Footer Metadata */}
-                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-black/10 bg-[#F9F9F7] px-5 py-3 font-mono text-[10px] uppercase tracking-[0.13em] text-[#575754]">
+                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-black/10 bg-[#FAF7F2] px-5 py-3 font-mono text-[10px] uppercase tracking-[0.13em] text-[#5C4D48]">
                   <span>Glossy Chocolate Ganache · Hand-Piped Buttercream</span>
                   <span>Keep Refrigerated</span>
                 </div>
@@ -746,7 +746,7 @@ export function DedicationStudioSection({
                     <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#C4161C]">
                       Heritage Connection · {pipedState.meaning.eraTag}
                     </p>
-                    <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.13em] text-[#575754]">
+                    <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.13em] text-[#5C4D48]">
                       <span
                         aria-hidden="true"
                         className="inline-block h-2.5 w-2.5 rounded-full border border-black/25"
@@ -758,7 +758,7 @@ export function DedicationStudioSection({
 
                   <h3
                     data-testid="dedication-meaning-title"
-                    className="mt-5 font-display text-[clamp(1.45rem,2.3vw,2rem)] font-normal leading-[1.2] tracking-[-0.018em] text-[#111111]"
+                    className="mt-5 font-display text-[clamp(1.45rem,2.3vw,2rem)] font-normal leading-[1.2] tracking-[-0.018em] text-[#1E1310]"
                     style={{ textWrap: 'balance' }}
                   >
                     {pipedState.meaning.title}
@@ -773,7 +773,7 @@ export function DedicationStudioSection({
 
                   {/* Seamless Web-App Flow Handoff to Chapter 06 Configurator */}
                   <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-black/10 pt-5">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#575754]">
+                    <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#5C4D48]">
                       Auto-selects 9×13” Rectangle Classic in Demo Pickup
                     </p>
                     <button
@@ -781,7 +781,7 @@ export function DedicationStudioSection({
                       data-cursor="magnetic"
                       data-testid="carry-dedication-cta"
                       onClick={handleCarryToConfigurator}
-                      className="inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-[2px] bg-[#111111] px-5 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-white transition-colors duration-300 hover:bg-[#C4161C] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
+                      className="inline-flex min-h-[46px] items-center justify-center gap-2.5 rounded-[2px] bg-[#1E1310] px-5 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-white transition-colors duration-300 hover:bg-[#C4161C] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
                     >
                       <span>Carry This Dedication to Order &amp; Pickup →</span>
                     </button>
@@ -800,10 +800,10 @@ export function DedicationStudioSection({
             >
               {/* 01 · Quick Occasion Inspiration Shortcuts */}
               <div>
-                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754]">
+                <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48]">
                   01 · Quick Occasion Inspiration
                 </p>
-                <p className="mt-1 text-[13px] text-[#575754]">
+                <p className="mt-1 text-[13px] text-[#5C4D48]">
                   Choose a starting line or overwrite freely with any custom words.
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
@@ -819,7 +819,7 @@ export function DedicationStudioSection({
                         className={`min-h-[38px] rounded-[2px] border px-3 py-1.5 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
                           isMatching
                             ? 'border-[#C4161C] bg-[#C4161C] text-white'
-                            : 'border-black/15 bg-white text-[#111111] hover:border-[#C4161C] hover:text-[#C4161C]'
+                            : 'border-black/15 bg-white text-[#1E1310] hover:border-[#C4161C] hover:text-[#C4161C]'
                         }`}
                       >
                         {chip.label}
@@ -834,11 +834,11 @@ export function DedicationStudioSection({
                 <div className="flex items-baseline justify-between gap-3">
                   <label
                     htmlFor="dedication-line-1"
-                    className="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754]"
+                    className="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48]"
                   >
                     02 · Line 1 — Greeting / Occasion
                   </label>
-                  <span className="font-mono text-[11px] tabular-nums text-[#575754]">
+                  <span className="font-mono text-[11px] tabular-nums text-[#5C4D48]">
                     {draftLine1.length}/{DEDICATION_LINE1_MAX}
                   </span>
                 </div>
@@ -852,7 +852,7 @@ export function DedicationStudioSection({
                     if (formError) setFormError(null);
                   }}
                   placeholder="e.g., Happy Graduation! or Happy 60th Birthday"
-                  className="mt-2 block min-h-[48px] w-full rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-[15px] text-[#111111] placeholder:text-black/35 transition-colors focus:border-[#C4161C]"
+                  className="mt-2 block min-h-[48px] w-full rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-[15px] text-[#1E1310] placeholder:text-black/35 transition-colors focus:border-[#C4161C]"
                 />
               </div>
 
@@ -861,11 +861,11 @@ export function DedicationStudioSection({
                 <div className="flex items-baseline justify-between gap-3">
                   <label
                     htmlFor="dedication-line-2"
-                    className="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754]"
+                    className="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48]"
                   >
                     03 · Line 2 — Name / Personal Dedication
                   </label>
-                  <span className="font-mono text-[11px] tabular-nums text-[#575754]">
+                  <span className="font-mono text-[11px] tabular-nums text-[#5C4D48]">
                     {draftLine2.length}/{DEDICATION_LINE2_MAX}
                   </span>
                 </div>
@@ -879,13 +879,13 @@ export function DedicationStudioSection({
                     if (formError) setFormError(null);
                   }}
                   placeholder={draftLine2Placeholder}
-                  className="mt-2 block min-h-[48px] w-full rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-[15px] text-[#111111] placeholder:text-black/35 transition-colors focus:border-[#C4161C]"
+                  className="mt-2 block min-h-[48px] w-full rounded-[2px] border border-black/18 bg-white px-4 py-2.5 text-[15px] text-[#1E1310] placeholder:text-black/35 transition-colors focus:border-[#C4161C]"
                 />
               </div>
 
               {/* 04 · Authentic Mer-Nel's Piped Icing Color Selector */}
               <fieldset className="mt-7">
-                <legend className="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754]">
+                <legend className="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48]">
                   04 · Piped Buttercream Color
                 </legend>
                 <div className="mt-3 grid grid-cols-2 gap-2.5">
@@ -911,7 +911,7 @@ export function DedicationStudioSection({
                             border: `1.5px solid ${swatch.swatchBorder}`,
                           }}
                         />
-                        <span className="truncate text-xs font-medium text-[#111111]">
+                        <span className="truncate text-xs font-medium text-[#1E1310]">
                           {swatch.label}
                         </span>
                       </button>
@@ -935,7 +935,7 @@ export function DedicationStudioSection({
                   type="submit"
                   data-cursor="magnetic"
                   data-testid="pipe-message-cta"
-                  className="inline-flex min-h-[50px] flex-1 items-center justify-center gap-2 rounded-[2px] bg-[#C4161C] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.15em] text-white transition-colors duration-300 hover:bg-[#A51117] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
+                  className="inline-flex min-h-[50px] flex-1 items-center justify-center gap-2 rounded-[2px] bg-[#C4161C] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.15em] text-white transition-colors duration-300 hover:bg-[#8E0E13] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4161C]"
                 >
                   <span>Pipe Message on Cake →</span>
                 </button>
@@ -943,14 +943,14 @@ export function DedicationStudioSection({
                 <button
                   type="button"
                   onClick={handleClearCake}
-                  className="inline-flex min-h-[46px] items-center justify-center px-3 py-2 font-mono text-[11px] uppercase tracking-[0.13em] text-[#575754] underline-offset-4 transition-colors hover:text-[#111111] hover:underline whitespace-nowrap shrink-0"
+                  className="inline-flex min-h-[46px] items-center justify-center px-3 py-2 font-mono text-[11px] uppercase tracking-[0.13em] text-[#5C4D48] underline-offset-4 transition-colors hover:text-[#1E1310] hover:underline whitespace-nowrap shrink-0"
                 >
                   Clear Cake
                 </button>
               </div>
 
               {/* Subtle Archival Note */}
-              <p className="mt-6 text-[12px] leading-relaxed text-[#575754]">
+              <p className="mt-6 text-[12px] leading-relaxed text-[#5C4D48]">
                 Piped lettering is rendered on demand to preview how your custom dedication rests
                 on Mer-Nel’s classic 9×13 glossy chocolate ganache.
               </p>

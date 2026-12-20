@@ -70,7 +70,7 @@ export function CakeStudyPlate({
           y1="120"
           x2="340"
           y2="120"
-          stroke="#111111"
+          stroke="#1E1310"
           strokeOpacity="0.08"
           strokeWidth="0.75"
           strokeDasharray="3 5"
@@ -80,7 +80,7 @@ export function CakeStudyPlate({
           y1="16"
           x2="180"
           y2="224"
-          stroke="#111111"
+          stroke="#1E1310"
           strokeOpacity="0.08"
           strokeWidth="0.75"
           strokeDasharray="3 5"
@@ -127,9 +127,9 @@ export function CakeStudyPlate({
             <circle cx="180" cy="120" r="14" stroke={secondary} strokeWidth="1.05" strokeOpacity="0.78" />
             <circle cx="164" cy="128" r="9" stroke={accent} strokeWidth="0.9" strokeOpacity="0.65" />
             <circle cx="196" cy="126" r="9" stroke={accent} strokeWidth="0.9" strokeOpacity="0.65" />
-            <line x1="98" y1="214" x2="262" y2="214" stroke="#111111" strokeOpacity="0.35" strokeWidth="0.75" />
-            <line x1="98" y1="209" x2="98" y2="219" stroke="#111111" strokeOpacity="0.35" strokeWidth="0.75" />
-            <line x1="262" y1="209" x2="262" y2="219" stroke="#111111" strokeOpacity="0.35" strokeWidth="0.75" />
+            <line x1="98" y1="214" x2="262" y2="214" stroke="#1E1310" strokeOpacity="0.35" strokeWidth="0.75" />
+            <line x1="98" y1="209" x2="98" y2="219" stroke="#1E1310" strokeOpacity="0.35" strokeWidth="0.75" />
+            <line x1="262" y1="209" x2="262" y2="219" stroke="#1E1310" strokeOpacity="0.35" strokeWidth="0.75" />
           </g>
         )}
 
@@ -162,9 +162,9 @@ export function CakeStudyPlate({
             <circle cx="92" cy="166" r="9" stroke={secondary} strokeWidth="1" />
             <circle cx="268" cy="166" r="9" stroke={secondary} strokeWidth="1" />
             <rect x="128" y="96" width="104" height="48" stroke={accent} strokeWidth="0.8" strokeOpacity="0.45" />
-            <line x1="64" y1="212" x2="296" y2="212" stroke="#111111" strokeOpacity="0.35" strokeWidth="0.75" />
-            <line x1="64" y1="207" x2="64" y2="217" stroke="#111111" strokeOpacity="0.35" strokeWidth="0.75" />
-            <line x1="296" y1="207" x2="296" y2="217" stroke="#111111" strokeOpacity="0.35" strokeWidth="0.75" />
+            <line x1="64" y1="212" x2="296" y2="212" stroke="#1E1310" strokeOpacity="0.35" strokeWidth="0.75" />
+            <line x1="64" y1="207" x2="64" y2="217" stroke="#1E1310" strokeOpacity="0.35" strokeWidth="0.75" />
+            <line x1="296" y1="207" x2="296" y2="217" stroke="#1E1310" strokeOpacity="0.35" strokeWidth="0.75" />
           </g>
         )}
 
@@ -211,7 +211,7 @@ export function CakeStudyPlate({
       </svg>
 
       {!compact && (
-        <span className="mt-2 font-mono text-[10px] tracking-[0.12em] uppercase text-[#575754]">
+        <span className="mt-2 font-mono text-[10px] tracking-[0.12em] uppercase text-[#5C4D48]">
           Studio Plate · {cake.sizeLabel}
         </span>
       )}

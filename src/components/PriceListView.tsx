@@ -137,23 +137,23 @@ export function PriceListView({
   return (
     <div
       data-testid="price-list-view"
-      className="min-h-screen bg-white pt-14 text-[#111111]"
+      className="min-h-screen bg-white pt-14 text-[#1E1310]"
     >
       {/* Top Swiss Editorial Index Header */}
-      <section className="border-b border-black/10 bg-[#F9F9F7] py-12 lg:py-16">
+      <section className="border-b border-black/10 bg-[#FAF7F2] py-12 lg:py-16">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <button
               type="button"
               data-cursor="magnetic"
               onClick={onReturnToStory}
-              className="inline-flex min-h-[42px] items-center gap-2 rounded-[2px] border border-black/16 bg-white px-4 py-2 text-xs font-medium text-[#111111] transition-colors hover:border-[#C4161C] hover:text-[#C4161C] will-change-transform"
+              className="inline-flex min-h-[42px] items-center gap-2 rounded-[2px] border border-black/16 bg-white px-4 py-2 text-xs font-medium text-[#1E1310] transition-colors hover:border-[#C4161C] hover:text-[#C4161C] will-change-transform"
             >
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Return to Story</span>
             </button>
 
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#575754]">
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#5C4D48]">
               Los Baños, Laguna · 21 Documented Cakes
             </p>
           </div>
@@ -163,34 +163,34 @@ export function PriceListView({
               <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#C4161C]">
                 Complete Counter Index · Swiss Editorial Menu
               </p>
-              <h1 className="mt-3 font-display text-[clamp(2.35rem,5vw,4.5rem)] font-normal leading-[1.03] tracking-[-0.03em] text-[#111111]">
+              <h1 className="mt-3 font-display text-[clamp(2.35rem,5vw,4.5rem)] font-normal leading-[1.03] tracking-[-0.03em] text-[#1E1310]">
                 Full 21-Cake Price List
               </h1>
             </div>
             <div className="lg:col-span-4">
-              <p className="text-sm leading-[1.68] text-[#575754]">
+              <p className="text-sm leading-[1.68] text-[#5C4D48]">
                 Structured counter directory covering all twenty-one Mer-Nel’s Cake House formats.
                 Verified Philippine Peso figures appear strictly where documented; unverified
-                items are marked <span className="font-medium text-[#111111]">Inquire / Seasonal</span>.
+                items are marked <span className="font-medium text-[#1E1310]">Inquire / Seasonal</span>.
               </p>
             </div>
           </div>
 
           {/* Quick Size Reference Legend */}
           <div className="mt-10 border-t border-black/10 pt-6">
-            <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754]">
+            <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48]">
               Quick Size Reference Legend
             </p>
             <dl className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
               {QUICK_SIZE_LEGEND.map((item) => (
                 <div
                   key={item.format}
-                  className="border border-black/10 bg-white px-3.5 py-2.5"
+                  className="border border-kraft bg-white px-3.5 py-2.5"
                 >
-                  <dt className="font-mono text-xs font-medium tabular-nums text-[#111111]">
+                  <dt className="font-mono text-xs font-medium tabular-nums text-[#1E1310]">
                     {item.format}
                   </dt>
-                  <dd className="mt-0.5 text-[11px] leading-snug text-[#575754]">{item.note}</dd>
+                  <dd className="mt-0.5 text-[11px] leading-snug text-[#5C4D48]">{item.note}</dd>
                 </div>
               ))}
             </dl>
@@ -219,7 +219,7 @@ export function PriceListView({
                 Search all 21 Mer-Nel’s cakes
               </label>
               <Search
-                className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#575754]"
+                className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#5C4D48]"
                 aria-hidden="true"
               />
               <input
@@ -228,14 +228,14 @@ export function PriceListView({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search by cake name, flavor, or size…"
-                className="min-h-[44px] w-full rounded-[2px] border border-black/18 bg-white py-2.5 pr-9 pl-10 text-sm text-[#111111] placeholder:text-[#575754]/70 focus:border-[#C4161C]"
+                className="min-h-[44px] w-full rounded-[2px] border border-black/18 bg-white py-2.5 pr-9 pl-10 text-sm text-[#1E1310] placeholder:text-[#5C4D48]/70 focus:border-[#C4161C]"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => setSearchQuery('')}
                   aria-label="Clear cake search"
-                  className="absolute top-1/2 right-2.5 inline-flex h-7 w-7 -translate-y-1/2 items-center justify-center text-[#575754] hover:text-[#111111]"
+                  className="absolute top-1/2 right-2.5 inline-flex h-7 w-7 -translate-y-1/2 items-center justify-center text-[#5C4D48] hover:text-[#1E1310]"
                 >
                   <X className="h-3.5 w-3.5" />
                 </button>
@@ -259,7 +259,7 @@ export function PriceListView({
                     className={`min-h-[38px] rounded-[2px] border px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
                       isSelected
                         ? 'border-[#C4161C] bg-[#C4161C] text-white'
-                        : 'border-black/14 bg-white text-[#111111] hover:border-[#C4161C] hover:text-[#C4161C]'
+                        : 'border-black/14 bg-white text-[#1E1310] hover:border-[#C4161C] hover:text-[#C4161C]'
                     }`}
                   >
                     {category}
@@ -274,7 +274,7 @@ export function PriceListView({
             <CardstockGrain opacity={0.04} />
           </div>
 
-          <div className="mt-4 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.1em] text-[#575754]">
+          <div className="mt-4 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.1em] text-[#5C4D48]">
             <span aria-live="polite" className="tabular-nums">
               {filteredCakes.length} of {cakes.length} Cakes Listed
             </span>
@@ -288,7 +288,7 @@ export function PriceListView({
             className="mt-4 border-t border-black/15"
           >
             {/* Desktop column headers */}
-            <div className="hidden grid-cols-12 items-center gap-4 border-b border-black/15 bg-[#F9F9F7] px-3 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-[#575754] lg:grid">
+            <div className="hidden grid-cols-12 items-center gap-4 border-b border-black/15 bg-[#FAF7F2] px-3 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C4D48] lg:grid">
               <div className="col-span-1">No.</div>
               <div className="col-span-5">Cake &amp; Notes</div>
               <div className="col-span-2">Verified Sizes</div>
@@ -298,7 +298,7 @@ export function PriceListView({
 
             {filteredCakes.length === 0 ? (
               <div className="border-b border-black/10 py-16 text-center">
-                <p className="font-display text-xl text-[#111111]">
+                <p className="font-display text-xl text-[#1E1310]">
                   No cakes match “{searchQuery}”.
                 </p>
                 <button
@@ -307,7 +307,7 @@ export function PriceListView({
                     setSearchQuery('');
                     setActiveCategory('All');
                   }}
-                  className="mt-4 inline-flex min-h-[40px] items-center rounded-[2px] border border-black/15 px-4 py-2 text-xs font-medium text-[#111111] hover:border-[#C4161C] hover:text-[#C4161C]"
+                  className="mt-4 inline-flex min-h-[40px] items-center rounded-[2px] border border-black/15 px-4 py-2 text-xs font-medium text-[#1E1310] hover:border-[#C4161C] hover:text-[#C4161C]"
                 >
                   Reset Filters
                 </button>
@@ -323,31 +323,31 @@ export function PriceListView({
                       key={cake.id}
                       data-testid="price-list-row"
                       onPointerEnter={() => setHoveredCake(cake)}
-                      className="group grid grid-cols-1 items-center gap-4 px-2 py-5 transition-colors hover:bg-[#F9F9F7] sm:px-3 lg:grid-cols-12"
+                      className="group grid grid-cols-1 items-center gap-4 px-2 py-5 transition-colors hover:bg-[#FAF7F2] sm:px-3 lg:grid-cols-12"
                     >
                       {/* Index */}
-                      <div className="hidden font-mono text-xs tabular-nums text-[#575754] lg:col-span-1 lg:block">
+                      <div className="hidden font-mono text-xs tabular-nums text-[#5C4D48] lg:col-span-1 lg:block">
                         {cake.index}
                       </div>
 
                       {/* Thumbnail + Full Name + Description */}
                       <div className="flex items-start gap-4 lg:col-span-5 lg:items-center">
-                        <div className="h-14 w-14 shrink-0 overflow-hidden border border-black/10 bg-white">
+                        <div className="h-14 w-14 shrink-0 overflow-hidden border border-kraft bg-white">
                           <CakeStudyPlate cake={cake} compact />
                         </div>
                         <div className="min-w-0">
                           <div className="flex items-center gap-2">
-                            <span className="font-mono text-[10px] tabular-nums text-[#575754] lg:hidden">
+                            <span className="font-mono text-[10px] tabular-nums text-[#5C4D48] lg:hidden">
                               {cake.index} ·
                             </span>
                             <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#C4161C]">
                               {cake.category}
                             </span>
                           </div>
-                          <h2 className="mt-0.5 font-display text-lg font-normal leading-snug text-[#111111] transition-colors group-hover:text-[#C4161C] sm:text-xl">
+                          <h2 className="mt-0.5 font-display text-lg font-normal leading-snug text-[#1E1310] transition-colors group-hover:text-[#C4161C] sm:text-xl">
                             {cake.name}
                           </h2>
-                          <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[#575754]">
+                          <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[#5C4D48]">
                             {cake.editorialNote}
                           </p>
                         </div>
@@ -355,24 +355,24 @@ export function PriceListView({
 
                       {/* Verified Sizes */}
                       <div className="flex items-center justify-between gap-2 lg:col-span-2 lg:block">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#575754] lg:hidden">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#5C4D48] lg:hidden">
                           Sizes
                         </span>
-                        <span className="font-mono text-xs tabular-nums text-[#111111]">
+                        <span className="font-mono text-xs tabular-nums text-[#1E1310]">
                           {cake.sizeLabel}
                         </span>
                       </div>
 
                       {/* Price in tabular-nums */}
                       <div className="flex items-center justify-between gap-2 lg:col-span-2 lg:justify-end">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#575754] lg:hidden">
+                        <span className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#5C4D48] lg:hidden">
                           Price
                         </span>
                         <span
                           className={`font-mono text-xs tabular-nums ${
                             hasVerifiedPrice
                               ? 'font-medium text-[#C4161C]'
-                              : 'text-[#575754]'
+                              : 'text-[#5C4D48]'
                           }`}
                         >
                           {priceCell}
@@ -385,7 +385,7 @@ export function PriceListView({
                           type="button"
                           data-cursor="magnetic"
                           onClick={() => onCustomizeCake(cake, cake.availableSizes[0])}
-                          className="inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 rounded-[2px] border border-black/18 bg-white px-3.5 py-2 text-xs font-medium text-[#111111] whitespace-nowrap transition-colors hover:border-[#C4161C] hover:bg-[#C4161C] hover:text-white lg:w-auto will-change-transform"
+                          className="inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 rounded-[2px] border border-black/18 bg-white px-3.5 py-2 text-xs font-medium text-[#1E1310] whitespace-nowrap transition-colors hover:border-[#C4161C] hover:bg-[#C4161C] hover:text-white lg:w-auto will-change-transform"
                         >
                           <span>Customize / Order Demo</span>
                           <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -401,8 +401,8 @@ export function PriceListView({
           {/* Footer attribution & return bar */}
           <footer className="mt-14 flex flex-col items-start justify-between gap-6 border-t border-black/12 pt-8 sm:flex-row sm:items-center">
             <div>
-              <p className="text-xs font-medium text-[#111111]">{PERSISTENT_ATTRIBUTION}</p>
-              <p className="mt-1 text-xs text-[#575754]">
+              <p className="text-xs font-medium text-[#1E1310]">{PERSISTENT_ATTRIBUTION}</p>
+              <p className="mt-1 text-xs text-[#5C4D48]">
                 Counter availability and daily pricing are confirmed directly at Mer-Nel’s Cake
                 House, Los Baños, Laguna.
               </p>
@@ -411,7 +411,7 @@ export function PriceListView({
               type="button"
               data-cursor="magnetic"
               onClick={onReturnToStory}
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-[2px] bg-[#111111] px-5 py-2.5 text-xs font-medium text-white whitespace-nowrap transition-colors hover:bg-[#C4161C] will-change-transform"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-[2px] bg-[#1E1310] px-5 py-2.5 text-xs font-medium text-white whitespace-nowrap transition-colors hover:bg-[#C4161C] will-change-transform"
             >
               <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Return to Story</span>
@@ -433,11 +433,11 @@ export function PriceListView({
               <div className="aspect-square w-full overflow-hidden bg-white">
                 <CakeStudyPlate cake={hoveredCake} priority />
               </div>
-              <div className="border-t border-black/10 bg-[#F9F9F7] px-3.5 py-2.5">
+              <div className="border-t border-black/10 bg-[#FAF7F2] px-3.5 py-2.5">
                 <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#C4161C] tabular-nums">
                   Plate {hoveredCake.index} · {hoveredCake.sizeLabel}
                 </p>
-                <p className="mt-0.5 truncate font-display text-sm text-[#111111]">
+                <p className="mt-0.5 truncate font-display text-sm text-[#1E1310]">
                   {hoveredCake.name}
                 </p>
               </div>

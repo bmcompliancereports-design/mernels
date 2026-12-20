@@ -50,7 +50,7 @@ function MemberQrBadge({ memberId }: { memberId: string }) {
       width="56"
       height="56"
       aria-label={`Demo QR code for member ${memberId}`}
-      className="h-12 w-12 shrink-0 rounded-[2px] border border-white/20 bg-[#111111] p-1 sm:h-14 sm:w-14"
+      className="h-12 w-12 shrink-0 rounded-[2px] border border-white/20 bg-[#1E1310] p-1 sm:h-14 sm:w-14"
     >
       {/* Finder Patterns */}
       <rect x="4" y="4" width="13" height="13" fill="none" stroke="#FFFFFF" strokeWidth="2.2" />
@@ -465,7 +465,7 @@ export function MembershipSection({
       ref={scopeRef}
       id="membership"
       aria-label="Chapter 05: The Red Box Club Membership"
-      className="relative overflow-x-clip bg-[#111111] py-20 text-white lg:py-32"
+      className="relative overflow-x-clip bg-[#1E1310] py-20 text-white lg:py-32"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         {/* Bold Masked Split-Line Editorial Header */}
@@ -473,7 +473,7 @@ export function MembershipSection({
           <div className="overflow-hidden">
             <p
               data-membership-heading-line
-              className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#FF6B6F] will-change-transform"
+              className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#F76E73] will-change-transform"
             >
               Chapter 05 · Loyalty · Concept Demo
             </p>
@@ -531,7 +531,7 @@ export function MembershipSection({
                   <span
                     data-testid="membership-status-indicator"
                     className={
-                      memberState.isMember ? 'text-[#FF6B6F]' : 'text-white/75'
+                      memberState.isMember ? 'text-[#F76E73]' : 'text-white/75'
                     }
                   >
                     {memberState.isMember
@@ -672,7 +672,7 @@ export function MembershipSection({
                                   data-stamped={stamped ? 'true' : 'false'}
                                   className={`relative flex aspect-square items-center justify-center rounded-full border transition-colors ${
                                     stamped
-                                      ? 'border-[#FF8C90]/80 bg-[#C4161C]'
+                                      ? 'border-[#F76E73]/80 bg-[#C4161C]'
                                       : 'border-white/22 bg-black/35'
                                   }`}
                                 >
@@ -714,7 +714,7 @@ export function MembershipSection({
                     className={`inline-flex min-h-[46px] items-center justify-center gap-2 rounded-[2px] px-5 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em] transition-colors whitespace-nowrap shrink-0 ${
                       rewardUnlocked
                         ? 'cursor-not-allowed border border-white/15 bg-white/8 text-white/45'
-                        : 'bg-white text-[#111111] hover:bg-[#C4161C] hover:text-white'
+                        : 'bg-white text-[#1E1310] hover:bg-[#C4161C] hover:text-white'
                     }`}
                   >
                     <Heart className="h-3.5 w-3.5 text-[#C4161C] fill-[#C4161C]" aria-hidden="true" />
@@ -743,7 +743,7 @@ export function MembershipSection({
                   >
                     <div className="flex items-start gap-3">
                       <Check
-                        className="mt-0.5 h-4 w-4 shrink-0 text-[#FF8C90]"
+                        className="mt-0.5 h-4 w-4 shrink-0 text-[#F76E73]"
                         aria-hidden="true"
                       />
                       <div>
@@ -758,7 +758,7 @@ export function MembershipSection({
                     <button
                       type="button"
                       onClick={handleResetStamps}
-                      className="inline-flex min-h-[38px] items-center justify-center self-start rounded-[2px] border border-white/35 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-[#111111] whitespace-nowrap shrink-0 sm:self-center"
+                      className="inline-flex min-h-[38px] items-center justify-center self-start rounded-[2px] border border-white/35 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-white transition-colors hover:bg-white hover:text-[#1E1310] whitespace-nowrap shrink-0 sm:self-center"
                     >
                       Reset Tracker
                     </button>
@@ -773,7 +773,7 @@ export function MembershipSection({
             {/* Clear Single Basic Membership Tier Pricing */}
             <div className="border-t border-white/18 pt-6">
               <div className="flex flex-wrap items-baseline justify-between gap-3">
-                <p className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#FF6B6F]">
+                <p className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#F76E73]">
                   Basic Membership Tier
                 </p>
                 <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/60">
@@ -831,7 +831,7 @@ export function MembershipSection({
                     className="mt-2 block min-h-[48px] w-full rounded-[2px] border border-white/22 bg-[#1A1A1D] px-4 py-2.5 text-sm text-white transition-colors focus:border-[#C4161C]"
                   >
                     {MER_NELS_BRANCHES.map((branch) => (
-                      <option key={branch.id} value={branch.id} className="bg-[#111111] text-white">
+                      <option key={branch.id} value={branch.id} className="bg-[#1E1310] text-white">
                         {branch.name}
                       </option>
                     ))}
@@ -841,7 +841,7 @@ export function MembershipSection({
                 {formError && (
                   <p
                     role="alert"
-                    className="border border-[#FF6B6F]/45 bg-[#C4161C]/15 px-4 py-3 text-xs text-[#FFB3B5]"
+                    className="border border-[#F76E73]/45 bg-[#C4161C]/15 px-4 py-3 text-xs text-[#FFB3B5]"
                   >
                     {formError}
                   </p>
@@ -852,7 +852,7 @@ export function MembershipSection({
                     type="submit"
                     data-cursor="magnetic"
                     data-testid="activate-membership-cta"
-                    className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-[2px] bg-[#C4161C] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.15em] text-white transition-colors duration-300 hover:bg-[#A51117] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                    className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-[2px] bg-[#C4161C] px-6 py-3 font-mono text-[11px] uppercase tracking-[0.15em] text-white transition-colors duration-300 hover:bg-[#8E0E13] whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                   >
                     <span>
                       {memberState.isMember
@@ -874,7 +874,7 @@ export function MembershipSection({
                       <button
                         type="button"
                         onClick={() => scrollToSection('#configurator', -56)}
-                        className="text-[#FF8C90] underline-offset-4 hover:text-white hover:underline"
+                        className="text-[#F76E73] underline-offset-4 hover:text-white hover:underline"
                       >
                         Apply in Order ↓
                       </button>
@@ -904,7 +904,7 @@ export function MembershipSection({
           className="mt-14 border-t border-white/15 pt-10 lg:mt-20"
         >
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <p className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#FF6B6F]">
+            <p className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#F76E73]">
               Included with Your ₱{MEMBERSHIP_FEE_PHP} / Year Founding Pass
             </p>
             <p className="font-mono text-[11px] text-white/55">
@@ -919,7 +919,7 @@ export function MembershipSection({
                 data-membership-inclusion
                 className="border-t border-white/12 pt-4"
               >
-                <span className="font-mono text-[11px] tabular-nums text-[#FF6B6F]">
+                <span className="font-mono text-[11px] tabular-nums text-[#F76E73]">
                   {item.index}
                 </span>
                 <h3 className="mt-2 font-display text-[17px] font-normal leading-snug text-white">

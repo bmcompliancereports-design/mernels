@@ -14,7 +14,7 @@ interface MakilingRidgelineProps {
  */
 export function MakilingRidgeline({
   className = 'w-full h-auto',
-  strokeColor = '#111111',
+  strokeColor = '#1E1310',
   strokeWidth = 1.1,
   opacity = 0.14,
   showSecondaryContours = true,

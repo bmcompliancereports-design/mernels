@@ -8,31 +8,37 @@
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
-  --font-icing: "Great Vibes", Georgia, cursive;
+  --font-icing: "Playball", Georgia, cursive;
 
   --color-mernel-red: #C4161C;
-  --color-mernel-red-deep: #A51117;
+  --color-mernel-red-deep: #8E0E13;
   --color-studio-white: #FFFFFF;
-  --color-archival-paper: #F9F9F7;
-  --color-ink-carbon: #111111;
-  --color-ink-muted: #575754;
+  --color-archival-paper: #FAF7F2;
+  --color-ink-carbon: #1E1310;
+  --color-ink-muted: #5C4D48;
 
   /* Shop pages (order status, payment, staff dashboard) */
   --color-heritage: #C4161C;
-  --color-choc: #111111;
-  --color-cream: #F9F9F7;
-  --color-cream-deep: #EFEDE8;
+  --color-choc: #1E1310;
+  --color-cream: #FAF7F2;
+  --color-cream-deep: #F2EBE0;
+
+  /* Order status: paid / ready vs waiting / few left */
+  --color-pandan: #1D6F42;
+  --color-yema: #9A5500;
+  /* Hairline that keeps white cards visible on paper */
+  --color-kraft: #E4DBD0;
 }
 
 :root {
   --mernel-red: #C4161C;
-  --mernel-red-deep: #A51117;
+  --mernel-red-deep: #8E0E13;
   --studio-white: #FFFFFF;
-  --archival-paper: #F9F9F7;
-  --ink-carbon: #111111;
-  --ink-muted: #575754;
-  --hairline: rgba(17, 17, 17, 0.12);
-  --hairline-strong: rgba(17, 17, 17, 0.24);
+  --archival-paper: #FAF7F2;
+  --ink-carbon: #1E1310;
+  --ink-muted: #5C4D48;
+  --hairline: rgba(30,19,16, 0.12);
+  --hairline-strong: rgba(30,19,16, 0.24);
   --hairline-red: rgba(196, 22, 28, 0.35);
   --cake-name-wght: 360;
 }
@@ -192,7 +198,7 @@ body {
   min-height: 46px;
   padding: 0.6rem 0.9rem;
   background: #fff;
-  border: 1px solid rgba(17, 17, 17, 0.28);
+  border: 1px solid rgba(30,19,16, 0.28);
   border-radius: 2px;
   color: var(--ink-carbon);
   font: inherit;
@@ -223,3 +229,11 @@ body {
 .shop-root .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 .shop-root .btn-red { background: var(--mernel-red); border-color: var(--mernel-red); color: #fff; }
 .shop-root .btn-red:hover:not(:disabled) { background: var(--mernel-red-deep); border-color: var(--mernel-red-deep); }
+
+/* Form fields: 16px so phones don't zoom in on focus and older eyes can read them.
+   Unlayered on purpose, so it wins over Tailwind's text-sm utilities. */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+select,
+textarea {
+  font-size: 16px;
+}

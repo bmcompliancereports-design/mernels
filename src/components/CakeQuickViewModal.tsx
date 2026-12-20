@@ -40,10 +40,10 @@ export function CakeQuickViewModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-[2px] border border-black/15 bg-white text-[#111111]">
+      <div className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-[2px] border border-black/15 bg-white text-[#1E1310]">
         {/* Header bar */}
         <div className="flex items-center justify-between border-b border-black/10 px-6 py-4">
-          <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.12em] text-[#575754]">
+          <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.12em] text-[#5C4D48]">
             <span className="tabular-nums">Plate {cake.index} / 21</span>
             <span aria-hidden="true">·</span>
             <span>{cake.category}</span>
@@ -52,7 +52,7 @@ export function CakeQuickViewModal({
             type="button"
             onClick={onClose}
             aria-label={`Close ${cake.name} details`}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-[2px] border border-black/12 text-[#111111] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-[2px] border border-black/12 text-[#1E1310] transition-colors hover:border-[#C4161C] hover:text-[#C4161C]"
           >
             <X className="h-4 w-4" />
           </button>
@@ -77,34 +77,34 @@ export function CakeQuickViewModal({
             <div>
               <h3
                 id="quick-view-cake-title"
-                className="font-display text-3xl font-normal leading-[1.12] tracking-[-0.02em] text-[#111111]"
+                className="font-display text-3xl font-normal leading-[1.12] tracking-[-0.02em] text-[#1E1310]"
                 style={{ textWrap: 'balance' }}
               >
                 {cake.name}
               </h3>
 
-              <p className="mt-4 text-[15px] leading-[1.68] text-[#575754]">
+              <p className="mt-4 text-[15px] leading-[1.68] text-[#5C4D48]">
                 {cake.editorialNote}
               </p>
 
               {/* Specifications definition list */}
               <dl className="mt-6 divide-y divide-black/10 border-y border-black/10 text-sm">
                 <div className="flex items-baseline justify-between py-3">
-                  <dt className="text-xs font-mono uppercase tracking-[0.08em] text-[#575754]">
+                  <dt className="text-xs font-mono uppercase tracking-[0.08em] text-[#5C4D48]">
                     Format
                   </dt>
-                  <dd className="font-medium tabular-nums text-[#111111]">
+                  <dd className="font-medium tabular-nums text-[#1E1310]">
                     {cake.sizeLabel}
                   </dd>
                 </div>
 
                 <div className="flex items-baseline justify-between py-3">
-                  <dt className="text-xs font-mono uppercase tracking-[0.08em] text-[#575754]">
+                  <dt className="text-xs font-mono uppercase tracking-[0.08em] text-[#5C4D48]">
                     Counter Price
                   </dt>
                   <dd
                     className={`font-mono text-xs tabular-nums ${
-                      formattedPrice ? 'font-medium text-[#C4161C]' : 'text-[#575754]'
+                      formattedPrice ? 'font-medium text-[#C4161C]' : 'text-[#5C4D48]'
                     }`}
                   >
                     {formattedPrice ?? 'Inquire / Seasonal'}
@@ -112,19 +112,19 @@ export function CakeQuickViewModal({
                 </div>
 
                 <div className="flex items-baseline justify-between py-3">
-                  <dt className="text-xs font-mono uppercase tracking-[0.08em] text-[#575754]">
+                  <dt className="text-xs font-mono uppercase tracking-[0.08em] text-[#5C4D48]">
                     Storage Note
                   </dt>
-                  <dd className="font-mono text-xs text-[#111111]">KEEP REFRIGERATED</dd>
+                  <dd className="font-mono text-xs text-[#1E1310]">KEEP REFRIGERATED</dd>
                 </div>
               </dl>
 
               {cake.variants && cake.variants.length > 0 && (
                 <div className="mt-5">
-                  <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#575754]">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#5C4D48]">
                     Documented Variants
                   </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#111111]">
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#1E1310]">
                     {cake.variants.join(' · ')}
                   </p>
                 </div>
@@ -139,12 +139,12 @@ export function CakeQuickViewModal({
                   onSelectForDemoOrder(cake, cake.availableSizes[0]);
                   onClose();
                 }}
-                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[2px] bg-[#C4161C] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#A51117] will-change-transform"
+                className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[2px] bg-[#C4161C] px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-[#8E0E13] will-change-transform"
               >
                 <span>Configure Demo Pickup</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
-              <p className="mt-3 text-[11px] text-[#575754]">
+              <p className="mt-3 text-[11px] text-[#5C4D48]">
                 Demonstration preview only
               </p>
             </div>

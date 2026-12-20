@@ -83,7 +83,7 @@ export function PickupClosingSection({
       <footer
         id="closing"
         data-testid="closing-monograph-footer"
-        className="relative overflow-hidden bg-[#111111] text-white"
+        className="relative overflow-hidden bg-[#1E1310] text-white"
       >
         <CardstockGrain opacity={0.032} />
 
@@ -112,7 +112,7 @@ export function PickupClosingSection({
                 <span className="block overflow-hidden pb-1">
                   <span
                     data-closing-heading-line
-                    className="block font-light italic text-white/85 will-change-transform"
+                    className="block font-normal italic text-white/85 will-change-transform"
                   >
                     Home of the Chocolate Cakes
                   </span>
