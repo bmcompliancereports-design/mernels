@@ -192,7 +192,7 @@ export function CakeGallerySection({ cakes, onInspectCake, onSelectForDemoOrder,
                     onClick={() => onSelectForDemoOrder(cake, cake.availableSizes[0])}
                     className="min-h-[44px] flex-1 rounded-[2px] bg-[#C4161C] px-3 text-[12px] font-medium text-white transition-colors hover:bg-[#A51117]"
                   >
-                    Demo order
+                    Order
                   </button>
                 </div>
               </div>

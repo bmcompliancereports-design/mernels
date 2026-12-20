@@ -293,7 +293,7 @@ export function PriceListView({
               <div className="col-span-5">Cake &amp; Notes</div>
               <div className="col-span-2">Verified Sizes</div>
               <div className="col-span-2 text-right">Counter Price</div>
-              <div className="col-span-2 text-right">Demo Order</div>
+              <div className="col-span-2 text-right">Order</div>
             </div>
 
             {filteredCakes.length === 0 ? (
